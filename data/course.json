@@ -1,0 +1,316 @@
+{
+  "course_slug": "introduction-psychology",
+  "course_title_en": "Introduction to Psychology",
+  "course_title_vi": "Nhập môn Tâm lý học",
+  "university": "Đại học Yale (Yale University)",
+  "instructor": "GS. Paul Bloom",
+  "source_platform": "Coursera",
+  "drive_folder_id": "1xj1rTOFhr6S7RqlgFEDJ4yfSQ8lsvSy6",
+  "drive_folder_url": "https://drive.google.com/drive/folders/1xj1rTOFhr6S7RqlgFEDJ4yfSQ8lsvSy6",
+  "default_voice_id": "SdmGnkViMeeyj8437zXa",
+  "default_voice_name": "Nam - Deep, Calm & Versatile Vietnamese",
+  "updated_at": "2026-12-14T10:15:00Z",
+  "modules": [
+    {
+      "id": "m1",
+      "number": 1,
+      "title_en": "Welcome to Introduction to Psychology",
+      "title_vi": "Chào mừng đến với Nhập môn Tâm lý học",
+      "description_vi": "Tổng quan khóa học, phạm vi nghiên cứu khoa học về tâm trí và cách học song ngữ hiệu quả.",
+      "drive_folder_id": "1GPN8FsxDyJWLEAXhdv0oH9cQEuImLFUI",
+      "items": [
+        {
+          "id": "m1-welcome-guide",
+          "slug": "m1-welcome-guide",
+          "kind": "reading",
+          "title_en": "Course Overview & Bilingual Study Roadmap",
+          "title_vi": "Tổng quan khóa học & Lộ trình học 7 Module",
+          "duration": "10 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m1-welcome-guide.json",
+          "drive_file_id": null
+        },
+        {
+          "id": "m1-why-psychology",
+          "slug": "m1-why-psychology",
+          "kind": "video",
+          "title_en": "Introduction & Big Questions of the Mind",
+          "title_vi": "Giới thiệu & Những câu hỏi lớn về tâm trí",
+          "duration": "15 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        },
+        {
+          "id": "m1-syllabus-reading",
+          "slug": "m1-syllabus-reading",
+          "kind": "reading",
+          "title_en": "Course Syllabus & Recommended Readings",
+          "title_vi": "Đề cương môn học & Tài liệu tham khảo",
+          "duration": "5 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "number": 2,
+      "title_en": "Foundations",
+      "title_vi": "Nền tảng: Não bộ, Freud & Skinner",
+      "description_vi": "Cơ sở sinh học thần kinh, phân tâm học Sigmund Freud và chủ nghĩa hành vi B.F. Skinner.",
+      "drive_folder_id": "1zsc--Sw4OlWg1xPDIGe8OdOh_XIcKOZm",
+      "items": [
+        {
+          "id": "m2-brain-neurons",
+          "slug": "m2-brain-neurons",
+          "kind": "video",
+          "title_en": "The Astonishing Hypothesis & Neurons",
+          "title_vi": "Giả thuyết kinh ngạc & Tế bào thần kinh",
+          "duration": "18 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        },
+        {
+          "id": "m2-brain-regions",
+          "slug": "m2-brain-regions",
+          "kind": "video",
+          "title_en": "Brain Regions & Split-Brain Studies",
+          "title_vi": "Các vùng não bộ & Nghiên cứu não chia tách",
+          "duration": "20 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        },
+        {
+          "id": "m2-freud",
+          "slug": "m2-freud",
+          "kind": "video",
+          "title_en": "Sigmund Freud & The Unconscious Mind",
+          "title_vi": "Sigmund Freud & Tâm trí vô thức",
+          "duration": "22 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        },
+        {
+          "id": "m2-skinner",
+          "slug": "m2-skinner",
+          "kind": "video",
+          "title_en": "Pavlov, Skinner & Behaviorism",
+          "title_vi": "Pavlov, Skinner & Chủ nghĩa hành vi",
+          "duration": "21 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        },
+        {
+          "id": "m2-foundations-quiz",
+          "slug": "m2-foundations-quiz",
+          "kind": "practice",
+          "title_en": "Foundations Check & Reflection Guide",
+          "title_vi": "Hướng dẫn ôn tập & Khung trả lời Nền tảng",
+          "duration": "15 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "number": 3,
+      "title_en": "Development and Language",
+      "title_vi": "Phát triển nhận thức & Ngôn ngữ",
+      "description_vi": "Tư duy trẻ sơ sinh, lý thuyết Piaget, thuyết gắn bó, thuyết tâm trí và bản năng ngôn ngữ.",
+      "drive_folder_id": "1pZGiMk76Y2MCorrDh2_I7XBWsza49ypy",
+      "items": [
+        {
+          "id": "m3-piaget",
+          "slug": "m3-piaget",
+          "kind": "video",
+          "title_en": "Jean Piaget & Cognitive Development",
+          "title_vi": "Jean Piaget & Phát triển nhận thức ở trẻ",
+          "duration": "19 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        },
+        {
+          "id": "m3-theory-of-mind",
+          "slug": "m3-theory-of-mind",
+          "kind": "video",
+          "title_en": "Attachment & Theory of Mind",
+          "title_vi": "Sự gắn bó & Thuyết Tâm trí",
+          "duration": "17 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        },
+        {
+          "id": "m3-language",
+          "slug": "m3-language",
+          "kind": "video",
+          "title_en": "Language Acquisition & Structure",
+          "title_vi": "Cấu trúc & Quá trình tiếp thu ngôn ngữ",
+          "duration": "22 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "number": 4,
+      "title_en": "Cognition",
+      "title_vi": "Nhận thức: Tri giác, Chú ý & Trí nhớ",
+      "description_vi": "Cách não bộ kiến tạo thế giới thị giác, giới hạn của chú ý và sự mong manh của trí nhớ con người.",
+      "drive_folder_id": "11qNsuyE7VojOy7Kpea3SbHiPkzl1g5L8",
+      "items": [
+        {
+          "id": "m4-perception",
+          "slug": "m4-perception",
+          "kind": "video",
+          "title_en": "Perception & Visual Illusions",
+          "title_vi": "Tri giác & Ảo giác thị giác",
+          "duration": "18 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        },
+        {
+          "id": "m4-attention-memory",
+          "slug": "m4-attention-memory",
+          "kind": "video",
+          "title_en": "Attention, Working & Long-Term Memory",
+          "title_vi": "Chú ý, Trí nhớ làm việc & Trí nhớ dài hạn",
+          "duration": "23 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        },
+        {
+          "id": "m4-false-memory",
+          "slug": "m4-false-memory",
+          "kind": "video",
+          "title_en": "Amnesia & False Memories",
+          "title_vi": "Chứng quên & Ký ức sai lệch",
+          "duration": "16 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "number": 5,
+      "title_en": "Self and Others",
+      "title_vi": "Bản thân & Thế giới xã hội",
+      "description_vi": "Tâm lý học tiến hóa, cảm xúc, phán xét đạo đức, tuân theo đám đông và thiên kiến xã hội.",
+      "drive_folder_id": "1bvwAg0jA7ZiaOQwBmsKMmGS0D9JVJhFs",
+      "items": [
+        {
+          "id": "m5-evolution-emotion",
+          "slug": "m5-evolution-emotion",
+          "kind": "video",
+          "title_en": "Evolution, Emotion & Morality",
+          "title_vi": "Tiến hóa, Cảm xúc & Tâm lý học đạo đức",
+          "duration": "24 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        },
+        {
+          "id": "m5-social-influence",
+          "slug": "m5-social-influence",
+          "kind": "video",
+          "title_en": "Attribution, Dissonance, Asch & Milgram",
+          "title_vi": "Quy gán, Bất hòa nhận thức, Asch & Milgram",
+          "duration": "25 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        },
+        {
+          "id": "m5-prejudice-bias",
+          "slug": "m5-prejudice-bias",
+          "kind": "video",
+          "title_en": "Prejudice, Stereotypes & Implicit Bias",
+          "title_vi": "Định kiến, Khuôn mẫu & Thiên kiến ẩn",
+          "duration": "18 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "number": 6,
+      "title_en": "Variation",
+      "title_vi": "Khác biệt cá nhân & Sức khỏe tâm thần",
+      "description_vi": "Trí tuệ (IQ), nhân cách Big Five, di truyền hành vi, các rối loạn tâm thần và liệu pháp điều trị.",
+      "drive_folder_id": "1LBhMXMqFldo8KJx-LucMGP1IkepqLEr7",
+      "items": [
+        {
+          "id": "m6-intelligence-personality",
+          "slug": "m6-intelligence-personality",
+          "kind": "video",
+          "title_en": "Intelligence, Big Five & Genetics",
+          "title_vi": "Trí thông minh, Nhân cách Big Five & Di truyền",
+          "duration": "22 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        },
+        {
+          "id": "m6-mental-illness",
+          "slug": "m6-mental-illness",
+          "kind": "video",
+          "title_en": "Anxiety, Depression & Schizophrenia",
+          "title_vi": "Lo âu, Trầm cảm & Tâm thần phân liệt",
+          "duration": "26 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        },
+        {
+          "id": "m6-therapy",
+          "slug": "m6-therapy",
+          "kind": "video",
+          "title_en": "Psychotherapy, CBT & Medications",
+          "title_vi": "Trị liệu tâm lý, CBT & Dược lý",
+          "duration": "19 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "number": 7,
+      "title_en": "The Good Life",
+      "title_vi": "Hạnh phúc & Cuộc sống tốt đẹp",
+      "description_vi": "Tâm lý học tích cực, thích nghi khoái lạc, dự báo cảm xúc và các yếu tố kiến tạo hạnh phúc bền vững.",
+      "drive_folder_id": "1ZYBjZ3piyaP-r3UAWnMwptbzKgeH4hjb",
+      "items": [
+        {
+          "id": "m7-happiness",
+          "slug": "m7-happiness",
+          "kind": "video",
+          "title_en": "Hedonic Adaptation, Flow & Happiness",
+          "title_vi": "Thích nghi khoái lạc, Dòng chảy & Hạnh phúc",
+          "duration": "20 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        }
+      ]
+    }
+  ]
+}

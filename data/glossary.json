@@ -1,0 +1,1186 @@
+{
+  "course": "Introduction to Psychology (Yale)",
+  "count": 118,
+  "terms": [
+    {
+      "id": "dualism",
+      "order": 1,
+      "term_en": "Dualism",
+      "term_vi": "Nhị nguyên luận",
+      "module": "m1",
+      "category": "Triết học tâm trí",
+      "definition_vi": "Quan điểm (gắn với Descartes) cho rằng tâm trí phi vật chất và thể xác vật chất là hai thực thể tách biệt.",
+      "example_vi": "Người theo nhị nguyên luận tin rằng ý thức tồn tại độc lập với não bộ."
+    },
+    {
+      "id": "materialism",
+      "order": 2,
+      "term_en": "Materialism",
+      "term_vi": "Duy vật luận (trong tâm lý học)",
+      "module": "m1",
+      "category": "Triết học tâm trí",
+      "definition_vi": "Quan điểm khoa học hiện đại khẳng định mọi hoạt động tâm trí đều là sản phẩm của tiến trình vật lý trong não bộ.",
+      "example_vi": "GS. Paul Bloom nhấn mạnh tâm lý học hiện đại dựa trên duy vật luận: 'Mind is what the brain does'."
+    },
+    {
+      "id": "empirical-method",
+      "order": 3,
+      "term_en": "Empirical Method",
+      "term_vi": "Phương pháp thực nghiệm",
+      "module": "m1",
+      "category": "Phương pháp nghiên cứu",
+      "definition_vi": "Cách tiếp cận tri thức dựa trên quan sát có hệ thống, đo lường và kiểm chứng thí nghiệm thay vì suy đoán thuần túy.",
+      "example_vi": "Dùng nhóm đối chứng và phân bổ ngẫu nhiên để kiểm tra hiệu quả trị liệu."
+    },
+    {
+      "id": "neuroscience-branch",
+      "order": 4,
+      "term_en": "Cognitive & Behavioral Neuroscience",
+      "term_vi": "Khoa học thần kinh",
+      "module": "m1",
+      "category": "Phân ngành",
+      "definition_vi": "Phân ngành nghiên cứu tâm trí thông qua cấu trúc và hoạt động sinh học của não bộ và hệ thần kinh.",
+      "example_vi": "Chụp fMRI để quan sát vùng não hoạt động khi xử lý ngôn ngữ."
+    },
+    {
+      "id": "neuron",
+      "order": 5,
+      "term_en": "Neuron",
+      "term_vi": "Tế bào thần kinh (Nơ-ron)",
+      "module": "m2",
+      "category": "Sinh học thần kinh",
+      "definition_vi": "Đơn vị tế bào cơ bản của hệ thần kinh, chuyên tiếp nhận, xử lý và truyền tín hiệu điện-hóa.",
+      "example_vi": "Não người chứa khoảng 86 tỷ nơ-ron liên kết thành mạng lưới phức tạp."
+    },
+    {
+      "id": "dendrite",
+      "order": 6,
+      "term_en": "Dendrite",
+      "term_vi": "Sợi nhánh (Đuôi gai)",
+      "module": "m2",
+      "category": "Sinh học thần kinh",
+      "definition_vi": "Phần nhánh vươn ra từ thân tế bào nơ-ron giúp tiếp nhận tín hiệu từ các nơ-ron khác.",
+      "example_vi": "Sợi nhánh nhận chất dẫn truyền thần kinh qua khe synap."
+    },
+    {
+      "id": "axon",
+      "order": 7,
+      "term_en": "Axon",
+      "term_vi": "Sợi trục",
+      "module": "m2",
+      "category": "Sinh học thần kinh",
+      "definition_vi": "Phần sợi dài truyền điện thế hoạt động rời khỏi thân tế bào nơ-ron đến các tế bào đích.",
+      "example_vi": "Bao myelin bọc quanh sợi trục giúp xung thần kinh truyền đi nhanh hơn."
+    },
+    {
+      "id": "synapse",
+      "order": 8,
+      "term_en": "Synapse",
+      "term_vi": "Khớp thần kinh (Synap)",
+      "module": "m2",
+      "category": "Sinh học thần kinh",
+      "definition_vi": "Khoảng hở vi mô nơi nơ-ron truyền tín hiệu hóa học hoặc điện học sang nơ-ron kế tiếp.",
+      "example_vi": "Các chất dẫn truyền thần kinh được giải phóng vào khe synap."
+    },
+    {
+      "id": "neurotransmitter",
+      "order": 9,
+      "term_en": "Neurotransmitter",
+      "term_vi": "Chất dẫn truyền thần kinh",
+      "module": "m2",
+      "category": "Sinh học thần kinh",
+      "definition_vi": "Phân tử hóa học truyền tín hiệu qua khe synap từ nơ-ron này sang nơ-ron khác (ví dụ: dopamine, serotonin, GABA).",
+      "example_vi": "Mất cân bằng serotonin có liên quan mật thiết đến rối loạn trầm cảm."
+    },
+    {
+      "id": "action-potential",
+      "order": 10,
+      "term_en": "Action Potential",
+      "term_vi": "Điện thế hoạt động",
+      "module": "m2",
+      "category": "Sinh học thần kinh",
+      "definition_vi": "Xung điện ngắn chạy dọc sợi trục theo quy luật 'tất cả hoặc không có gì' (all-or-none) khi nơ-ron đạt ngưỡng kích thích.",
+      "example_vi": "Cường độ kích thích mạnh hơn làm tăng tần số điện thế hoạt động, không làm tăng biên độ mỗi xung."
+    },
+    {
+      "id": "cerebral-cortex",
+      "order": 11,
+      "term_en": "Cerebral Cortex",
+      "term_vi": "Vỏ đại não",
+      "module": "m2",
+      "category": "Giải phẫu não",
+      "definition_vi": "Lớp mô nếp gấp ngoài cùng của đại não, phụ trách nhận thức bậc cao, ngôn ngữ, tri giác và ra quyết định.",
+      "example_vi": "Bốn thùy chính của vỏ não gồm thùy trán, đỉnh, chẩm và thái dương."
+    },
+    {
+      "id": "prefrontal-cortex",
+      "order": 12,
+      "term_en": "Prefrontal Cortex",
+      "term_vi": "Vỏ não trước trán",
+      "module": "m2",
+      "category": "Giải phẫu não",
+      "definition_vi": "Vùng phía trước của thùy trán chịu trách nhiệm lập kế hoạch, kiểm soát xung động, trí nhớ làm việc và tư duy đạo đức.",
+      "example_vi": "Tổn thương vùng này ở trường hợp Phineas Gage làm thay đổi mạnh nhân cách và khả năng tự chủ."
+    },
+    {
+      "id": "amygdala",
+      "order": 13,
+      "term_en": "Amygdala",
+      "term_vi": "Hạch hạnh nhân",
+      "module": "m2",
+      "category": "Hệ viền (Limbic)",
+      "definition_vi": "Cấu trúc hình hạnh nhân sâu trong não đóng vai trò trung tâm trong phản ứng sợ hãi, giận dữ và mã hóa ký ức cảm xúc.",
+      "example_vi": "Hạch hạnh nhân kích hoạt phản ứng 'chiến đấu hay bỏ chạy' khi gặp nguy hiểm."
+    },
+    {
+      "id": "hippocampus",
+      "order": 14,
+      "term_en": "Hippocampus",
+      "term_vi": "Hồi hải mã",
+      "module": "m2",
+      "category": "Hệ viền (Limbic)",
+      "definition_vi": "Cấu trúc nằm ở thùy thái dương giữ vai trò thiết yếu trong việc củng cố ký ức mới (từ ngắn hạn sang dài hạn) và định vị không gian.",
+      "example_vi": "Bệnh nhân H.M. bị cắt hồi hải mã nên không thể hình thành ký ức tường minh mới."
+    },
+    {
+      "id": "split-brain",
+      "order": 15,
+      "term_en": "Split-Brain",
+      "term_vi": "Não chia tách (Bán cầu phân ly)",
+      "module": "m2",
+      "category": "Thần kinh học",
+      "definition_vi": "Tình trạng thể chai nối hai bán cầu não bị cắt (thường để điều trị động kinh nặng), giúp khám phá chuyên biệt hóa hai bán cầu.",
+      "example_vi": "Thông tin ở trường nhìn trái đi vào bán cầu phải nên bệnh nhân có thể chỉ tay chọn đồ vật nhưng không gọi tên được bằng lời."
+    },
+    {
+      "id": "unconscious",
+      "order": 16,
+      "term_en": "Unconscious",
+      "term_vi": "Vô thức",
+      "module": "m2",
+      "category": "Phân tâm học (Freud)",
+      "definition_vi": "Theo Freud, tầng tâm trí chứa các ham muốn, ký ức bị dồn nén và xung đột ngoài tầm nhận biết có ý thức nhưng chi phối hành vi.",
+      "example_vi": "Freud ví vô thức như phần chìm khổng lồ của tảng băng trôi."
+    },
+    {
+      "id": "id",
+      "order": 17,
+      "term_en": "Id",
+      "term_vi": "Cái Ấy (Bản năng)",
+      "module": "m2",
+      "category": "Phân tâm học (Freud)",
+      "definition_vi": "Cấu trúc nhân cách nguyên thủy vận hành theo nguyên tắc khoái lạc (pleasure principle), đòi hỏi thỏa mãn tức thì.",
+      "example_vi": "Đứa trẻ sơ sinh hành động chủ yếu theo thúc đẩy của cái Ấy."
+    },
+    {
+      "id": "ego",
+      "order": 18,
+      "term_en": "Ego",
+      "term_vi": "Cái Tôi (Bản ngã)",
+      "module": "m2",
+      "category": "Phân tâm học (Freud)",
+      "definition_vi": "Cấu trúc nhân cách vận hành theo nguyên tắc thực tế (reality principle), điều hòa giữa đòi hỏi của Id và chuẩn mực của Superego.",
+      "example_vi": "Ego tìm cách trì hoãn thỏa mãn để đạt mục tiêu an toàn trong xã hội."
+    },
+    {
+      "id": "superego",
+      "order": 19,
+      "term_en": "Superego",
+      "term_vi": "Cái Siêu tôi (Siêu ngã)",
+      "module": "m2",
+      "category": "Phân tâm học (Freud)",
+      "definition_vi": "Cấu trúc đại diện cho lương tâm, chuẩn mực đạo đức và giá trị xã hội mà cá nhân tiếp thu từ gia đình và văn hóa.",
+      "example_vi": "Cảm giác tội lỗi xuất hiện khi hành vi trái với tiêu chuẩn của Siêu tôi."
+    },
+    {
+      "id": "defense-mechanisms",
+      "order": 20,
+      "term_en": "Defense Mechanisms",
+      "term_vi": "Cơ chế phòng vệ",
+      "module": "m2",
+      "category": "Phân tâm học (Freud)",
+      "definition_vi": "Các chiến lược vô thức của cái Tôi nhằm giảm lo âu bằng cách bóp méo hoặc phủ nhận thực tại (dồn nén, phóng chiếu, hợp lý hóa, thăng hoa).",
+      "example_vi": "Đổ lỗi thất bại cho người khác là biểu hiện của cơ chế phóng chiếu (projection)."
+    },
+    {
+      "id": "classical-conditioning",
+      "order": 21,
+      "term_en": "Classical Conditioning",
+      "term_vi": "Điều kiện hóa cổ điển",
+      "module": "m2",
+      "category": "Chủ nghĩa hành vi",
+      "definition_vi": "Quá trình học tập liên kết (do Pavlov phát hiện) khi kích thích trung tính được ghép cặp lặp lại với kích thích không điều kiện để tạo phản xạ mới.",
+      "example_vi": "Chó tiết nước bọt khi nghe tiếng chuông báo giờ ăn."
+    },
+    {
+      "id": "unconditioned-stimulus",
+      "order": 22,
+      "term_en": "Unconditioned Stimulus (US)",
+      "term_vi": "Kích thích không điều kiện",
+      "module": "m2",
+      "category": "Chủ nghĩa hành vi",
+      "definition_vi": "Kích thích tự nhiên gây ra phản ứng sinh học tự động mà không cần học trước.",
+      "example_vi": "Thức ăn trong thí nghiệm Pavlov là kích thích không điều kiện."
+    },
+    {
+      "id": "conditioned-stimulus",
+      "order": 23,
+      "term_en": "Conditioned Stimulus (CS)",
+      "term_vi": "Kích thích có điều kiện",
+      "module": "m2",
+      "category": "Chủ nghĩa hành vi",
+      "definition_vi": "Kích thích vốn trung tính nhưng sau khi ghép cặp với US sẽ tự kích hoạt phản ứng có điều kiện.",
+      "example_vi": "Tiếng chuông sau huấn luyện trở thành kích thích có điều kiện."
+    },
+    {
+      "id": "conditioned-response",
+      "order": 24,
+      "term_en": "Conditioned Response (CR)",
+      "term_vi": "Phản ứng có điều kiện",
+      "module": "m2",
+      "category": "Chủ nghĩa hành vi",
+      "definition_vi": "Phản ứng học được khi cơ thể tiếp nhận kích thích có điều kiện (CS).",
+      "example_vi": "Phản ứng tiết nước bọt chỉ khi nghe tiếng chuông."
+    },
+    {
+      "id": "operant-conditioning",
+      "order": 25,
+      "term_en": "Operant Conditioning",
+      "term_vi": "Điều kiện hóa tạo tác (hành vi)",
+      "module": "m2",
+      "category": "Chủ nghĩa hành vi (Skinner)",
+      "definition_vi": "Hình thức học tập qua hệ quả: hành vi được củng cố (thưởng) sẽ tăng tần suất, hành vi bị phạt sẽ giảm tần suất.",
+      "example_vi": "Chuột nhấn cần gạt trong hộp Skinner để nhận viên thức ăn."
+    },
+    {
+      "id": "positive-reinforcement",
+      "order": 26,
+      "term_en": "Positive Reinforcement",
+      "term_vi": "Củng cố tích cực",
+      "module": "m2",
+      "category": "Chủ nghĩa hành vi (Skinner)",
+      "definition_vi": "Tăng tần suất hành vi bằng cách trao thêm một kích thích mong muốn ngay sau hành vi đó.",
+      "example_vi": "Khen ngợi hoặc tặng điểm thưởng khi học sinh hoàn thành bài tập."
+    },
+    {
+      "id": "negative-reinforcement",
+      "order": 27,
+      "term_en": "Negative Reinforcement",
+      "term_vi": "Củng cố tiêu cực",
+      "module": "m2",
+      "category": "Chủ nghĩa hành vi (Skinner)",
+      "definition_vi": "Tăng tần suất hành vi bằng cách loại bỏ một kích thích khó chịu (khác với hình phạt!).",
+      "example_vi": "Thắt dây an toàn để tiếng bíp cảnh báo khó chịu trong xe ngừng kêu."
+    },
+    {
+      "id": "shaping",
+      "order": 28,
+      "term_en": "Shaping",
+      "term_vi": "Định hình hành vi",
+      "module": "m2",
+      "category": "Chủ nghĩa hành vi (Skinner)",
+      "definition_vi": "Kỹ thuật củng cố từng bước tiến gần dần đến hành vi mục tiêu phức tạp.",
+      "example_vi": "Huấn luyện chim bồ câu xoay vòng hoặc chơi bóng bàn bằng thưởng theo từng nấc nhỏ."
+    },
+    {
+      "id": "habituation",
+      "order": 29,
+      "term_en": "Habituation",
+      "term_vi": "Quen nhờn",
+      "module": "m2",
+      "category": "Học tập & Phát triển",
+      "definition_vi": "Sự suy giảm mức độ chú ý hoặc phản ứng khi một kích thích lặp đi lặp lại mà không mang thông tin mới hay nguy hiểm.",
+      "example_vi": "Trẻ sơ sinh nhìn ít dần vào bức tranh quen thuộc sau nhiều lần xem."
+    },
+    {
+      "id": "object-permanence",
+      "order": 30,
+      "term_en": "Object Permanence",
+      "term_vi": "Tính hằng định của vật thể",
+      "module": "m3",
+      "category": "Tâm lý học phát triển",
+      "definition_vi": "Nhận thức rằng đồ vật vẫn tiếp tục tồn tại ngay cả khi không nhìn thấy hay nghe thấy chúng.",
+      "example_vi": "Theo Piaget, trẻ dưới ~8 tháng thường nghĩ đồ chơi biến mất khi bị khăn che lại."
+    },
+    {
+      "id": "piagets-stages",
+      "order": 31,
+      "term_en": "Piaget's Stages of Development",
+      "term_vi": "Các giai đoạn phát triển nhận thức của Piaget",
+      "module": "m3",
+      "category": "Tâm lý học phát triển",
+      "definition_vi": "Mô hình 4 giai đoạn: Cảm giác-vận động (0–2t), Tiền thao tác (2–7t), Thao tác cụ thể (7–11t), Thao tác hình thức (12t+).",
+      "example_vi": "Trẻ giai đoạn tiền thao tác thường chưa hiểu nguyên lý bảo toàn thể tích."
+    },
+    {
+      "id": "assimilation",
+      "order": 32,
+      "term_en": "Assimilation",
+      "term_vi": "Đồng hóa (nhận thức)",
+      "module": "m3",
+      "category": "Tâm lý học phát triển",
+      "definition_vi": "Đưa thông tin hoặc trải nghiệm mới vào khuôn mẫu sơ đồ nhận thức (schema) đã có sẵn.",
+      "example_vi": "Trẻ biết con chó 4 chân nên thấy con mèo lần đầu cũng gọi là 'gâu gâu'."
+    },
+    {
+      "id": "accommodation",
+      "order": 33,
+      "term_en": "Accommodation",
+      "term_vi": "Điều ứng (nhận thức)",
+      "module": "m3",
+      "category": "Tâm lý học phát triển",
+      "definition_vi": "Điều chỉnh hoặc mở rộng sơ đồ nhận thức hiện có khi gặp thông tin mới không khớp với hiểu biết cũ.",
+      "example_vi": "Trẻ học phân biệt sự khác nhau giữa chó và mèo để lập sơ đồ mới."
+    },
+    {
+      "id": "attachment-theory",
+      "order": 34,
+      "term_en": "Attachment Theory",
+      "term_vi": "Thuyết gắn bó",
+      "module": "m3",
+      "category": "Phát triển xã hội",
+      "definition_vi": "Lý thuyết của Bowlby & Ainsworth về mối liên kết cảm xúc sâu sắc giữa trẻ nhỏ và người chăm sóc chính, ảnh hưởng tới các quan hệ suốt đời.",
+      "example_vi": "Thí nghiệm khỉ con của Harlow chứng minh sự ấm áp xúc giác quan trọng hơn chỉ cung cấp sữa."
+    },
+    {
+      "id": "strange-situation",
+      "order": 35,
+      "term_en": "Strange Situation",
+      "term_vi": "Tình huống lạ",
+      "module": "m3",
+      "category": "Phát triển xã hội",
+      "definition_vi": "Thí nghiệm của Mary Ainsworth đánh giá kiểu gắn bó của trẻ (an toàn, né tránh, lo âu/chống đối) khi mẹ rời đi và quay lại.",
+      "example_vi": "Trẻ gắn bó an toàn buồn khi mẹ đi nhưng nhanh chóng được vỗ về khi mẹ trở về."
+    },
+    {
+      "id": "theory-of-mind",
+      "order": 36,
+      "term_en": "Theory of Mind",
+      "term_vi": "Thuyết Tâm trí",
+      "module": "m3",
+      "category": "Nhận thức xã hội",
+      "definition_vi": "Khả năng suy luận và hiểu rằng người khác có niềm tin, mong muốn, kiến thức và góc nhìn riêng khác với bản thân mình.",
+      "example_vi": "Trẻ phát triển thuyết tâm trí rõ rệt quanh tuổi lên 4."
+    },
+    {
+      "id": "false-belief-task",
+      "order": 37,
+      "term_en": "False-Belief Task",
+      "term_vi": "Bài kiểm tra niềm tin sai",
+      "module": "m3",
+      "category": "Nhận thức xã hội",
+      "definition_vi": "Thí nghiệm kinh điển (như bài Sally–Anne) kiểm tra xem trẻ có hiểu người khác hành động theo niềm tin sai lầm của họ hay không.",
+      "example_vi": "Trẻ 4 tuổi đoán đúng Sally sẽ tìm viên bi ở chiếc giỏ nơi Sally để ban đầu."
+    },
+    {
+      "id": "universal-grammar",
+      "order": 38,
+      "term_en": "Universal Grammar",
+      "term_vi": "Ngữ pháp phổ quát",
+      "module": "m3",
+      "category": "Ngôn ngữ học tâm lý",
+      "definition_vi": "Giả thuyết của Noam Chomsky cho rằng con người sinh ra với cơ chế bẩm sinh quy định cấu trúc chung của mọi ngôn ngữ loài người.",
+      "example_vi": "Trẻ nhỏ tiếp thu ngữ pháp phức tạp nhanh chóng dù dữ liệu nghe được có hạn."
+    },
+    {
+      "id": "phoneme",
+      "order": 39,
+      "term_en": "Phoneme",
+      "term_vi": "Âm vị",
+      "module": "m3",
+      "category": "Ngôn ngữ học",
+      "definition_vi": "Đơn vị âm thanh nhỏ nhất có chức năng phân biệt nghĩa trong một ngôn ngữ.",
+      "example_vi": "Trẻ sơ sinh phân biệt được mọi âm vị thế giới nhưng thu hẹp dần về tiếng mẹ đẻ quanh 1 tuổi."
+    },
+    {
+      "id": "morpheme",
+      "order": 40,
+      "term_en": "Morpheme",
+      "term_vi": "Hình vị",
+      "module": "m3",
+      "category": "Ngôn ngữ học",
+      "definition_vi": "Đơn vị nhỏ nhất mang nghĩa hoặc chức năng ngữ pháp trong ngôn ngữ (từ gốc, tiền tố, hậu tố).",
+      "example_vi": "Trong tiếng Anh, 'unbelievable' gồm 3 hình vị: un + believe + able."
+    },
+    {
+      "id": "syntax",
+      "order": 41,
+      "term_en": "Syntax",
+      "term_vi": "Cú pháp",
+      "module": "m3",
+      "category": "Ngôn ngữ học",
+      "definition_vi": "Hệ thống quy tắc sắp xếp từ và cụm từ thành câu có nghĩa và đúng ngữ pháp.",
+      "example_vi": "Quy tắc cú pháp tạo nên tính đệ quy — khả năng diễn đạt vô hạn ý tưởng từ hữu hạn từ."
+    },
+    {
+      "id": "critical-period",
+      "order": 42,
+      "term_en": "Critical Period",
+      "term_vi": "Giai đoạn nhạy cảm (Giai đoạn then chốt)",
+      "module": "m3",
+      "category": "Phát triển & Ngôn ngữ",
+      "definition_vi": "Khoảng thời gian sinh học tối ưu (từ sơ sinh đến trước dậy thì) để tiếp thu ngôn ngữ tự nhiên đạt chuẩn bản ngữ.",
+      "example_vi": "Trẻ học ngôn ngữ thứ hai sau tuổi dậy thì thường khó đạt phát âm và ngữ pháp tự nhiên như trẻ nhỏ."
+    },
+    {
+      "id": "perception",
+      "order": 43,
+      "term_en": "Perception",
+      "term_vi": "Tri giác",
+      "module": "m4",
+      "category": "Tâm lý học nhận thức",
+      "definition_vi": "Quá trình não bộ tổ chức, diễn giải và gán ý nghĩa cho các tín hiệu cảm giác từ môi trường.",
+      "example_vi": "Cảm giác là tiếp nhận ánh sáng; tri giác là nhận ra đó là khuôn mặt người thân."
+    },
+    {
+      "id": "bottom-up-processing",
+      "order": 44,
+      "term_en": "Bottom-Up Processing",
+      "term_vi": "Xử lý từ dưới lên",
+      "module": "m4",
+      "category": "Tri giác",
+      "definition_vi": "Quá trình tri giác khởi đi từ các đặc điểm vật lý thô của kích thích (cạnh, màu, âm sắc) rồi lắp ghép thành tổng thể.",
+      "example_vi": "Nhận diện từng nét chữ khi đọc một từ lạ hoàn toàn."
+    },
+    {
+      "id": "top-down-processing",
+      "order": 45,
+      "term_en": "Top-Down Processing",
+      "term_vi": "Xử lý từ trên xuống",
+      "module": "m4",
+      "category": "Tri giác",
+      "definition_vi": "Quá trình tri giác chịu ảnh hưởng bởi kinh nghiệm, kỳ vọng, ngữ cảnh và tri thức sẵn có của người quan sát.",
+      "example_vi": "Đọc hiểu nhanh dòng chữ bị mất vài nét dựa vào ngữ cảnh câu."
+    },
+    {
+      "id": "gestalt-principles",
+      "order": 46,
+      "term_en": "Gestalt Principles",
+      "term_vi": "Nguyên lý Gestalt",
+      "module": "m4",
+      "category": "Tri giác",
+      "definition_vi": "Các quy luật bẩm sinh của hệ thị giác khi nhóm các phần tử thành chỉnh thể (gần gũi, tương đồng, khép kín, liên tục tốt).",
+      "example_vi": "Não tự nối các nét đứt thành một hình tam giác hoàn chỉnh."
+    },
+    {
+      "id": "binocular-disparity",
+      "order": 47,
+      "term_en": "Binocular Disparity",
+      "term_vi": "Sai biệt hai mắt",
+      "module": "m4",
+      "category": "Tri giác chiều sâu",
+      "definition_vi": "Sự khác biệt nhẹ giữa hình ảnh trên võng mạc mắt trái và mắt phải, giúp não bộ tính toán độ sâu không gian 3D.",
+      "example_vi": "Vật càng gần thì độ sai biệt giữa hai mắt càng lớn."
+    },
+    {
+      "id": "visual-agnosia",
+      "order": 48,
+      "term_en": "Visual Agnosia",
+      "term_vi": "Chứng mất nhận thức thị giác",
+      "module": "m4",
+      "category": "Thần kinh nhận thức",
+      "definition_vi": "Rối loạn do tổn thương vỏ não khiến người bệnh vẫn nhìn rõ chi tiết vật thể nhưng không nhận diện được đồ vật hay khuôn mặt đó là gì.",
+      "example_vi": "Người mắc chứng prosopagnosia nhìn rõ mắt mũi miệng nhưng không nhận ra mặt người quen."
+    },
+    {
+      "id": "attention",
+      "order": 49,
+      "term_en": "Attention",
+      "term_vi": "Sự chú ý",
+      "module": "m4",
+      "category": "Nhận thức",
+      "definition_vi": "Cơ chế chọn lọc nguồn lực nhận thức hữu hạn để tập trung vào một thông tin và lọc bỏ các nhiễu khác.",
+      "example_vi": "Hiệu ứng tiệc cocktail: vẫn nghe thấy tên mình trong phòng ồn ào."
+    },
+    {
+      "id": "stroop-effect",
+      "order": 50,
+      "term_en": "Stroop Effect",
+      "term_vi": "Hiệu ứng Stroop",
+      "module": "m4",
+      "category": "Chú ý & Kiểm soát nhận thức",
+      "definition_vi": "Hiện tượng phản ứng chậm và dễ nhầm khi phải gọi tên màu mực in xung đột với nghĩa của từ chỉ màu đó (ví dụ chữ 'ĐỎ' in bằng mực xanh).",
+      "example_vi": "Chứng minh việc đọc chữ diễn ra tự động và khó ức chế hơn nhận diện màu."
+    },
+    {
+      "id": "inattentional-blindness",
+      "order": 51,
+      "term_en": "Inattentional Blindness",
+      "term_vi": "Mù do không chú ý",
+      "module": "m4",
+      "category": "Chú ý",
+      "definition_vi": "Không nhận ra sự hiện diện của vật thể nổi bật ngay trước mắt khi tâm trí đang dồn toàn bộ chú ý vào nhiệm vụ khác.",
+      "example_vi": "Thí nghiệm 'con khỉ đột vô hình': nửa số người đếm đường chuyền bóng không thấy người mặc đồ khỉ đột đi qua."
+    },
+    {
+      "id": "change-blindness",
+      "order": 52,
+      "term_en": "Change Blindness",
+      "term_vi": "Mù thay đổi",
+      "module": "m4",
+      "category": "Chú ý & Trí nhớ",
+      "definition_vi": "Không phát hiện ra sự thay đổi lớn trong cảnh vật sau một khoảng gián đoạn thị giác ngắn.",
+      "example_vi": "Người qua đường không nhận ra người hỏi đường đã bị tráo đổi sau khi tấm bảng che ngang."
+    },
+    {
+      "id": "sensory-memory",
+      "order": 53,
+      "term_en": "Sensory Memory",
+      "term_vi": "Trí nhớ cảm giác",
+      "module": "m4",
+      "category": "Trí nhớ",
+      "definition_vi": "Kho lưu giữ siêu ngắn (vài trăm mili-giây với thị giác, vài giây với thính giác) bản sao thô của kích thích giác quan.",
+      "example_vi": "Vệt sáng của que pháo hoa quay nhanh trong đêm là nhờ trí nhớ biểu tượng (iconic memory)."
+    },
+    {
+      "id": "working-memory",
+      "order": 54,
+      "term_en": "Working Memory",
+      "term_vi": "Trí nhớ làm việc (Trí nhớ ngắn hạn)",
+      "module": "m4",
+      "category": "Trí nhớ",
+      "definition_vi": "Hệ thống lưu giữ tạm thời và thao tác trực tiếp trên thông tin đang sử dụng (dung lượng giới hạn khoảng 4–7 đơn vị).",
+      "example_vi": "Nhẩm giữ dãy số điện thoại trong đầu để bấm gọi ngay."
+    },
+    {
+      "id": "long-term-memory",
+      "order": 55,
+      "term_en": "Long-Term Memory",
+      "term_vi": "Trí nhớ dài hạn",
+      "module": "m4",
+      "category": "Trí nhớ",
+      "definition_vi": "Kho lưu trữ thông tin, kỹ năng và kinh nghiệm bền vững với dung lượng gần như vô hạn.",
+      "example_vi": "Bao gồm trí nhớ tường minh (episodic/semantic) và trí nhớ tiềm ẩn (procedural)."
+    },
+    {
+      "id": "episodic-memory",
+      "order": 56,
+      "term_en": "Episodic Memory",
+      "term_vi": "Trí nhớ sự kiện (tự truyện)",
+      "module": "m4",
+      "category": "Trí nhớ dài hạn",
+      "definition_vi": "Trí nhớ về các sự kiện cá nhân cụ thể gắn với thời gian và địa điểm đã trải qua.",
+      "example_vi": "Nhớ lại buổi lễ tốt nghiệp hoặc chuyến du lịch đầu tiên."
+    },
+    {
+      "id": "semantic-memory",
+      "order": 57,
+      "term_en": "Semantic Memory",
+      "term_vi": "Trí nhớ ngữ nghĩa",
+      "module": "m4",
+      "category": "Trí nhớ dài hạn",
+      "definition_vi": "Trí nhớ về kiến thức chung, khái niệm, sự kiện khách quan về thế giới mà không cần nhớ lúc nào mình học.",
+      "example_vi": "Biết thủ đô của Pháp là Paris hoặc ý nghĩa từ 'synapse'."
+    },
+    {
+      "id": "procedural-memory",
+      "order": 58,
+      "term_en": "Procedural Memory",
+      "term_vi": "Trí nhớ quy trình (kỹ năng)",
+      "module": "m4",
+      "category": "Trí nhớ tiềm ẩn",
+      "definition_vi": "Trí nhớ vô thức về cách thực hiện các kỹ năng vận động và thói quen.",
+      "example_vi": "Biết đi xe đạp, đánh máy mười ngón mà không cần nghĩ từng bước."
+    },
+    {
+      "id": "encoding-retrieval",
+      "order": 59,
+      "term_en": "Encoding, Consolidation & Retrieval",
+      "term_vi": "Mã hóa, Củng cố & Truy xuất",
+      "module": "m4",
+      "category": "Quy trình trí nhớ",
+      "definition_vi": "Ba giai đoạn xử lý trí nhớ: đưa thông tin vào (encoding), ổn định dấu vết thần kinh (consolidation) và gọi lại khi cần (retrieval).",
+      "example_vi": "Ngủ đủ giấc đóng vai trò then chốt cho quá trình củng cố trí nhớ."
+    },
+    {
+      "id": "retrograde-amnesia",
+      "order": 60,
+      "term_en": "Retrograde Amnesia",
+      "term_vi": "Chứng quên ngược chiều",
+      "module": "m4",
+      "category": "Rối loạn trí nhớ",
+      "definition_vi": "Mất khả năng nhớ lại các ký ức đã hình thành trước thời điểm chấn thương hay tổn thương não.",
+      "example_vi": "Quên toàn bộ sự kiện vài năm trước tai nạn."
+    },
+    {
+      "id": "anterograde-amnesia",
+      "order": 61,
+      "term_en": "Anterograde Amnesia",
+      "term_vi": "Chứng quên thuận chiều",
+      "module": "m4",
+      "category": "Rối loạn trí nhớ",
+      "definition_vi": "Mất khả năng hình thành ký ức tường minh dài hạn mới sau thời điểm tổn thương não (như hồi hải mã), dù ký ức cũ vẫn còn.",
+      "example_vi": "Bệnh nhân H.M. quên ngay cuộc trò chuyện mới diễn ra vài phút trước."
+    },
+    {
+      "id": "false-memory",
+      "order": 62,
+      "term_en": "False Memory",
+      "term_vi": "Ký ức sai lệch (Ký ức giả)",
+      "module": "m4",
+      "category": "Trí nhớ",
+      "definition_vi": "Hồi ức sống động về một sự kiện chưa từng xảy ra hoặc bị bóp méo hoàn toàn so với thực tế do cơ chế tái cấu trúc của trí nhớ.",
+      "example_vi": "Trí nhớ con người vận hành giống Wikipedia có thể bị chỉnh sửa hơn là máy quay phim."
+    },
+    {
+      "id": "misinformation-effect",
+      "order": 63,
+      "term_en": "Misinformation Effect",
+      "term_vi": "Hiệu ứng thông tin sai lệch",
+      "module": "m4",
+      "category": "Trí nhớ (Elizabeth Loftus)",
+      "definition_vi": "Hiện tượng thông tin gây nhiễu xuất hiện sau sự kiện làm biến đổi ký ức của nhân chứng về sự kiện gốc.",
+      "example_vi": "Dùng từ 'đâm sầm' thay cho 'va chạm' khiến nhân chứng nhớ tốc độ xe cao hơn thực tế."
+    },
+    {
+      "id": "evolutionary-psychology",
+      "order": 64,
+      "term_en": "Evolutionary Psychology",
+      "term_vi": "Tâm lý học tiến hóa",
+      "module": "m5",
+      "category": "Tiến hóa & Hành vi",
+      "definition_vi": "Hướng tiếp cận giải thích các cơ chế tâm trí phổ quát như những thích nghi được chọn lọc tự nhiên giữ lại qua lịch sử tiến hóa.",
+      "example_vi": "Nỗi sợ rắn, nhện dễ hình thành hơn sợ ổ cắm điện do áp lực sinh tồn tổ tiên."
+    },
+    {
+      "id": "kin-selection",
+      "order": 65,
+      "term_en": "Kin Selection",
+      "term_vi": "Chọn lọc thân tộc",
+      "module": "m5",
+      "category": "Tâm lý học tiến hóa",
+      "definition_vi": "Xu hướng hy sinh hoặc ưu tiên giúp đỡ họ hàng huyết thống nhằm bảo toàn và truyền lại các gen chung.",
+      "example_vi": "Cha mẹ và anh chị em ruột sẵn sàng chấp nhận rủi ro lớn để cứu nhau."
+    },
+    {
+      "id": "reciprocal-altruism",
+      "order": 66,
+      "term_en": "Reciprocal Altruism",
+      "term_vi": "Vị tha có đi có lại",
+      "module": "m5",
+      "category": "Tâm lý học tiến hóa",
+      "definition_vi": "Hành vi giúp đỡ người không cùng huyết thống với kỳ vọng được đền đáp lại trong tương lai.",
+      "example_vi": "Hợp tác chia sẻ thức ăn hay công cụ trong cộng đồng tạo lợi ích sống còn cho cả hai bên."
+    },
+    {
+      "id": "basic-emotions",
+      "order": 67,
+      "term_en": "Basic Emotions",
+      "term_vi": "Các cảm xúc cơ bản",
+      "module": "m5",
+      "category": "Cảm xúc (Paul Ekman)",
+      "definition_vi": "Nhóm cảm xúc phổ quát trên toàn nhân loại với biểu cảm khuôn mặt đặc trưng: vui, buồn, sợ hãi, giận dữ, ghê tởm, ngạc nhiên.",
+      "example_vi": "Biểu cảm sợ hãi hay ghê tởm được nhận diện tương đồng ở các nền văn hóa tách biệt."
+    },
+    {
+      "id": "facial-feedback",
+      "order": 68,
+      "term_en": "Facial Feedback Hypothesis",
+      "term_vi": "Giả thuyết phản hồi khuôn mặt",
+      "module": "m5",
+      "category": "Cảm xúc",
+      "definition_vi": "Giả thuyết cho rằng chuyển động cơ mặt khi biểu cảm có thể gửi tín hiệu ngược lại ảnh hưởng tới trải nghiệm cảm xúc bên trong.",
+      "example_vi": "Giữ bút bằng răng (tạo dáng cười) làm người tham gia thấy truyện tranh hài hước hơn."
+    },
+    {
+      "id": "moral-psychology",
+      "order": 69,
+      "term_en": "Moral Psychology",
+      "term_vi": "Tâm lý học đạo đức",
+      "module": "m5",
+      "category": "Đạo đức & Xã hội",
+      "definition_vi": "Nghiên cứu nguồn gốc bẩm sinh và xã hội của phán xét đúng-sai, công bằng, đồng cảm và ghê tởm đạo đức.",
+      "example_vi": "Ngay cả trẻ nhỏ dưới 1 tuổi đã tỏ ra thích nhân vật giúp đỡ hơn nhân vật cản trở."
+    },
+    {
+      "id": "trolley-problem",
+      "order": 70,
+      "term_en": "Trolley Problem",
+      "term_vi": "Bài toán xe điện (Tình huống nan giải đạo đức)",
+      "module": "m5",
+      "category": "Đạo đức",
+      "definition_vi": "Thí nghiệm tư duy đối chiếu giữa phán xét vị lợi (gạt cần cứu 5 người đổi lấy 1 người) và rào cản cảm xúc trực tiếp (đẩy 1 người xuống đường ray).",
+      "example_vi": "Cho thấy phán xét đạo đức chịu chi phối bởi cả lý trí tính toán lẫn phản ứng cảm xúc tức thời."
+    },
+    {
+      "id": "social-psychology",
+      "order": 71,
+      "term_en": "Social Psychology",
+      "term_vi": "Tâm lý học xã hội",
+      "module": "m5",
+      "category": "Tâm lý học xã hội",
+      "definition_vi": "Khoa học nghiên cứu cách suy nghĩ, cảm xúc và hành vi của cá nhân chịu tác động bởi sự hiện diện thực tế hoặc tưởng tượng của người khác.",
+      "example_vi": "Sức mạnh tình huống thường lớn hơn dự đoán của con người về tính cách cá nhân."
+    },
+    {
+      "id": "attribution-theory",
+      "order": 72,
+      "term_en": "Attribution Theory",
+      "term_vi": "Thuyết quy gán",
+      "module": "m5",
+      "category": "Nhận thức xã hội",
+      "definition_vi": "Cách con người giải thích nguyên nhân hành vi của bản thân và người khác là do yếu tố bên trong (tính cách) hay bên ngoài (hoàn cảnh).",
+      "example_vi": "Đoán xem bạn đi muộn vì lười biếng hay vì kẹt xe."
+    },
+    {
+      "id": "fundamental-attribution-error",
+      "order": 73,
+      "term_en": "Fundamental Attribution Error",
+      "term_vi": "Lỗi quy gán cơ bản",
+      "module": "m5",
+      "category": "Thiên kiến nhận thức",
+      "definition_vi": "Xu hướng đánh giá quá cao yếu tố tính cách bên trong và xem nhẹ hoàn cảnh bên ngoài khi giải thích hành vi người khác.",
+      "example_vi": "Thấy người khác cáu gắt liền kết luận họ xấu tính, nhưng khi mình cáu gắt lại giải thích do áp lực công việc."
+    },
+    {
+      "id": "cognitive-dissonance",
+      "order": 74,
+      "term_en": "Cognitive Dissonance",
+      "term_vi": "Bất hòa nhận thức",
+      "module": "m5",
+      "category": "Tâm lý học xã hội (Festinger)",
+      "definition_vi": "Trạng thái khó chịu tâm lý khi hai niềm tin mâu thuẫn nhau hoặc khi hành vi trái ngược với thái độ — thúc đẩy con người tự thay đổi suy nghĩ để hợp lý hóa.",
+      "example_vi": "Người hút thuốc tự thuyết phục mình rằng số liệu rủi ro bị phóng đại để giảm căng thẳng."
+    },
+    {
+      "id": "spotlight-effect",
+      "order": 75,
+      "term_en": "Spotlight Effect",
+      "term_vi": "Hiệu ứng đèn sân khấu",
+      "module": "m5",
+      "category": "Nhận thức về bản thân",
+      "definition_vi": "Xu hướng phóng đại mức độ người xung quanh chú ý và đánh giá ngoại hình hay lỗi lầm nhỏ của bản thân mình.",
+      "example_vi": "Lo lắng cả ngày vì vết bẩn nhỏ trên áo dù phần lớn mọi người không hề để ý."
+    },
+    {
+      "id": "conformity",
+      "order": 76,
+      "term_en": "Conformity",
+      "term_vi": "Sự tuân theo đám đông (A dua)",
+      "module": "m5",
+      "category": "Ảnh hưởng xã hội",
+      "definition_vi": "Thay đổi hành vi hoặc niềm tin để khớp với chuẩn mực của nhóm dù không bị ép buộc trực tiếp.",
+      "example_vi": "Đi ngược hay quay mặt giống số đông trong thang máy."
+    },
+    {
+      "id": "asch-experiment",
+      "order": 77,
+      "term_en": "Asch Experiment",
+      "term_vi": "Thí nghiệm đường thẳng của Asch",
+      "module": "m5",
+      "category": "Ảnh hưởng xã hội",
+      "definition_vi": "Thí nghiệm kinh điển chứng minh nhiều người sẵn sàng trả lời sai rõ ràng về độ dài đoạn thẳng để không bị lạc lõng khỏi nhóm diễn viên đóng thế.",
+      "example_vi": "Chỉ cần có một đồng minh trả lời đúng, tỷ lệ a dua sai giảm đi rất mạnh."
+    },
+    {
+      "id": "obedience",
+      "order": 78,
+      "term_en": "Obedience",
+      "term_vi": "Sự phục tùng quyền uy",
+      "module": "m5",
+      "category": "Ảnh hưởng xã hội",
+      "definition_vi": "Tuân theo mệnh lệnh trực tiếp từ một nhân vật có thẩm quyền hoặc địa vị cao hơn.",
+      "example_vi": "Khác với conformity (áp lực ngang hàng), obedience đến từ yêu cầu có thứ bậc."
+    },
+    {
+      "id": "milgram-experiment",
+      "order": 79,
+      "term_en": "Milgram Experiment",
+      "term_vi": "Thí nghiệm giật điện của Milgram",
+      "module": "m5",
+      "category": "Ảnh hưởng xã hội",
+      "definition_vi": "Thí nghiệm gây chấn động cho thấy ~65% người bình thường tiếp tục bấm mức điện cao nhất (450V giả định) theo chỉ dẫn của nhà nghiên cứu mặc áo blouse.",
+      "example_vi": "Chứng minh bối cảnh quyền uy có thể lấn át lương tâm cá nhân."
+    },
+    {
+      "id": "bystander-effect",
+      "order": 80,
+      "term_en": "Bystander Effect",
+      "term_vi": "Hiệu ứng người ngoài cuộc",
+      "module": "m5",
+      "category": "Hành vi xã hội",
+      "definition_vi": "Hiện tượng mỗi cá nhân ít có khả năng ra tay giúp đỡ nạn nhân hơn khi có nhiều người chứng kiến xung quanh.",
+      "example_vi": "Vụ án Kitty Genovese khởi nguồn cho loạt nghiên cứu về hiệu ứng này."
+    },
+    {
+      "id": "diffusion-of-responsibility",
+      "order": 81,
+      "term_en": "Diffusion of Responsibility",
+      "term_vi": "Sự phân tán trách nhiệm",
+      "module": "m5",
+      "category": "Hành vi xã hội",
+      "definition_vi": "Cơ chế tâm lý khiến mỗi người cảm thấy trách nhiệm cá nhân giảm đi khi ở trong đám đông vì nghĩ 'chắc ai đó khác sẽ làm'.",
+      "example_vi": "Để tăng cơ hội được cứu giúp, hãy chỉ đích danh một người cụ thể thay vì kêu cứu chung chung."
+    },
+    {
+      "id": "ingroup-outgroup-bias",
+      "order": 82,
+      "term_en": "In-group / Out-group Bias",
+      "term_vi": "Thiên vị nội nhóm / ngoại nhóm",
+      "module": "m5",
+      "category": "Quan hệ liên nhóm",
+      "definition_vi": "Xu hướng ưu ái người thuộc nhóm của mình ('chúng ta') và đánh giá đồng nhất hoặc khắt khe hơn với người ngoài nhóm ('họ').",
+      "example_vi": "Thí nghiệm nhóm tối thiểu (Minimal Group Paradigm) cho thấy chỉ chia ngẫu nhiên theo tung đồng xu cũng đủ tạo thiên vị."
+    },
+    {
+      "id": "stereotype",
+      "order": 83,
+      "term_en": "Stereotype",
+      "term_vi": "Định kiến khuôn mẫu (Rập khuôn)",
+      "module": "m5",
+      "category": "Nhận thức xã hội",
+      "definition_vi": "Niềm tin khái quát hóa quá mức về đặc điểm của toàn bộ một nhóm xã hội, có thể là tích cực, trung tính hoặc tiêu cực.",
+      "example_vi": "Khái quát hóa cứng nhắc bỏ qua sự đa dạng giữa các cá nhân trong nhóm."
+    },
+    {
+      "id": "implicit-bias",
+      "order": 84,
+      "term_en": "Implicit Bias",
+      "term_vi": "Thiên kiến ẩn",
+      "module": "m5",
+      "category": "Nhận thức xã hội",
+      "definition_vi": "Thái độ hoặc liên kết định kiến vận hành tự động ở mức vô thức, đôi khi trái ngược với giá trị bình đẳng mà cá nhân tuyên bố có ý thức.",
+      "example_vi": "Đo lường thông qua Bài kiểm tra Liên kết Ngầm (IAT - Implicit Association Test)."
+    },
+    {
+      "id": "halo-effect",
+      "order": 85,
+      "term_en": "Halo Effect",
+      "term_vi": "Hiệu ứng hào quang",
+      "module": "m5",
+      "category": "Thiên kiến nhận thức",
+      "definition_vi": "Xu hướng lấy một ấn tượng tích cực nổi bật (như ngoại hình ưa nhìn hay bằng cấp danh giá) để suy diễn người đó cũng tốt ở các phẩm chất khác.",
+      "example_vi": "Cho rằng người ăn mặc lịch sự, thu hút thì cũng trung thực và thông minh hơn."
+    },
+    {
+      "id": "psychometrics",
+      "order": 86,
+      "term_en": "Psychometrics",
+      "term_vi": "Trắc nghiệm học tâm lý",
+      "module": "m6",
+      "category": "Đo lường tâm lý",
+      "definition_vi": "Lĩnh vực thiết kế, chuẩn hóa và kiểm định công cụ đo lường năng lực trí tuệ, nhân cách và đặc điểm tâm lý.",
+      "example_vi": "Xây dựng các thang đo chuẩn hóa như WAIS hoặc Big Five."
+    },
+    {
+      "id": "reliability",
+      "order": 87,
+      "term_en": "Reliability",
+      "term_vi": "Độ tin cậy",
+      "module": "m6",
+      "category": "Đo lường tâm lý",
+      "definition_vi": "Mức độ ổn định và nhất quán của kết quả đo lường khi lặp lại phép đo trong điều kiện tương tự.",
+      "example_vi": "Một chiếc cân chỉ cùng một con số mỗi lần bước lên là có độ tin cậy cao."
+    },
+    {
+      "id": "validity",
+      "order": 88,
+      "term_en": "Validity",
+      "term_vi": "Độ hiệu lực (Độ giá trị)",
+      "module": "m6",
+      "category": "Đo lường tâm lý",
+      "definition_vi": "Mức độ bài kiểm tra thực sự đo đúng khái niệm hoặc năng lực mà nó tuyên bố đo lường.",
+      "example_vi": "Bài đo cần vừa tin cậy vừa có giá trị dự báo kết quả thực tế."
+    },
+    {
+      "id": "iq",
+      "order": 89,
+      "term_en": "Intelligence Quotient (IQ)",
+      "term_vi": "Chỉ số thông minh (IQ)",
+      "module": "m6",
+      "category": "Trí tuệ",
+      "definition_vi": "Điểm số chuẩn hóa phản ánh năng lực nhận thức tổng quát so với nhóm cùng độ tuổi (trung bình = 100, độ lệch chuẩn = 15).",
+      "example_vi": "Bài kiểm tra IQ dự đoán khá tốt thành tích học tập và hiệu suất công việc."
+    },
+    {
+      "id": "general-intelligence",
+      "order": 90,
+      "term_en": "General Intelligence (g)",
+      "term_vi": "Trí tuệ tổng quát (nhân tố g)",
+      "module": "m6",
+      "category": "Trí tuệ (Spearman)",
+      "definition_vi": "Năng lực nhận thức nền tảng chung chi phối hiệu suất trên hầu hết các bài kiểm tra ngôn ngữ, logic và không gian.",
+      "example_vi": "Người đạt điểm cao ở toán học thường có xu hướng đạt điểm cao ở suy luận ngôn từ."
+    },
+    {
+      "id": "big-five",
+      "order": 91,
+      "term_en": "Big Five (OCEAN)",
+      "term_vi": "Mô hình 5 yếu tố nhân cách lớn",
+      "module": "m6",
+      "category": "Nhân cách",
+      "definition_vi": "Khung mô tả nhân cách được kiểm chứng vững chắc nhất gồm: Cởi mở (Openness), Tận tâm (Conscientiousness), Hướng ngoại (Extraversion), Dễ chịu (Agreeableness), Nhạy cảm tâm lý (Neuroticism).",
+      "example_vi": "Tính tận tâm (Conscientiousness) là yếu tố dự báo mạnh nhất cho tuổi thọ và kết quả nghề nghiệp."
+    },
+    {
+      "id": "heritability",
+      "order": 92,
+      "term_en": "Heritability",
+      "term_vi": "Hệ số di truyền",
+      "module": "m6",
+      "category": "Di truyền hành vi",
+      "definition_vi": "Tỷ lệ biến thiên của một đặc điểm trong một quần thể cụ thể được giải thích bởi khác biệt gen (không phải tỷ lệ gen quyết định ở 1 cá nhân).",
+      "example_vi": "Hệ số di truyền của trí thông minh và nhân cách thường nằm khoảng 40–70%."
+    },
+    {
+      "id": "behavioral-genetics",
+      "order": 93,
+      "term_en": "Behavioral Genetics",
+      "term_vi": "Di truyền học hành vi",
+      "module": "m6",
+      "category": "Sinh học & Nhân cách",
+      "definition_vi": "Ngành nghiên cứu mức độ ảnh hưởng tương đối của yếu tố di truyền và môi trường lên hành vi, trí tuệ và bệnh lý tâm thần.",
+      "example_vi": "Phân biệt môi trường chia sẻ (cùng gia đình) và môi trường không chia sẻ (bạn bè, trải nghiệm riêng)."
+    },
+    {
+      "id": "twin-studies",
+      "order": 94,
+      "term_en": "Twin Studies",
+      "term_vi": "Nghiên cứu song sinh",
+      "module": "m6",
+      "category": "Di truyền học hành vi",
+      "definition_vi": "Phương pháp so sánh cặp song sinh cùng trứng (100% gen giống nhau) và khác trứng (50% gen), kể cả khi được nuôi tách biệt.",
+      "example_vi": "Cho thấy ảnh hưởng đáng kể của di truyền lên cả nhân cách lẫn nguy cơ rối loạn tâm thần."
+    },
+    {
+      "id": "dsm-5",
+      "order": 95,
+      "term_en": "DSM-5",
+      "term_vi": "Cẩm nang Chẩn đoán & Thống kê Rối loạn Tâm thần (DSM-5)",
+      "module": "m6",
+      "category": "Tâm lý học lâm sàng",
+      "definition_vi": "Hệ thống phân loại tiêu chuẩn của Hiệp hội Tâm thần học Hoa Kỳ dùng để chẩn đoán các rối loạn tâm thần dựa trên cụm triệu chứng.",
+      "example_vi": "Cung cấp tiêu chí thống nhất cho bác sĩ lâm sàng và nhà nghiên cứu."
+    },
+    {
+      "id": "anxiety-disorders",
+      "order": 96,
+      "term_en": "Anxiety Disorders",
+      "term_vi": "Rối loạn lo âu",
+      "module": "m6",
+      "category": "Tâm lý học lâm sàng",
+      "definition_vi": "Nhóm rối loạn đặc trưng bởi nỗi sợ hãi hoặc lo lắng dai dẳng, quá mức gây suy giảm chức năng sinh hoạt hàng ngày.",
+      "example_vi": "Khác với lo lắng bình thường trước kỳ thi, rối loạn lo âu kéo dài và vượt khỏi kiểm soát."
+    },
+    {
+      "id": "phobia",
+      "order": 97,
+      "term_en": "Phobia",
+      "term_vi": "Ám ảnh sợ đặc hiệu",
+      "module": "m6",
+      "category": "Rối loạn lo âu",
+      "definition_vi": "Nỗi sợ hãi mãnh liệt, phi lý và kéo dài đối với một đối tượng hoặc tình huống cụ thể (nhện, độ cao, không gian kín, giao tiếp xã hội).",
+      "example_vi": "Người mắc chứng sợ xã hội tránh né phát biểu vì sợ bị đánh giá gay gắt."
+    },
+    {
+      "id": "panic-disorder",
+      "order": 98,
+      "term_en": "Panic Disorder",
+      "term_vi": "Rối loạn hoảng sợ",
+      "module": "m6",
+      "category": "Rối loạn lo âu",
+      "definition_vi": "Tình trạng xuất hiện các cơn hoảng loạn bất ngờ lặp đi lặp lại kèm tim đập nhanh, khó thở, chóng mặt và nỗi sợ lặp lại cơn tiếp theo.",
+      "example_vi": "Người bệnh thường lầm tưởng cơn hoảng loạn là nhồi máu cơ tim."
+    },
+    {
+      "id": "ocd",
+      "order": 99,
+      "term_en": "Obsessive-Compulsive Disorder (OCD)",
+      "term_vi": "Rối loạn ám ảnh cưỡng chế",
+      "module": "m6",
+      "category": "Tâm lý học lâm sàng",
+      "definition_vi": "Rối loạn gồm các ý nghĩ xâm nhập gây lo âu (ám ảnh) và hành vi lặp lại nhằm xoa dịu tạm thời nỗi lo đó (cưỡng chế).",
+      "example_vi": "Kiểm tra khóa cửa hoặc rửa tay hàng chục lần mỗi giờ do sợ nhiễm bẩn."
+    },
+    {
+      "id": "ptsd",
+      "order": 100,
+      "term_en": "Post-Traumatic Stress Disorder (PTSD)",
+      "term_vi": "Rối loạn căng thẳng sau sang chấn",
+      "module": "m6",
+      "category": "Tâm lý học lâm sàng",
+      "definition_vi": "Rối loạn khởi phát sau trải nghiệm đe dọa tính mạng/sang chấn nặng, gồm hồi tưởng xâm nhập (flashback), ác mộng, né tránh và cảnh giác quá mức.",
+      "example_vi": "Thường gặp ở cựu chiến binh hoặc nạn nhân tai nạn, bạo lực nghiêm trọng."
+    },
+    {
+      "id": "major-depressive-disorder",
+      "order": 101,
+      "term_en": "Major Depressive Disorder",
+      "term_vi": "Rối loạn trầm cảm chủ yếu",
+      "module": "m6",
+      "category": "Rối loạn khí sắc",
+      "definition_vi": "Rối loạn kéo dài tối thiểu 2 tuần với khí sắc trầm buồn sâu sắc, mất hứng thú mọi hoạt động (anhedonia), rối loạn ngủ/ăn và ý nghĩ tuyệt vọng.",
+      "example_vi": "Là sự kết hợp của yếu tố sinh học, nhận thức tiêu cực (Beck) và tác nhân stress."
+    },
+    {
+      "id": "bipolar-disorder",
+      "order": 102,
+      "term_en": "Bipolar Disorder",
+      "term_vi": "Rối loạn lưỡng cực",
+      "module": "m6",
+      "category": "Rối loạn khí sắc",
+      "definition_vi": "Rối loạn đặc trưng bởi sự dao động giữa giai đoạn trầm cảm sâu và giai đoạn hưng cảm (năng lượng bùng nổ, ít ngủ, tự tin quá mức, liều lĩnh).",
+      "example_vi": "Có yếu tố di truyền cao và thường điều trị kết hợp ổn định khí sắc."
+    },
+    {
+      "id": "schizophrenia",
+      "order": 103,
+      "term_en": "Schizophrenia",
+      "term_vi": "Tâm thần phân liệt",
+      "module": "m6",
+      "category": "Rối loạn loạn thần",
+      "definition_vi": "Rối loạn tâm thần nặng làm đứt gãy khả năng nhận thức thực tại, gồm triệu chứng dương tính (ảo giác, hoang tưởng) và âm tính (cảm xúc phẳng, thu mình).",
+      "example_vi": "Không phải là 'đa nhân cách' — đây là sự phân mảnh tư duy, tri giác và cảm xúc."
+    },
+    {
+      "id": "hallucination",
+      "order": 104,
+      "term_en": "Hallucination",
+      "term_vi": "Ảo giác",
+      "module": "m6",
+      "category": "Triệu chứng loạn thần",
+      "definition_vi": "Trải nghiệm cảm giác sai lệch (thường là nghe thấy giọng nói không có thật — ảo thanh) khi không có kích thích bên ngoài.",
+      "example_vi": "Người bệnh nghe thấy tiếng bình luận hoặc ra lệnh trong đầu."
+    },
+    {
+      "id": "delusion",
+      "order": 105,
+      "term_en": "Delusion",
+      "term_vi": "Hoang tưởng",
+      "module": "m6",
+      "category": "Triệu chứng loạn thần",
+      "definition_vi": "Niềm tin cố định, sai thực tế và không thay đổi ngay cả khi có bằng chứng bác bỏ rõ ràng.",
+      "example_vi": "Hoang tưởng bị hại (tin rằng có tổ chức đang theo dõi mình) hoặc hoang tưởng tự cao."
+    },
+    {
+      "id": "dissociative-identity-disorder",
+      "order": 106,
+      "term_en": "Dissociative Identity Disorder (DID)",
+      "term_vi": "Rối loạn nhân cách phân ly",
+      "module": "m6",
+      "category": "Rối loạn phân ly",
+      "definition_vi": "Tình trạng hiếm gặp và còn nhiều tranh luận lâm sàng, trong đó cá nhân biểu hiện từ hai bản sắc/trạng thái nhân cách tách biệt trở lên.",
+      "example_vi": "Thường liên quan tới sang chấn thời thơ ấu hoặc gợi ý trong trị liệu (theo các nhà phê bình)."
+    },
+    {
+      "id": "antisocial-personality-disorder",
+      "order": 107,
+      "term_en": "Antisocial Personality Disorder",
+      "term_vi": "Rối loạn nhân cách chống đối xã hội",
+      "module": "m6",
+      "category": "Rối loạn nhân cách",
+      "definition_vi": "Kiểu nhân cách lâu dài coi thường quyền lợi người khác, thiếu hối hận, dối trá, bốc đồng và thường liên hệ với thái nhân cách (psychopathy).",
+      "example_vi": "Khác với 'hướng nội ngại giao tiếp' — 'antisocial' nghĩa là đi ngược lại chuẩn mực đạo đức và luật lệ xã hội."
+    },
+    {
+      "id": "psychotherapy",
+      "order": 108,
+      "term_en": "Psychotherapy",
+      "term_vi": "Trị liệu tâm lý",
+      "module": "m6",
+      "category": "Can thiệp lâm sàng",
+      "definition_vi": "Phương pháp điều trị thông qua đối thoại và tương tác có cấu trúc giữa nhà trị liệu được đào tạo và thân chủ nhằm thay đổi tư duy, cảm xúc và hành vi.",
+      "example_vi": "Các liệu pháp hiện đại thường dựa trên bằng chứng thực nghiệm (evidence-based)."
+    },
+    {
+      "id": "cbt",
+      "order": 109,
+      "term_en": "Cognitive Behavioral Therapy (CBT)",
+      "term_vi": "Liệu pháp Nhận thức – Hành vi (CBT)",
+      "module": "m6",
+      "category": "Trị liệu tâm lý",
+      "definition_vi": "Liệu pháp ngắn hạn tập trung nhận diện và tái cấu trúc các niềm tin sai lệch, kết hợp thay đổi thói quen hành vi.",
+      "example_vi": "CBT đạt hiệu quả rất cao đối với trầm cảm, rối loạn lo âu và mất ngủ."
+    },
+    {
+      "id": "exposure-therapy",
+      "order": 110,
+      "term_en": "Exposure Therapy",
+      "term_vi": "Liệu pháp Phơi nhiễm",
+      "module": "m6",
+      "category": "Trị liệu hành vi",
+      "definition_vi": "Giúp thân chủ tiếp cận an toàn và có kiểm soát với đối tượng/tình huống gây sợ để dập tắt phản ứng lo âu qua quá trình quen nhờn.",
+      "example_vi": "Cho người sợ độ cao tiếp cận dần từ tầng thấp lên cao trong thực tế ảo hoặc đời thực."
+    },
+    {
+      "id": "ssris",
+      "order": 111,
+      "term_en": "Selective Serotonin Reuptake Inhibitors (SSRIs)",
+      "term_vi": "Thuốc ức chế tái hấp thu Serotonin chọn lọc (SSRIs)",
+      "module": "m6",
+      "category": "Dược lý tâm thần",
+      "definition_vi": "Nhóm thuốc chống trầm cảm phổ biến giúp tăng lượng chất dẫn truyền serotonin khả dụng tại khe synap.",
+      "example_vi": "Thường mất 2–4 tuần để phát huy hiệu quả lâm sàng ổn định."
+    },
+    {
+      "id": "placebo-effect",
+      "order": 112,
+      "term_en": "Placebo Effect",
+      "term_vi": "Hiệu ứng giả dược",
+      "module": "m6",
+      "category": "Phương pháp & Trị liệu",
+      "definition_vi": "Sự cải thiện triệu chứng thực sự xuất phát từ niềm tin và kỳ vọng của người bệnh vào phương pháp điều trị dù viên thuốc không chứa hoạt chất.",
+      "example_vi": "Thử nghiệm mù đôi (double-blind) bắt buộc để tách hiệu quả thuốc thật khỏi hiệu ứng giả dược."
+    },
+    {
+      "id": "hedonic-adaptation",
+      "order": 113,
+      "term_en": "Hedonic Adaptation",
+      "term_vi": "Thích nghi khoái lạc (Guồng quay hưởng thụ)",
+      "module": "m7",
+      "category": "Tâm lý học tích cực",
+      "definition_vi": "Xu hướng con người nhanh chóng quay trở về mức độ hạnh phúc nền tảng ban đầu sau các biến cố cực vui (trúng số) hay cực buồn.",
+      "example_vi": "Niềm vui khi mua xe mới thường phai nhạt nhanh sau vài tuần sử dụng."
+    },
+    {
+      "id": "affective-forecasting",
+      "order": 114,
+      "term_en": "Affective Forecasting",
+      "term_vi": "Dự báo cảm xúc tương lai",
+      "module": "m7",
+      "category": "Ra quyết định & Hạnh phúc",
+      "definition_vi": "Khả năng dự đoán mức độ và thời lượng hạnh phúc hay đau khổ của bản thân trước các sự kiện tương lai (thường kém chính xác hơn ta tưởng).",
+      "example_vi": "Con người thường đánh giá quá cao tác động lâu dài của việc trượt phỏng vấn hay thăng chức."
+    },
+    {
+      "id": "focusing-illusion",
+      "order": 115,
+      "term_en": "Focusing Illusion",
+      "term_vi": "Ảo tưởng tập trung",
+      "module": "m7",
+      "category": "Nhận thức về hạnh phúc (Kahneman)",
+      "definition_vi": "Thiên kiến khiến ta nghĩ một yếu tố đơn lẻ (thu nhập cao, sống ở vùng nắng ấm) quyết định toàn bộ mức độ hạnh phúc, vì ta chỉ chú ý vào yếu tố đó khi suy nghĩ về nó.",
+      "example_vi": "'Không có điều gì trong cuộc sống quan trọng như mức bạn nghĩ về nó ngay lúc bạn đang chú ý tới nó.'"
+    },
+    {
+      "id": "flow",
+      "order": 116,
+      "term_en": "Flow",
+      "term_vi": "Trạng thái dòng chảy (Mihaly Csikszentmihalyi)",
+      "module": "m7",
+      "category": "Tâm lý học tích cực",
+      "definition_vi": "Trạng thái đắm chìm trọn vẹn và hạnh phúc tối đa khi thực hiện hoạt động có độ thử thách cân bằng với kỹ năng, khiến ta quên cả thời gian.",
+      "example_vi": "Chơi nhạc cụ, lập trình giải bài toán khó hoặc chơi thể thao ở đỉnh cao tập trung."
+    },
+    {
+      "id": "positive-psychology",
+      "order": 117,
+      "term_en": "Positive Psychology",
+      "term_vi": "Tâm lý học tích cực",
+      "module": "m7",
+      "category": "Tâm lý học tích cực",
+      "definition_vi": "Phân ngành nghiên cứu khoa học về những điều giúp cuộc sống con người đáng sống: thế mạnh tính cách, ý nghĩa, lòng biết ơn và sự hưng thịnh (flourishing).",
+      "example_vi": "Bổ sung cho tâm lý học lâm sàng thay vì chỉ tập trung chữa bệnh."
+    },
+    {
+      "id": "subjective-well-being",
+      "order": 118,
+      "term_en": "Subjective Well-Being",
+      "term_vi": "Cảm nhận hạnh phúc chủ quan",
+      "module": "m7",
+      "category": "Tâm lý học tích cực",
+      "definition_vi": "Đánh giá tự thân của cá nhân gồm hai thành phần: mức độ hài lòng tổng thể về cuộc sống và tần suất cảm xúc tích cực so với tiêu cực.",
+      "example_vi": "Kết nối xã hội sâu sắc là một trong những yếu tố dự báo bền vững nhất của hạnh phúc chủ quan."
+    }
+  ]
+}

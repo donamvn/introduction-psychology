@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#00356B" />
+  <title>Nhập môn Tâm lý học — Đại học Yale | 1.ai.vn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menuToggle" class="icon-btn mobile-only" aria-label="Mở danh mục bài học">☰</button>
+      <a class="brand" href="#lessons">
+        <span class="brand-crest">YALE</span>
+        <span class="brand-text">
+          <strong>Nhập môn Tâm lý học</strong>
+          <small>GS. Paul Bloom • Song ngữ Anh–Việt</small>
+        </span>
+      </a>
+    </div>
+
+    <nav class="topbar-nav" aria-label="Điều hướng chính">
+      <button class="nav-tab active" data-view="lessons">📚 Bài học</button>
+      <button class="nav-tab" data-view="glossary">📖 Thuật ngữ <span id="glossaryCountBadge" class="pill-count">118</span></button>
+      <button class="nav-tab" data-view="workflow">☁️ Drive &amp; Quy trình</button>
+    </nav>
+
+    <div class="topbar-right">
+      <a class="portal-link" href="https://1.ai.vn/" title="Về trang chủ 1.ai.vn">1.ai.vn</a>
+      <button id="themeToggle" class="icon-btn" title="Chuyển chế độ Sáng / Tối" aria-label="Đổi giao diện">🌙</button>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Danh sách học phần">
+      <div class="sidebar-header">
+        <div class="progress-summary">
+          <div class="progress-row">
+            <span>Tiến độ hoàn thành</span>
+            <strong id="progressText">0 / 0 bài</strong>
+          </div>
+          <div class="progress-track">
+            <div id="progressFill" class="progress-fill" style="width: 0%"></div>
+          </div>
+        </div>
+        <div class="search-box">
+          <input id="sidebarSearch" type="search" placeholder="Tìm nhanh tên bài học..." />
+        </div>
+      </div>
+
+      <div id="moduleList" class="module-list">
+        <div class="loading-box">Đang tải cấu trúc 7 module...</div>
+      </div>
+    </aside>
+
+    <div id="sidebarBackdrop" class="sidebar-backdrop hidden"></div>
+
+    <main class="main-content">
+      <!-- View 1: Lessons -->
+      <section id="view-lessons" class="view active">
+        <article id="lessonContainer" class="lesson-container">
+          <div class="loading-box">Đang tải nội dung bài học...</div>
+        </article>
+      </section>
+
+      <!-- View 2: Glossary -->
+      <section id="view-glossary" class="view">
+        <div class="section-header">
+          <div>
+            <h1>Bảng thuật ngữ Tâm lý học Anh–Việt</h1>
+            <p class="subtitle">Chuẩn hóa xuyên suốt 7 học phần để lồng tiếng, đọc hiểu tài liệu và tra cứu lâu dài.</p>
+          </div>
+          <div class="glossary-controls">
+            <input id="glossarySearch" type="search" placeholder="Tìm thuật ngữ Anh, Việt hoặc giải thích..." />
+          </div>
+        </div>
+
+        <div id="glossaryModuleFilters" class="filter-pills"></div>
+        <div id="glossaryGrid" class="glossary-grid"></div>
+      </section>
+
+      <!-- View 3: Drive & Workflow -->
+      <section id="view-workflow" class="view">
+        <div class="section-header">
+          <div>
+            <h1>Kho lưu trữ Google Drive &amp; Quy trình học cuốn chiếu</h1>
+            <p class="subtitle">Video gốc &amp; MP4 lồng tiếng lưu riêng tư trên Google Drive; web học tập nhẹ xuất bản tự động tại <code>1.ai.vn/introduction-psychology</code>.</p>
+          </div>
+        </div>
+
+        <div id="workflowContent" class="workflow-cards"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Interactive Glossary Popover -->
+  <div id="glossaryPopover" class="glossary-popover hidden" role="dialog" aria-live="polite">
+    <div class="popover-head">
+      <div>
+        <span id="popTermEn" class="pop-en"></span>
+        <span id="popTermVi" class="pop-vi"></span>
+      </div>
+      <button id="popClose" class="icon-btn small" aria-label="Đóng">✕</button>
+    </div>
+    <p id="popDef" class="pop-def"></p>
+    <p id="popExample" class="pop-ex"></p>
+    <div id="popMeta" class="pop-meta"></div>
+  </div>
+
+  <!-- Image Zoom Lightbox -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <button id="lightboxClose" class="lightbox-close" aria-label="Đóng ảnh">✕</button>
+    <img id="lightboxImg" src="" alt="" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

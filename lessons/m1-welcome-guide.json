@@ -1,0 +1,67 @@
+{
+  "id": "m1-welcome-guide",
+  "slug": "m1-welcome-guide",
+  "module_id": "m1",
+  "kind": "reading",
+  "title_en": "Course Overview & Bilingual Study Roadmap",
+  "title_vi": "Tổng quan khóa học & Lộ trình học 7 Module",
+  "summary_vi": "Giới thiệu phương pháp tiếp cận khoa học về tâm trí của GS. Paul Bloom (Đại học Yale), cấu trúc 7 học phần trên Coursera và cách dùng bộ công cụ song ngữ (lồng tiếng Việt ElevenLabs v4 + phụ đề tiếng Anh + Glossary 118 thuật ngữ).",
+  "key_takeaways_vi": [
+    "Tâm lý học hiện đại dựa trên lập trường Duy vật luận (Materialism): mọi trạng thái tâm trí đều bắt nguồn từ hoạt động vật lý của não bộ.",
+    "Khóa học gồm 7 học phần đi từ nền tảng sinh học – hành vi (Não bộ, Freud, Skinner) đến phát triển trẻ nhỏ, nhận thức, tâm lý học xã hội, rối loạn lâm sàng và tâm lý học tích cực.",
+    "Phương pháp học lâu dài hiệu quả: xem video MP4 lồng tiếng Việt kèm phụ đề tiếng Anh gắn cứng trên Google Drive, kết hợp đọc song ngữ & tra cứu bảng thuật ngữ tại 1.ai.vn/introduction-psychology."
+  ],
+  "drive_file_id": null,
+  "drive_video_url": null,
+  "audio_vi_path": null,
+  "subtitle_en_vtt": null,
+  "subtitle_vi_vtt": null,
+  "illustrations": [
+    {
+      "src": "assets/course-map-vi.png",
+      "caption_vi": "Sơ đồ lộ trình 7 Module khóa Nhập môn Tâm lý học — Đại học Yale (Việt hóa)",
+      "alt_vi": "Sơ đồ minh họa 7 học phần của khóa học Nhập môn Tâm lý học Đại học Yale"
+    }
+  ],
+  "sections": [
+    {
+      "heading_en": "1. Five Perspectives on the Human Mind",
+      "heading_vi": "1. Năm góc nhìn lớn về tâm trí con người",
+      "paragraphs": [
+        {
+          "en": "Yale's Introduction to Psychology explores the scientific study of thought and behavior through five core pillars: neuroscience (brain and mind), developmental psychology (how infants grow and learn), cognitive psychology (perception, attention, and memory), social psychology (people in groups), and clinical psychology (variation and mental illness).",
+          "vi": "Khóa học Nhập môn Tâm lý học của Đại học Yale khảo sát khoa học về tư duy và hành vi qua năm trụ cột chính: khoa học thần kinh (não bộ và tâm trí), tâm lý học phát triển (cách trẻ nhỏ lớn lên và học hỏi), tâm lý học nhận thức (tri giác, chú ý và trí nhớ), tâm lý học xã hội (con người trong tập thể) và tâm lý học lâm sàng (khác biệt cá nhân và rối loạn tâm thần)."
+        },
+        {
+          "en": "Rather than treating the soul as separate from the body (Dualism), modern psychology embraces Materialism: everything we perceive, feel, remember, and decide emerges from neural processing across billions of interconnected neurons and synapses.",
+          "vi": "Thay vì xem tâm hồn tách rời khỏi thể xác theo Nhị nguyên luận (Dualism), tâm lý học hiện đại đứng trên nền tảng Duy vật luận (Materialism): mọi thứ chúng ta tri giác, cảm nhận, ghi nhớ và quyết định đều nảy sinh từ tiến trình xử lý thần kinh qua hàng tỷ tế bào thần kinh và khớp thần kinh."
+        }
+      ]
+    },
+    {
+      "heading_en": "2. How to Study Module by Module with Drive & Course Studio",
+      "heading_vi": "2. Cách học cuốn chiếu từng bài cùng Google Drive & Course Studio",
+      "paragraphs": [
+        {
+          "en": "As you progress through Coursera's 7 modules, use the Course Studio browser extension to sync the official syllabus, translate Reading articles into side-by-side bilingual notes, generate structured study guides for reflection prompts, and download the highest-quality official lecture videos and English WebVTT subtitles.",
+          "vi": "Khi bạn học tới bài nào trên Coursera, hãy dùng extension Course Studio để đồng bộ mục lục chính thức, dịch nhanh bài Reading thành văn bản song ngữ đối chiếu, tạo khung gợi ý trả lời bài tập và tải trực tiếp video gốc chất lượng cao nhất kèm phụ đề tiếng Anh (.vtt) từ mục Downloads."
+        },
+        {
+          "en": "Each downloaded lecture is dubbed into natural Vietnamese using ElevenLabs v4 (Nam lecture voice) aligned with the original timeline, rendered with burned-in English subtitles to Google Drive for effortless viewing, and published here with lightweight audio, bilingual subtitles, and localized diagrams.",
+          "vi": "Mỗi bài giảng tải về sẽ được lồng tiếng Việt tự nhiên bằng ElevenLabs v4 (giọng giảng viên Nam) khớp theo dòng thời gian gốc, xuất MP4 gắn cứng phụ đề tiếng Anh lưu lên Google Drive để xem ngay, đồng thời đưa bản audio nhẹ, phụ đề song ngữ và hình minh họa đã Việt hóa lên trang web này để học lâu dài."
+        }
+      ]
+    }
+  ],
+  "study_guide": null,
+  "glossary_ids": [
+    "dualism",
+    "materialism",
+    "neuroscience-branch",
+    "neuron",
+    "synapse",
+    "perception",
+    "social-psychology"
+  ],
+  "updated_at": "2026-12-14T10:15:00Z"
+}

@@ -381,17 +381,20 @@
 
     // Audio + Synced Subtitles Player
     if (lesson.audio_vi_path) {
+      const hasSubs = Boolean(lesson.subtitle_en_vtt || lesson.subtitle_vi_vtt);
       html += `
         <div class="audio-panel">
           <div class="toolbar-row">
-            <h2 style="margin:0;color:var(--yale);">🎧 Trình nghe Audio lồng tiếng Việt &amp; Phụ đề đồng bộ</h2>
-            <div class="segmented" id="subModeSwitch">
-              <button class="seg-btn ${state.subMode === "bilingual" ? "active" : ""}" data-sub="bilingual">Song ngữ</button>
-              <button class="seg-btn ${state.subMode === "en" ? "active" : ""}" data-sub="en">English</button>
-              <button class="seg-btn ${state.subMode === "vi" ? "active" : ""}" data-sub="vi">Tiếng Việt</button>
-            </div>
+            <h2 style="margin:0;color:var(--yale);">🎧 ${hasSubs ? "Trình nghe Audio lồng tiếng Việt &amp; Phụ đề đồng bộ" : "Trình nghe Audio lồng tiếng Việt"}</h2>
+            ${hasSubs ? `
+              <div class="segmented" id="subModeSwitch">
+                <button class="seg-btn ${state.subMode === "bilingual" ? "active" : ""}" data-sub="bilingual">Song ngữ</button>
+                <button class="seg-btn ${state.subMode === "en" ? "active" : ""}" data-sub="en">English</button>
+                <button class="seg-btn ${state.subMode === "vi" ? "active" : ""}" data-sub="vi">Tiếng Việt</button>
+              </div>
+            ` : ""}
           </div>
-          <div class="audio-controls-bar">
+          <div class="audio-controls-bar" style="${hasSubs ? "" : "margin-bottom:0;"}">
             <audio id="lessonAudio" controls preload="metadata" src="${escapeHtml(lesson.audio_vi_path)}"></audio>
             <div class="segmented" id="speedSwitch">
               <button class="seg-btn" data-rate="0.85">0.85x</button>
@@ -400,9 +403,11 @@
               <button class="seg-btn" data-rate="1.5">1.5x</button>
             </div>
           </div>
-          <div id="cueList" class="cue-list">
-            <div class="loading-box">Đang nạp phụ đề đồng bộ...</div>
-          </div>
+          ${hasSubs ? `
+            <div id="cueList" class="cue-list">
+              <div class="loading-box">Đang nạp phụ đề đồng bộ...</div>
+            </div>
+          ` : ""}
         </div>
       `;
     }
@@ -569,7 +574,7 @@
   async function initAudioSync(lesson) {
     const audio = document.getElementById("lessonAudio");
     const cueListEl = document.getElementById("cueList");
-    if (!audio || !cueListEl) return;
+    if (!audio) return;
 
     document.querySelectorAll("#speedSwitch .seg-btn").forEach((b) => {
       b.addEventListener("click", () => {
@@ -577,6 +582,8 @@
         document.querySelectorAll("#speedSwitch .seg-btn").forEach((x) => x.classList.toggle("active", x === b));
       });
     });
+
+    if (!cueListEl) return;
 
     document.querySelectorAll("#subModeSwitch .seg-btn").forEach((b) => {
       b.addEventListener("click", () => {

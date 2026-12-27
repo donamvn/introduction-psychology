@@ -1,0 +1,68 @@
+{
+  "id": "m2-our-two-brains",
+  "slug": "m2-our-two-brains",
+  "module_id": "m2",
+  "kind": "video",
+  "title_en": "Our two brains",
+  "title_vi": "Hai bán cầu não của chúng ta (The Brain)",
+  "summary_vi": "Bài giảng trình bày các nghiên cứu não chia tách (Split-Brain) mang tính bước ngoặt của Roger Sperry và Michael Gazzaniga trên bệnh nhân động kinh nặng bị cắt thể chai (corpus callosum) — qua đó hé lộ sự chuyên biệt hóa chức năng giữa hai bán cầu não và bản chất thống nhất nhưng phức hợp của ý thức con người.",
+  "key_takeaways_vi": [
+    "Thể chai (Corpus Callosum) là bó sợi thần kinh khổng lồ nối liền hai bán cầu đại não giúp trao đổi thông tin tức thời.",
+    "Trong các thí nghiệm não chia tách (Split-Brain), thông tin chiếu riêng vào thị trường phải đi tới bán cầu trái (trung tâm ngôn ngữ) nên bệnh nhân gọi đúng tên vật thể bằng lời nói.",
+    "Thông tin chiếu riêng vào thị trường trái đi tới bán cầu phải (không điều khiển ngôn ngữ nói), nên bệnh nhân nói 'không thấy gì' nhưng tay trái vẫn chọn hoặc vẽ đúng vật thể đó.",
+    "Kết quả này đặt ra câu hỏi sâu sắc về tính thống nhất của ý thức: bên trong một hộp sọ có thể tồn tại hai dòng nhận thức song song hay không?"
+  ],
+  "drive_file_id": "1m-nrpYDuduIuIuQJRwv9bc6494OBmgTF",
+  "drive_video_url": "https://drive.google.com/file/d/1m-nrpYDuduIuIuQJRwv9bc6494OBmgTF/view",
+  "audio_vi_path": "media/m2-our-two-brains.vi.mp3",
+  "subtitle_en_vtt": null,
+  "subtitle_vi_vtt": null,
+  "illustrations": [
+    {
+      "src": "assets/m2-our-two-brains-vi.png",
+      "caption_vi": "Sơ đồ thí nghiệm não chia tách (Split-Brain — Sperry & Gazzaniga): bắt chéo thị trường và chuyên biệt hóa hai bán cầu não.",
+      "alt_vi": "Sơ đồ nghiên cứu não chia tách Split-Brain bằng tiếng Việt"
+    }
+  ],
+  "sections": [
+    {
+      "heading_en": "1. The Corpus Callosum & Split-Brain Surgery",
+      "heading_vi": "1. Thể chai & Phẫu thuật cắt thể chai",
+      "paragraphs": [
+        {
+          "en": "The left and right cerebral hemispheres normally communicate continuously through the corpus callosum. In severe epilepsy cases where medication failed, surgeons severed this bridge to stop seizures from spreading across hemispheres — producing remarkably normal daily behavior yet extraordinary lab phenomena.",
+          "vi": "Ở người bình thường, hai bán cầu đại não trái và phải luôn trò chuyện liên tục với nhau qua một cầu nối thần kinh dày đặc gọi là thể chai (corpus callosum). Đối với một số bệnh nhân động kinh cực kỳ nặng không đáp ứng thuốc, bác sĩ phẫu thuật từng cắt đứt thể chai để ngăn cơn co giật lan sang toàn bộ não bộ. Trong sinh hoạt thường ngày, những bệnh nhân này trông hoàn toàn bình thường — nhưng trong phòng thí nghiệm của Roger Sperry và Michael Gazzaniga, họ hé lộ những bí mật phi thường về tâm trí."
+        }
+      ]
+    },
+    {
+      "heading_en": "2. Visual Field Crossing & Lab Findings",
+      "heading_vi": "2. Thí nghiệm bắt chéo thị trường & Kết quả gây kinh ngạc",
+      "paragraphs": [
+        {
+          "en": "Images flashed briefly to the right visual field reach the language-dominant left hemisphere, so patients can name them aloud. Images flashed to the left visual field reach the right hemisphere, which lacks speech production — patients verbally deny seeing anything yet accurately grab or draw the object with their left hand.",
+          "vi": "Do cấu trúc bắt chéo của đường dẫn truyền thị giác:\n• Khi một hình ảnh lóe nhanh ở thị trường bên PHẢI, thông tin đi về bán cầu TRÁI (nơi đặt trung tâm ngôn ngữ ở đa số người) → bệnh nhân dễ dàng đọc đúng tên vật thể.\n• Khi hình ảnh lóe nhanh ở thị trường bên TRÁI, thông tin đi về bán cầu PHẢI (không kiểm soát phát âm) → bệnh nhân khẳng định \"tôi không thấy gì cả\", nhưng nếu bảo dùng tay TRÁI (do bán cầu phải điều khiển) sờ trong túi kín hoặc vẽ lại, họ vẫn chọn và vẽ CHÍNH XÁC vật thể đó!"
+        }
+      ]
+    },
+    {
+      "heading_en": "3. Implications for Consciousness & Selfhood",
+      "heading_vi": "3. Hệ quả đối với hiểu biết về ý thức & cái tôi",
+      "paragraphs": [
+        {
+          "en": "Split-brain results challenge the simple intuition of a single indivisible soul and remind us that everyday unity of consciousness is an emergent product of constant inter-hemispheric wiring.",
+          "vi": "Các thí nghiệm não chia tách (Split-Brain) giáng một đòn mạnh vào trực giác ngây thơ rằng trong mỗi người chỉ có duy nhất một \"linh hồn\" nguyên khối không thể phân chia. Sự thống nhất liền mạch mà chúng ta cảm nhận hàng ngày thực chất là thành quả của hàng trăm triệu sợi thần kinh thể chai kết nối không ngừng giữa hai bán cầu não."
+        }
+      ]
+    }
+  ],
+  "study_guide": null,
+  "glossary_ids": [
+    "split-brain",
+    "cerebral-cortex",
+    "consciousness",
+    "neuroscience-branch",
+    "materialism"
+  ],
+  "updated_at": "2026-12-27T15:00:00Z"
+}

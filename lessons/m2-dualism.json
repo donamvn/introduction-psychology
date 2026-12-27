@@ -1,0 +1,76 @@
+{
+  "id": "m2-dualism",
+  "slug": "m2-dualism",
+  "module_id": "m2",
+  "kind": "video",
+  "title_en": "Dualism",
+  "title_vi": "Nhị nguyên luận (The Brain)",
+  "summary_vi": "Bài giảng đầu tiên của học phần Nền tảng (The Brain) phân tích quan điểm Nhị nguyên luận của René Descartes, lý giải vì sao con người bẩm sinh dễ tin tâm trí tách rời thể xác, và trình bày ba nhóm bằng chứng khoa học mạnh mẽ ủng hộ Duy vật luận hiện đại (tổn thương não/Phineas Gage, thuốc tác động thần kinh, chụp ảnh não fMRI).",
+  "key_takeaways_vi": [
+    "René Descartes cho rằng cơ thể là cỗ máy vật chất tuân theo quy luật tự nhiên, còn tâm trí (linh hồn) là thực thể phi vật chất tách biệt — gọi là Nhị nguyên luận (Dualism).",
+    "Con người có xu hướng trực giác nhị nguyên luận bẩm sinh (giải thích sức hút của niềm tin linh hồn, thế giới bên kia và cốt truyện hoán đổi thân xác).",
+    "Tổn thương não (như trường hợp Phineas Gage), tác động của hóa chất/thuốc thần kinh và công nghệ chụp ảnh não (fMRI) chứng minh mọi năng lực tâm trí gắn chặt với cấu trúc vật lý của não bộ.",
+    "Tuy nhiên, GS. Paul Bloom nhấn mạnh việc giải thích trải nghiệm ý thức chủ quan vẫn là thách thức triết học và khoa học lớn nhất còn mở."
+  ],
+  "drive_file_id": "1btEBf3jkr5Lw5bYChKTfpLjDfhlgdxBW",
+  "drive_video_url": "https://drive.google.com/file/d/1btEBf3jkr5Lw5bYChKTfpLjDfhlgdxBW/view",
+  "audio_vi_path": "media/m2-dualism.vi.mp3",
+  "subtitle_en_vtt": null,
+  "subtitle_vi_vtt": null,
+  "illustrations": [
+    {
+      "src": "assets/m2-dualism-vs-materialism-vi.png",
+      "caption_vi": "Sơ đồ so sánh Nhị nguyên luận (René Descartes) và Duy vật luận hiện đại kèm 3 bằng chứng khoa học cốt lõi.",
+      "alt_vi": "Sơ đồ so sánh Nhị nguyên luận và Duy vật luận bằng tiếng Việt"
+    }
+  ],
+  "sections": [
+    {
+      "heading_en": "1. René Descartes & Intuitive Dualism",
+      "heading_vi": "1. René Descartes & trực giác Nhị nguyên luận",
+      "paragraphs": [
+        {
+          "en": "Descartes observed that human bodies operate like intricate physical machines governed by mechanics and reflexes, yet argued that conscious thought, doubt, and moral reason belong to an immaterial mind distinct from the body.",
+          "vi": "Triết gia René Descartes (thế kỷ XVII) nhận thấy cơ thể động vật và con người hoạt động giống những cỗ máy vật lý tinh vi vận hành theo phản xạ cơ học. Tuy nhiên, ông lập luận rằng tư duy có ý thức, khả năng nghi ngờ và ngôn ngữ sáng tạo không thể chỉ do vật chất tạo ra — từ đó hình thành thuyết Nhị nguyên luận (Dualism), tách biệt giữa thể xác vật chất và tâm trí phi vật chất."
+        },
+        {
+          "en": "Even without reading philosophy, humans instinctively feel like 'souls occupying bodies' — which makes stories of body-swapping, ghosts, and an afterlife feel immediately understandable across cultures.",
+          "vi": "Điều thú vị là ngay cả những người chưa từng học triết vẫn mang trực giác nhị nguyên luận một cách tự nhiên. Ta cảm nhận mình \"đang ở bên trong cơ thể\" chứ không hẳn LÀ cơ thể. Chính trực giác này khiến các câu chuyện hoán đổi thân xác, hồn ma hay đời sống sau cái chết trở nên dễ hiểu trong hầu hết các nền văn hóa."
+        }
+      ]
+    },
+    {
+      "heading_en": "2. Three Pillars of Evidence for Materialism",
+      "heading_vi": "2. Ba nhóm bằng chứng khoa học ủng hộ Duy vật luận",
+      "paragraphs": [
+        {
+          "en": "First, brain injuries (such as Phineas Gage's frontal-lobe trauma, strokes, and neurodegenerative diseases) predictably alter personality, memory, language, and morality. Second, psychoactive drugs chemically reshape mood and perception. Third, neuroimaging (fMRI) maps neural activation directly onto mental tasks.",
+          "vi": "Khoa học thần kinh hiện đại đưa ra ba nhóm bằng chứng then chốt khẳng định tâm trí gắn liền không thể tách rời với não bộ:\n• Tổn thương não: Trường hợp kinh điển Phineas Gage bị thanh sắt xuyên qua vùng vỏ não trước trán khiến tính cách và khả năng tự kiểm soát thay đổi hoàn toàn; đột quỵ hay bệnh thoái hóa thần kinh cũng làm mất có hệ thống trí nhớ, ngôn ngữ hoặc khả năng nhận diện khuôn mặt.\n• Thuốc tác động thần kinh: Rượu, caffeine, thuốc chống trầm cảm hay thuốc gây mê can thiệp trực tiếp vào hóa sinh não bộ và lập tức biến đổi cảm xúc, tri giác lẫn ý thức.\n• Chụp ảnh não (fMRI): Cho phép quan sát theo thời gian thực những vùng não cụ thể gia tăng hoạt động khi con người đọc, suy nghĩ, sợ hãi hay đưa ra phán xét đạo đức."
+        }
+      ]
+    },
+    {
+      "heading_en": "3. The Interaction Problem",
+      "heading_vi": "3. Điểm nghẽn của Nhị nguyên luận: Vấn đề tương tác",
+      "paragraphs": [
+        {
+          "en": "If the mind is truly non-physical, Dualism struggles to explain how a purely immaterial thought can move physical muscles or be disrupted by a physical blow to the skull.",
+          "vi": "Nếu tâm trí hoàn toàn phi vật chất như Nhị nguyên luận khẳng định, lý thuyết này rơi vào bế tắc khi phải giải thích làm thế nào một ý nghĩ \"không có khối lượng, không chiếm không gian\" lại có thể ra lệnh cho cơ bắp cử động, hoặc tại sao một va đập vật lý lên hộp sọ lại lập tức dập tắt ý thức."
+        }
+      ]
+    }
+  ],
+  "study_guide": null,
+  "glossary_ids": [
+    "dualism",
+    "materialism",
+    "consciousness",
+    "prefrontal-cortex",
+    "cerebral-cortex",
+    "amygdala",
+    "hippocampus",
+    "split-brain",
+    "neuroscience-branch"
+  ],
+  "updated_at": "2026-12-27T15:00:00Z"
+}

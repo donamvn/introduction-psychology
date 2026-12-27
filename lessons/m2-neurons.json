@@ -1,0 +1,75 @@
+{
+  "id": "m2-neurons",
+  "slug": "m2-neurons",
+  "module_id": "m2",
+  "kind": "video",
+  "title_en": "Neurons",
+  "title_vi": "Tế bào thần kinh — Nơ-ron (The Brain)",
+  "summary_vi": "Bài giảng giải thích đơn vị xây dựng cơ bản của não bộ — tế bào thần kinh (nơ-ron): cấu trúc gồm sợi nhánh, thân tế bào và sợi trục bọc bao myelin; quy luật điện thế hoạt động 'tất cả hoặc không có gì'; cơ chế truyền tín hiệu hóa học qua khe synap cùng vai trò của chất dẫn truyền thần kinh kích thích, ức chế và thuốc tác động thần kinh.",
+  "key_takeaways_vi": [
+    "Não người chứa hàng chục tỷ nơ-ron (khoảng 86 tỷ) kết nối thành mạng lưới khổng lồ tạo nên mọi trải nghiệm tinh thần.",
+    "Cấu trúc cốt lõi gồm: Sợi nhánh (Dendrite) nhận tín hiệu, Thân tế bào (Soma) tích hợp tín hiệu, và Sợi trục (Axon) bọc bao myelin giúp truyền xung nhanh hơn.",
+    "Điện thế hoạt động (Action Potential) tuân theo nguyên lý 'tất cả hoặc không có gì': cường độ kích thích mạnh hơn được mã hóa bằng TẦN SỐ phát xung, không phải biên độ xung.",
+    "Tại khe synap (Synapse), tín hiệu điện chuyển thành tín hiệu hóa học thông qua chất dẫn truyền thần kinh (kích thích hoặc ức chế) — đây là đích tác động chính của nhiều loại thuốc thần kinh."
+  ],
+  "drive_file_id": "1ZRKTg-7SdrYPdyR4fT3RmxGri2ich-Aa",
+  "drive_video_url": "https://drive.google.com/file/d/1ZRKTg-7SdrYPdyR4fT3RmxGri2ich-Aa/view",
+  "audio_vi_path": "media/m2-neurons.vi.mp3",
+  "subtitle_en_vtt": null,
+  "subtitle_vi_vtt": null,
+  "illustrations": [
+    {
+      "src": "assets/m2-neuron-synapse-vi.png",
+      "caption_vi": "Sơ đồ cấu tạo tế bào thần kinh (nơ-ron), bao myelin và cơ chế truyền tín hiệu qua khe synap.",
+      "alt_vi": "Sơ đồ giải phẫu cấu tạo nơ-ron và khớp thần kinh bằng tiếng Việt"
+    }
+  ],
+  "sections": [
+    {
+      "heading_en": "1. Anatomy & Three Functional Roles of Neurons",
+      "heading_vi": "1. Cấu tạo & Ba vai trò của tế bào thần kinh",
+      "paragraphs": [
+        {
+          "en": "Neurons are the brain's primary information processors. Dendrites receive incoming signals, the cell body integrates them, and a myelin-insulated axon carries the outgoing electrical pulse down to terminal branches.",
+          "vi": "Tế bào thần kinh (nơ-ron) là đơn vị cơ bản xử lý thông tin của hệ thần kinh. Mỗi nơ-ron gồm ba phần chính: sợi nhánh (dendrite) vươn ra để tiếp nhận tín hiệu từ các nơ-ron khác; thân tế bào (soma) tổng hợp các tín hiệu kích thích và ức chế; và sợi trục (axon) truyền xung điện rời khỏi thân tế bào đi xa. Bao myelin bọc quanh sợi trục đóng vai trò cách điện giúp xung thần kinh lan truyền nhanh hơn vượt trội."
+        },
+        {
+          "en": "Neurons form three broad classes: sensory neurons (bringing info from receptors), motor neurons (commanding muscles), and interneurons (connecting neurons internally for complex thought).",
+          "vi": "Dựa theo chức năng, nơ-ron chia làm ba nhóm: nơ-ron cảm giác (đưa thông tin từ mắt, tai, da vào hệ thần kinh trung ương), nơ-ron vận động (truyền lệnh ra cơ bắp và tuyến) và nơ-ron trung gian (interneurons — kết nối nội bộ trong não và tủy sống để thực hiện tư duy phức tạp)."
+        }
+      ]
+    },
+    {
+      "heading_en": "2. All-or-None Firing & Intensity Coding",
+      "heading_vi": "2. Điện thế hoạt động: Quy luật 'Tất cả hoặc không có gì'",
+      "paragraphs": [
+        {
+          "en": "An action potential either fires at full strength once threshold is reached or does not fire at all. Stronger stimuli (like touching a hotter object) increase the firing rate and recruit more neurons rather than enlarging single spikes.",
+          "vi": "Khi tổng tín hiệu kích thích vượt qua một ngưỡng nhất định, nơ-ron phát ra điện thế hoạt động (action potential) tuân theo quy luật \"tất cả hoặc không có gì\" (all-or-none) — giống như bóp cò súng, viên đạn hoặc không bay hoặc bay với cùng tốc độ. Vậy làm sao não biết bạn chạm vào ly nước ấm hay ly nước sôi? Câu trả lời nằm ở tần số phát xung (phát nhiều xung hơn mỗi giây) và số lượng nơ-ron cùng kích hoạt."
+        }
+      ]
+    },
+    {
+      "heading_en": "3. Synapses, Neurotransmitters & Drugs",
+      "heading_vi": "3. Khe synap, Chất dẫn truyền thần kinh & Dược lý",
+      "paragraphs": [
+        {
+          "en": "Neurons do not physically touch across the synapse. Arriving electrical impulses release chemical neurotransmitters that bind to the next neuron's receptors, either exciting (raising firing likelihood) or inhibiting (lowering it). Psychoactive drugs act by mimicking (agonists) or blocking (antagonists) neurotransmitters.",
+          "vi": "Giữa hai nơ-ron luôn có một khe hở vi mô gọi là khớp thần kinh (synap). Khi xung điện đi tới đầu tận sợi trục, nó giải phóng các phân tử hóa học gọi là chất dẫn truyền thần kinh (neurotransmitter) — chẳng hạn dopamine, serotonin, GABA hay acetylcholine. Các phân tử này vượt qua khe synap và gắn vào thụ thể trên nơ-ron kế tiếp để tạo tín hiệu kích thích (tăng khả năng phát xung) hoặc ức chế (giảm khả năng phát xung). Rất nhiều loại thuốc và chất tác động tâm lý hoạt động ngay tại đây bằng cách bắt chước/tăng cường (chất chủ vận — agonist) hoặc ngăn chặn/làm yếu (chất đối vận — antagonist) hoạt động của chất dẫn truyền thần kinh."
+        }
+      ]
+    }
+  ],
+  "study_guide": null,
+  "glossary_ids": [
+    "neuron",
+    "dendrite",
+    "axon",
+    "synapse",
+    "neurotransmitter",
+    "action-potential",
+    "neural-impulse",
+    "cerebral-cortex"
+  ],
+  "updated_at": "2026-12-27T15:00:00Z"
+}

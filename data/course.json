@@ -9,7 +9,7 @@
   "drive_folder_url": "https://drive.google.com/drive/folders/1xj1rTOFhr6S7RqlgFEDJ4yfSQ8lsvSy6",
   "default_voice_id": "SdmGnkViMeeyj8437zXa",
   "default_voice_name": "Nam - Deep, Calm & Versatile Vietnamese",
-  "updated_at": "2026-12-27T11:45:00Z",
+  "updated_at": "2026-12-27T15:00:00Z",
   "modules": [
     {
       "id": "m1",
@@ -58,10 +58,10 @@
           "kind": "video",
           "title_en": "The astonishing hypothesis",
           "title_vi": "Giả thuyết kinh ngạc",
-          "duration": "4 phút",
-          "status": "planned",
-          "lesson_file": null,
-          "drive_file_id": null
+          "duration": "5 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m1-the-astonishing-hypothesis.json",
+          "drive_file_id": "1itMxuEAhzh7PzWEqQFwdnTLSjTeXzuyV"
         },
         {
           "id": "m1-intro-reading-history-of-psychology",
@@ -118,26 +118,59 @@
       "drive_folder_id": "1zsc--Sw4OlWg1xPDIGe8OdOh_XIcKOZm",
       "items": [
         {
-          "id": "m2-brain-neurons",
-          "slug": "m2-brain-neurons",
+          "id": "m2-dualism",
+          "slug": "m2-dualism",
           "kind": "video",
-          "title_en": "The Astonishing Hypothesis & Neurons",
-          "title_vi": "Giả thuyết kinh ngạc & Tế bào thần kinh",
-          "duration": "18 phút",
-          "status": "planned",
-          "lesson_file": null,
-          "drive_file_id": null
+          "title_en": "Dualism",
+          "title_vi": "Nhị nguyên luận (The Brain)",
+          "duration": "15 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m2-dualism.json",
+          "drive_file_id": "1btEBf3jkr5Lw5bYChKTfpLjDfhlgdxBW"
         },
         {
-          "id": "m2-brain-regions",
-          "slug": "m2-brain-regions",
+          "id": "m2-neurons",
+          "slug": "m2-neurons",
           "kind": "video",
-          "title_en": "Brain Regions & Split-Brain Studies",
-          "title_vi": "Các vùng não bộ & Nghiên cứu não chia tách",
-          "duration": "20 phút",
-          "status": "planned",
-          "lesson_file": null,
-          "drive_file_id": null
+          "title_en": "Neurons",
+          "title_vi": "Tế bào thần kinh — Nơ-ron (The Brain)",
+          "duration": "14 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m2-neurons.json",
+          "drive_file_id": "1ZRKTg-7SdrYPdyR4fT3RmxGri2ich-Aa"
+        },
+        {
+          "id": "m2-parts-of-the-brain",
+          "slug": "m2-parts-of-the-brain",
+          "kind": "video",
+          "title_en": "Parts of the brain",
+          "title_vi": "Các vùng cấu trúc của não bộ (The Brain)",
+          "duration": "9 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m2-parts-of-the-brain.json",
+          "drive_file_id": "1K9Pan_k-wcVf7Kyfxmf9s5XfyE2YlhSZ"
+        },
+        {
+          "id": "m2-our-two-brains",
+          "slug": "m2-our-two-brains",
+          "kind": "video",
+          "title_en": "Our two brains",
+          "title_vi": "Hai bán cầu não của chúng ta (The Brain)",
+          "duration": "6 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m2-our-two-brains.json",
+          "drive_file_id": "1m-nrpYDuduIuIuQJRwv9bc6494OBmgTF"
+        },
+        {
+          "id": "m2-a-bit-of-humility",
+          "slug": "m2-a-bit-of-humility",
+          "kind": "video",
+          "title_en": "A bit of humility",
+          "title_vi": "Một chút khiêm tốn về não bộ (The Brain)",
+          "duration": "6 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m2-a-bit-of-humility.json",
+          "drive_file_id": "1zR2ulAPMYXrIpIYrRGsZIQD8VJBudjMz"
         },
         {
           "id": "m2-freud",

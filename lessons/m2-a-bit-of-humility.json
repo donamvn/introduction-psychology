@@ -1,0 +1,69 @@
+{
+  "id": "m2-a-bit-of-humility",
+  "slug": "m2-a-bit-of-humility",
+  "module_id": "m2",
+  "kind": "video",
+  "title_en": "A bit of humility",
+  "title_vi": "Một chút khiêm tốn về não bộ (The Brain)",
+  "summary_vi": "Bài giảng khép lại phần 'The Brain' với lời nhắc nhở khiêm tốn khoa học của GS. Paul Bloom: dù khoa học thần kinh đã đạt những bước tiến vĩ đại, chúng ta vẫn chưa có lời giải trọn vẹn cho cách thức các mô não vật lý tạo ra trải nghiệm ý thức chủ quan ('Vấn đề khó của Ý thức'), cũng như tránh đơn giản hóa quá mức khi đọc tin tức khoa học não bộ.",
+  "key_takeaways_vi": [
+    "Khoa học đã xác định tốt bản đồ chức năng thô của não bộ và cơ chế truyền tín hiệu nơ-ron/synap, nhưng vẫn cần rất khiêm tốn trước độ phức tạp thực sự của mạng lưới ~86 tỷ nơ-ron.",
+    "'Vấn đề khó của Ý thức' (Hard Problem of Consciousness): dù biết vùng nào hoạt động khi ta nhìn màu đỏ hay cảm thấy đau, khoa học vẫn chưa giải thích được VÌ SAO hoạt động vật lý ấy lại kèm theo cảm giác chủ quan.",
+    "Cần tỉnh táo trước các tiêu đề đơn giản hóa kiểu 'tìm thấy vùng não gây ra tình yêu/tội ác' — các năng lực tâm lý phức tạp luôn là sản phẩm phối hợp của nhiều mạng lưới phân tán và có tính dẻo thần kinh."
+  ],
+  "drive_file_id": "1zR2ulAPMYXrIpIYrRGsZIQD8VJBudjMz",
+  "drive_video_url": "https://drive.google.com/file/d/1zR2ulAPMYXrIpIYrRGsZIQD8VJBudjMz/view",
+  "audio_vi_path": "media/m2-a-bit-of-humility.vi.mp3",
+  "subtitle_en_vtt": null,
+  "subtitle_vi_vtt": null,
+  "illustrations": [
+    {
+      "src": "assets/m2-humility-brain-vi.png",
+      "caption_vi": "So sánh những thành tựu khoa học thần kinh đã sáng tỏ và những bí ẩn lớn còn mở về não bộ & ý thức.",
+      "alt_vi": "Sơ đồ so sánh điều khoa học đã biết và bí ẩn còn mở của não bộ bằng tiếng Việt"
+    }
+  ],
+  "sections": [
+    {
+      "heading_en": "1. The Hard Problem of Consciousness",
+      "heading_vi": "1. 'Vấn đề khó của Ý thức' còn bỏ ngỏ",
+      "paragraphs": [
+        {
+          "en": "Even if we embrace Materialism wholeheartedly, neuroscience still faces a deep mystery: how does physical electrical and chemical activity inside brain tissue generate the felt subjective quality of seeing color, tasting chocolate, or feeling heartbreak?",
+          "vi": "Ngay cả khi đứng vững trên lập trường Duy vật luận, giới khoa học thần kinh vẫn đối diện một câu hỏi sâu sắc chưa có lời giải trọn vẹn: làm thế nào mà tín hiệu điện và hóa chất thuần túy vật lý lại sản sinh ra cảm giác chủ quan bên trong — vị ngọt của sô-cô-la, sắc đỏ rực rỡ hay nỗi đau tan vỡ? Các triết gia và nhà khoa học gọi đây là \"Vấn đề khó của Ý thức\" (Hard Problem of Consciousness)."
+        }
+      ]
+    },
+    {
+      "heading_en": "2. Beyond Oversimplified Brain Maps",
+      "heading_vi": "2. Tránh bẫy đơn giản hóa các bản đồ não bộ",
+      "paragraphs": [
+        {
+          "en": "Popular media often overclaims that a single lit-up voxel on an fMRI scan is 'the spot for morality' or 'the love center.' In reality, complex thoughts emerge across dynamic, plastic networks involving billions of interacting neurons.",
+          "vi": "Truyền thông đại chúng thường thích các tiêu đề giật gân kiểu \"phát hiện điểm não quyết định lòng vị tha\" hay \"vùng não gây nghiện mạng xã hội\". Thực tế phức tạp hơn rất nhiều: một điểm sáng trên ảnh fMRI không bao giờ làm việc đơn độc. Mọi trải nghiệm phức tạp đều đến từ mạng lưới phân tán có tính dẻo thần kinh (neuroplasticity) — nghĩa là cấu trúc và kết nối của não luôn thay đổi theo trải nghiệm học tập suốt đời."
+        }
+      ]
+    },
+    {
+      "heading_en": "3. Scientific Humility Moving Forward",
+      "heading_vi": "3. Tinh thần khiêm tốn khi học tiếp tâm lý học",
+      "paragraphs": [
+        {
+          "en": "Acknowledging what neuroscience cannot yet explain does not weaken the science — it keeps inquiry honest and motivates multi-level explanations spanning biology, behavior, development, and culture.",
+          "vi": "Thừa nhận những giới hạn hiện tại của khoa học thần kinh không hề làm giảm giá trị của nó. Ngược lại, tinh thần khiêm tốn khoa học giúp ta tiếp cận các phần tiếp theo của khóa học (Phân tâm học Freud, Chủ nghĩa hành vi Skinner, Phát triển, Nhận thức, Xã hội và Lâm sàng) với cái nhìn cởi mở và đa tầng bậc."
+        }
+      ]
+    }
+  ],
+  "study_guide": null,
+  "glossary_ids": [
+    "consciousness",
+    "materialism",
+    "dualism",
+    "neuron",
+    "synapse",
+    "neuroscience-branch",
+    "empirical-method"
+  ],
+  "updated_at": "2026-12-27T15:00:00Z"
+}

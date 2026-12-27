@@ -1,0 +1,69 @@
+{
+  "id": "m2-parts-of-the-brain",
+  "slug": "m2-parts-of-the-brain",
+  "module_id": "m2",
+  "kind": "video",
+  "title_en": "Parts of the brain",
+  "title_vi": "Các vùng cấu trúc của não bộ (The Brain)",
+  "summary_vi": "Bài giảng phác thảo bản đồ chức năng các cấu trúc chính trong não người — từ các vùng dưới vỏ kiểm soát chức năng sống còn, cảm xúc và ký ức (cuống não, tiểu não, hạch hạnh nhân, hồi hải mã) đến bốn thùy của vỏ đại não (trán, đỉnh, thái dương, chẩm) và cách các nhà khoa học suy luận chức năng não bộ.",
+  "key_takeaways_vi": [
+    "Não bộ mang tính chuyên biệt hóa chức năng (functional specialization): từng vùng đảm nhiệm ưu tiên một số tác vụ sinh tồn, cảm xúc hoặc nhận thức nhất định.",
+    "Các cấu trúc dưới vỏ chính: Cuống não (chức năng sống còn như nhịp tim, hô hấp), Tiểu não (thăng bằng & phối hợp vận động), Hạch hạnh nhân (Amygdala — cảm xúc/sợ hãi) và Hồi hải mã (Hippocampus — hình thành ký ức dài hạn).",
+    "Vỏ đại não (Cerebral Cortex) chia thành 4 thùy: Thùy trán (lập kế hoạch, tự kiểm soát, ngôn ngữ), Thùy đỉnh (cảm giác thân thể & không gian), Thùy thái dương (thính giác & trí nhớ) và Thùy chẩm (thị giác).",
+    "Khoa học thần kinh ánh xạ các vùng này thông qua nghiên cứu tổn thương não, kích thích điện trực tiếp và chụp ảnh não (fMRI)."
+  ],
+  "drive_file_id": "1K9Pan_k-wcVf7Kyfxmf9s5XfyE2YlhSZ",
+  "drive_video_url": "https://drive.google.com/file/d/1K9Pan_k-wcVf7Kyfxmf9s5XfyE2YlhSZ/view",
+  "audio_vi_path": "media/m2-parts-of-the-brain.vi.mp3",
+  "subtitle_en_vtt": null,
+  "subtitle_vi_vtt": null,
+  "illustrations": [
+    {
+      "src": "assets/m2-parts-of-the-brain-vi.png",
+      "caption_vi": "Bản đồ giải phẫu 4 thùy vỏ đại não và các cấu trúc dưới vỏ quan trọng trong não người.",
+      "alt_vi": "Bản đồ giải phẫu các vùng não bộ và chức năng bằng tiếng Việt"
+    }
+  ],
+  "sections": [
+    {
+      "heading_en": "1. Subcortical Structures: Survival, Movement & Emotion",
+      "heading_vi": "1. Các cấu trúc dưới vỏ: Sinh tồn, Vận động & Cảm xúc",
+      "paragraphs": [
+        {
+          "en": "Deep beneath the outer cortex sit evolutionarily older structures handling vital reflexes and core emotions: the brainstem (breathing, heart rate), cerebellum (balance and coordinated movement), amygdala (emotional salience and fear), and hippocampus (forming new long-term memories).",
+          "vi": "Nằm sâu bên dưới lớp vỏ não là những cấu trúc cổ xưa hơn về mặt tiến hóa, giữ vai trò duy trì sự sống và các phản ứng nền tảng:\n• Cuống não (Brainstem): Điều phối nhịp tim, hô hấp, giấc ngủ và các phản xạ sống còn tự động.\n• Tiểu não (Cerebellum): Giữ thăng bằng, điều chỉnh tư thế và giúp các động tác vận động (đi bộ, chơi đàn) trở nên mượt mà.\n• Hạch hạnh nhân (Amygdala): Xử lý cảm xúc mạnh, đặc biệt là phản ứng sợ hãi và phát hiện mối đe dọa.\n• Hồi hải mã (Hippocampus): Đóng vai trò cốt yếu trong việc mã hóa và hình thành ký ức dài hạn mới."
+        }
+      ]
+    },
+    {
+      "heading_en": "2. The Cerebral Cortex & Its Four Lobes",
+      "heading_vi": "2. Vỏ đại não & Bốn thùy chức năng",
+      "paragraphs": [
+        {
+          "en": "The folded outer cerebral cortex powers higher cognition and splits into four lobes: frontal (planning, self-control, decision making), parietal (touch and spatial awareness), temporal (hearing, language comprehension, memory), and occipital (visual processing).",
+          "vi": "Vỏ đại não (Cerebral Cortex) là lớp mô xám nếp gấp ngoài cùng đảm nhiệm những năng lực nhận thức bậc cao nhất của con người, chia thành 4 thùy chính:\n• Thùy trán (Frontal lobe) — đặc biệt là Vỏ não trước trán (Prefrontal Cortex): Phụ trách lập kế hoạch, suy luận, kiềm chế xung động, ngôn ngữ diễn đạt và ra quyết định đạo đức.\n• Thùy đỉnh (Parietal lobe): Tiếp nhận cảm giác thân thể (chạm, đau, nhiệt) và định hướng không gian.\n• Thùy thái dương (Temporal lobe): Xử lý thính giác, hiểu ngôn ngữ, nhận diện khuôn mặt và hỗ trợ trí nhớ.\n• Thùy chẩm (Occipital lobe): Trung tâm xử lý thông tin thị giác."
+        }
+      ]
+    },
+    {
+      "heading_en": "3. Cortical Organization: Contralateral & Proportional",
+      "heading_vi": "3. Nguyên tắc tổ chức vỏ não: Đối bên & Theo mức độ tinh vi",
+      "paragraphs": [
+        {
+          "en": "Primary sensory and motor cortices work contralaterally (left hemisphere controls right side of body and vice versa), and cortical surface area reflects sensory/motor precision rather than raw body-part size.",
+          "vi": "Một nguyên lý thú vị ở vỏ não cảm giác và vận động sơ cấp là cơ chế điều khiển đối bên (bán cầu trái điều khiển và nhận cảm giác từ nửa phải cơ thể, và ngược lại). Hơn nữa, diện tích vỏ não dành cho một bộ phận không tỷ lệ với kích thước vật lý của nó mà tỷ lệ với độ tinh vi trong cảm giác hoặc vận động — do đó bàn tay, ngón tay, môi và lưỡi chiếm diện tích vỏ não lớn vượt trội so với lưng hay bắp chân."
+        }
+      ]
+    }
+  ],
+  "study_guide": null,
+  "glossary_ids": [
+    "cerebral-cortex",
+    "prefrontal-cortex",
+    "amygdala",
+    "hippocampus",
+    "neuron",
+    "neuroscience-branch"
+  ],
+  "updated_at": "2026-12-27T15:00:00Z"
+}

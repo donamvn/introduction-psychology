@@ -1,6 +1,6 @@
 {
   "course": "Introduction to Psychology (Yale)",
-  "count": 118,
+  "count": 150,
   "terms": [
     {
       "id": "dualism",
@@ -1181,6 +1181,326 @@
       "category": "Tâm lý học tích cực",
       "definition_vi": "Đánh giá tự thân của cá nhân gồm hai thành phần: mức độ hài lòng tổng thể về cuộc sống và tần suất cảm xúc tích cực so với tiêu cực.",
       "example_vi": "Kết nối xã hội sâu sắc là một trong những yếu tố dự báo bền vững nhất của hạnh phúc chủ quan."
+    },
+    {
+      "id": "empiricism",
+      "term_en": "Empiricism",
+      "term_vi": "Chủ nghĩa kinh nghiệm",
+      "module": "m1",
+      "category": "Lịch sử Tâm lý học",
+      "definition_vi": "Quan điểm triết học (gắn với John Locke, Thomas Reid) cho rằng mọi tri thức đều bắt nguồn từ trải nghiệm và giác quan của con người.",
+      "example_vi": "Chủ nghĩa kinh nghiệm mở đường cho việc dùng quan sát và thí nghiệm để nghiên cứu tâm trí thay vì chỉ suy luận trừu tượng.",
+      "order": 119
+    },
+    {
+      "id": "psychophysics",
+      "term_en": "Psychophysics",
+      "term_vi": "Tâm vật lý học",
+      "module": "m1",
+      "category": "Lịch sử Tâm lý học",
+      "definition_vi": "Lĩnh vực nghiên cứu mối quan hệ định lượng giữa các kích thích vật lý và cảm giác/tri giác tâm lý của con người (Ernst Weber, Gustav Fechner).",
+      "example_vi": "Đo mức chênh lệch cường độ ánh sáng nhỏ nhất mà mắt người có thể nhận ra.",
+      "order": 120
+    },
+    {
+      "id": "neural-impulse",
+      "term_en": "Neural Impulse",
+      "term_vi": "Xung thần kinh",
+      "module": "m1",
+      "category": "Lịch sử Tâm lý học",
+      "definition_vi": "Tín hiệu điện–hóa học cho phép các tế bào thần kinh giao tiếp với nhau; tốc độ xung thần kinh lần đầu được Hermann von Helmholtz đo đạc.",
+      "example_vi": "Khi tay chạm vật nóng, xung thần kinh truyền tín hiệu cảm giác lên hệ thần kinh trung ương để phản xạ rút tay.",
+      "order": 121
+    },
+    {
+      "id": "introspection",
+      "term_en": "Introspection",
+      "term_vi": "Phương pháp nội quan",
+      "module": "m1",
+      "category": "Lịch sử Tâm lý học",
+      "definition_vi": "Quy trình người tham gia được huấn luyện để tự quan sát và báo cáo chi tiết các phản ứng, trải nghiệm bên trong trước kích thích (phòng thí nghiệm Wundt).",
+      "example_vi": "Sinh viên của Wundt mô tả tỉ mỉ cảm giác khi nghe tiếng máy đập nhịp hoặc nhìn một mảng màu.",
+      "order": 122
+    },
+    {
+      "id": "structuralism",
+      "term_en": "Structuralism",
+      "term_vi": "Cấu trúc luận",
+      "module": "m1",
+      "category": "Trường phái Tâm lý học",
+      "definition_vi": "Trường phái do Edward Bradford Titchener đưa vào Hoa Kỳ nhằm phân tích các yếu tố cơ bản tạo nên cấu trúc của trải nghiệm có ý thức ('tâm trí là gì?').",
+      "example_vi": "Tách một trải nghiệm cầm quả táo thành từng cảm giác riêng lẻ như độ cứng, màu sắc và mùi vị.",
+      "order": 123
+    },
+    {
+      "id": "functionalism",
+      "term_en": "Functionalism",
+      "term_vi": "Chức năng luận",
+      "module": "m1",
+      "category": "Trường phái Tâm lý học",
+      "definition_vi": "Trường phái tâm lý học Mỹ (William James, G. Stanley Hall, James McKeen Cattell) chịu ảnh hưởng thuyết tiến hóa Darwin, tập trung vào công dụng thích nghi của ý thức ('tâm trí làm gì?').",
+      "example_vi": "Nghiên cứu cách ý thức giúp con người ra quyết định và thích nghi linh hoạt với môi trường sống.",
+      "order": 124
+    },
+    {
+      "id": "consciousness",
+      "term_en": "Consciousness",
+      "term_vi": "Ý thức",
+      "module": "m1",
+      "category": "Lịch sử Tâm lý học",
+      "definition_vi": "Sự nhận biết của chúng ta về bản thân và môi trường xung quanh; William James mô tả nó như một dòng chảy liên tục không thể chia cắt.",
+      "example_vi": "Khi đọc sách, ý thức cho phép bạn tập trung vào ý nghĩa văn bản đồng thời vẫn nhận biết âm thanh xung quanh.",
+      "order": 125
+    },
+    {
+      "id": "eugenics",
+      "term_en": "Eugenics",
+      "term_vi": "Thuyết ưu sinh",
+      "module": "m1",
+      "category": "Lịch sử Tâm lý học",
+      "definition_vi": "Quan điểm sai lệch và gây tranh cãi trong lịch sử (gắn với Francis Galton và ảnh hưởng tới James McKeen Cattell) khuyến khích sinh sản chọn lọc để thúc đẩy các đặc điểm được cho là 'ưu việt'.",
+      "example_vi": "Các cuộc tranh luận đầu thế kỷ XX về trí thông minh bị chi phối bởi thuyết ưu sinh và tranh cãi bẩm sinh – nuôi dưỡng.",
+      "order": 126
+    },
+    {
+      "id": "gestalt-psychology",
+      "term_en": "Gestalt Psychology",
+      "term_vi": "Tâm lý học Gestalt (Hình thái)",
+      "module": "m1",
+      "category": "Trường phái Tâm lý học",
+      "definition_vi": "Phong trào khởi nguồn tại Đức (Wertheimer, Koffka, Köhler, Lewin) nhấn mạnh việc nghiên cứu tính toàn vẹn của trải nghiệm ('tổng thể lớn hơn tổng các phần').",
+      "example_vi": "Một giai điệu âm nhạc mang ý nghĩa trọn vẹn vượt lên trên từng nốt nhạc rời rạc tạo nên nó.",
+      "order": 127
+    },
+    {
+      "id": "behaviorism",
+      "term_en": "Behaviorism",
+      "term_vi": "Chủ nghĩa hành vi",
+      "module": "m1",
+      "category": "Trường phái Tâm lý học",
+      "definition_vi": "Trường phái (John B. Watson, B. F. Skinner, chịu ảnh hưởng Ivan Pavlov) bác bỏ việc viện dẫn tâm trí vô hình và xem hành vi công khai, quan sát được là đối tượng nghiên cứu chính.",
+      "example_vi": "Thí nghiệm điều kiện hóa cổ điển của Pavlov cho thấy hành vi phản xạ có thể được hình thành hoàn toàn từ kích thích môi trường.",
+      "order": 128
+    },
+    {
+      "id": "cognitive-psychology",
+      "term_en": "Cognitive Psychology",
+      "term_vi": "Tâm lý học nhận thức",
+      "module": "m1",
+      "category": "Trường phái Tâm lý học",
+      "definition_vi": "Ngành nghiên cứu các tiến trình tinh thần như tri giác, trí nhớ, ngôn ngữ và tư duy (tiên phong: Bartlett, Bruner, Brown, George Miller).",
+      "example_vi": "Nghiên cứu năm 1956 của George Miller đề xuất giới hạn trí nhớ làm việc trung bình là 7 ± 2 đơn vị thông tin.",
+      "order": 129
+    },
+    {
+      "id": "flashbulb-memory",
+      "term_en": "Flashbulb Memory",
+      "term_vi": "Ký ức chớp sáng (đèn flash)",
+      "module": "m1",
+      "category": "Tâm lý học nhận thức",
+      "definition_vi": "Ký ức cực kỳ sống động và chi tiết về một sự kiện giàu ý nghĩa cảm xúc, khái niệm do Roger Brown đặt ra.",
+      "example_vi": "Nhiều người nhớ rất rõ mình đang ở đâu và làm gì khi nghe tin một biến cố lịch sử lớn.",
+      "order": 130
+    },
+    {
+      "id": "tip-of-the-tongue",
+      "term_en": "Tip-of-the-Tongue Phenomenon",
+      "term_vi": "Hiện tượng trên đầu lưỡi",
+      "module": "m1",
+      "category": "Tâm lý học nhận thức",
+      "definition_vi": "Trạng thái không thể truy xuất ngay một từ khỏi trí nhớ dù có cảm giác rất rõ rằng từ đó đang có sẵn và sắp nhớ ra.",
+      "example_vi": "Nhớ rõ mặt diễn viên và chữ cái đầu của tên nhưng tạm thời không gọi ra được tên đầy đủ.",
+      "order": 131
+    },
+    {
+      "id": "individual-differences",
+      "term_en": "Individual Differences",
+      "term_vi": "Khác biệt cá nhân",
+      "module": "m1",
+      "category": "Lịch sử Tâm lý học",
+      "definition_vi": "Những cách mà mỗi người khác nhau về hành vi, cảm xúc, nhận thức và sự phát triển — trọng tâm nghiên cứu của trắc nghiệm tâm lý.",
+      "example_vi": "Đánh giá sự khác biệt về trí thông minh, tốc độ phản ứng hay tính cách giữa các học sinh.",
+      "order": 132
+    },
+    {
+      "id": "realism",
+      "term_en": "Realism",
+      "term_vi": "Chủ nghĩa hiện thực",
+      "module": "m1",
+      "category": "Triết học tâm trí",
+      "definition_vi": "Quan điểm nhấn mạnh vai trò của các giác quan trong việc cung cấp tri thức về thế giới bên ngoài tồn tại khách quan.",
+      "example_vi": "Tâm lý học hiện đại kết hợp chủ nghĩa hiện thực với tâm vật lý học để đo cách giác quan phản ánh thế giới vật lý.",
+      "order": 133
+    },
+    {
+      "id": "scientist-practitioner-model",
+      "term_en": "Scientist-Practitioner Model",
+      "term_vi": "Mô hình Nhà khoa học – Người thực hành",
+      "module": "m1",
+      "category": "Tâm lý học nghề nghiệp",
+      "definition_vi": "Mô hình đào tạo tiến sĩ tâm lý học lâm sàng (ra đời tại Hội nghị Boulder 1949) chú trọng phát triển song song cả kỹ năng nghiên cứu khoa học lẫn thực hành lâm sàng.",
+      "example_vi": "Các chương trình Ph.D. tâm lý học lâm sàng yêu cầu học viên hoàn thành cả luận án nghiên cứu lẫn thực tập trị liệu.",
+      "order": 134
+    },
+    {
+      "id": "practitioner-scholar-model",
+      "term_en": "Practitioner-Scholar Model",
+      "term_vi": "Mô hình Người thực hành – Học giả",
+      "module": "m1",
+      "category": "Tâm lý học nghề nghiệp",
+      "definition_vi": "Mô hình đào tạo chuyên gia tâm lý học (đề xuất tại Hội nghị Vail 1973, gắn với bằng Psy.D.) đặt trọng tâm chính vào thực hành lâm sàng.",
+      "example_vi": "Sinh viên theo học chương trình Psy.D. được rèn luyện chuyên sâu về chẩn đoán và can thiệp trị liệu cho bệnh nhân.",
+      "order": 135
+    },
+    {
+      "id": "operational-definition",
+      "term_en": "Operational Definitions",
+      "term_vi": "Định nghĩa thao tác",
+      "module": "m1",
+      "category": "Phương pháp nghiên cứu",
+      "definition_vi": "Cách các nhà nghiên cứu cụ thể hóa và đo lường một khái niệm trừu tượng (như hạnh phúc hay trí thông minh) thành chỉ số quan sát được.",
+      "example_vi": "Định nghĩa 'hạnh phúc' bằng điểm số trên bảng hỏi tự báo cáo vào cuối ngày trong thí nghiệm của Dunn (2008).",
+      "order": 136
+    },
+    {
+      "id": "independent-variable",
+      "term_en": "Independent Variable",
+      "term_vi": "Biến độc lập",
+      "module": "m1",
+      "category": "Phương pháp nghiên cứu",
+      "definition_vi": "Biến số mà nhà nghiên cứu chủ động thao túng, thay đổi và kiểm soát giữa các nhóm trong thí nghiệm để xem tác động của nó.",
+      "example_vi": "Trong thí nghiệm Dunn (2008), việc người tham gia tiêu 20 USD cho bản thân hay cho người khác là biến độc lập.",
+      "order": 137
+    },
+    {
+      "id": "dependent-variable",
+      "term_en": "Dependent Variable",
+      "term_vi": "Biến phụ thuộc",
+      "module": "m1",
+      "category": "Phương pháp nghiên cứu",
+      "definition_vi": "Biến số được nhà nghiên cứu đo lường (không bị thao túng trực tiếp), phản ánh kết quả hoặc tác động của biến độc lập.",
+      "example_vi": "Mức độ hạnh phúc đo vào cuối ngày phụ thuộc vào cách tiêu tiền, nên là biến phụ thuộc.",
+      "order": 138
+    },
+    {
+      "id": "random-assignment",
+      "term_en": "Random Assignment",
+      "term_vi": "Phân bổ ngẫu nhiên",
+      "module": "m1",
+      "category": "Phương pháp nghiên cứu",
+      "definition_vi": "Phương pháp xếp người tham gia vào các điều kiện thí nghiệm hoàn toàn bằng yếu tố ngẫu nhiên (tung đồng xu, gieo xúc xắc) để các nhóm tương đương trung bình.",
+      "example_vi": "Chia lớp thành 2 đội bóng rổ bằng rút thăm ngẫu nhiên để chiều cao và thể lực trung bình của hai đội cân bằng.",
+      "order": 139
+    },
+    {
+      "id": "confounds",
+      "term_en": "Confounds",
+      "term_vi": "Biến nhiễu (Yếu tố gây nhiễu)",
+      "module": "m1",
+      "category": "Phương pháp nghiên cứu",
+      "definition_vi": "Những yếu tố ngoài dự kiến làm suy yếu khả năng rút ra kết luận nhân – quả chính xác từ một thí nghiệm.",
+      "example_vi": "Hiệu ứng giả dược hoặc trí thông minh sẵn có của sinh viên có thể trở thành biến nhiễu nếu không được kiểm soát.",
+      "order": 140
+    },
+    {
+      "id": "participant-demand",
+      "term_en": "Participant Demand",
+      "term_vi": "Áp lực kỳ vọng lên người tham gia",
+      "module": "m1",
+      "category": "Phương pháp nghiên cứu",
+      "definition_vi": "Hiện tượng người tham gia vô tình cư xử hoặc trả lời theo cách họ nghĩ rằng nhà thí nghiệm mong muốn.",
+      "example_vi": "Người biết mình uống 'thuốc vui vẻ' tự báo cáo hạnh phúc hơn để làm hài lòng người nghiên cứu.",
+      "order": 141
+    },
+    {
+      "id": "experimenter-expectations",
+      "term_en": "Experimenter Expectations",
+      "term_vi": "Kỳ vọng của nhà thí nghiệm",
+      "module": "m1",
+      "category": "Phương pháp nghiên cứu",
+      "definition_vi": "Hiện tượng chính kỳ vọng của người làm nghiên cứu vô tình ảnh hưởng đến cách quan sát, ghi nhận hoặc kết quả của thí nghiệm.",
+      "example_vi": "Nếu biết ai uống thuốc thật, nhà nghiên cứu có thể nhìn thấy 'cải thiện' vốn không thực sự tồn tại.",
+      "order": 142
+    },
+    {
+      "id": "double-blind-procedure",
+      "term_en": "Double-Blind Procedure",
+      "term_vi": "Quy trình mù đôi",
+      "module": "m1",
+      "category": "Phương pháp nghiên cứu",
+      "definition_vi": "Kỹ thuật kiểm soát biến nhiễu trong đó cả người tham gia lẫn nhà thí nghiệm đều không biết ai đang thuộc nhóm điều kiện nào trong quá trình thu thập dữ liệu.",
+      "example_vi": "Cả bệnh nhân và bác sĩ đánh giá đều không biết viên thuốc là thuốc thật hay giả dược cho tới khi phân tích số liệu.",
+      "order": 143
+    },
+    {
+      "id": "correlation",
+      "term_en": "Correlation",
+      "term_vi": "Tương quan (Hệ số r)",
+      "module": "m1",
+      "category": "Phương pháp nghiên cứu",
+      "definition_vi": "Chỉ số thống kê đo chiều hướng (thuận + hay nghịch −) và độ mạnh (giá trị tuyệt đối của r) của mối liên hệ giữa hai biến khi quan sát tự nhiên.",
+      "example_vi": "Mối liên hệ giữa đánh giá tháng qua và hạnh phúc là tương quan thuận mạnh (r = +0,81); tương quan không đồng nghĩa nhân – quả.",
+      "order": 144
+    },
+    {
+      "id": "third-variable-problem",
+      "term_en": "Third Variable Problem",
+      "term_vi": "Vấn đề biến thứ ba",
+      "module": "m1",
+      "category": "Phương pháp nghiên cứu",
+      "definition_vi": "Tình huống một biến thứ ba chưa được kiểm soát đồng thời gây ra cả hai biến đang quan sát, tạo ảo giác rằng hai biến đó có quan hệ nhân – quả trực tiếp.",
+      "example_vi": "Sự giàu có có thể là biến thứ ba làm tăng cả sự hào phóng lẫn mức độ hạnh phúc.",
+      "order": 145
+    },
+    {
+      "id": "participant-observation",
+      "term_en": "Participant Observation",
+      "term_vi": "Quan sát tham dự",
+      "module": "m1",
+      "category": "Phương pháp định tính",
+      "definition_vi": "Phương pháp nghiên cứu định tính trong đó nhà nghiên cứu trực tiếp gia nhập vào một nhóm người để quan sát động lực hành vi và tâm lý từ bên trong.",
+      "example_vi": "Festinger và cộng sự (1956) gia nhập một giáo phái kín để nghiên cứu tâm lý tín đồ.",
+      "order": 146
+    },
+    {
+      "id": "case-study",
+      "term_en": "Case Study",
+      "term_vi": "Nghiên cứu ca bệnh (trường hợp)",
+      "module": "m1",
+      "category": "Phương pháp định tính",
+      "definition_vi": "Phương pháp kiểm tra chuyên sâu, tỉ mỉ một cá nhân hoặc bối cảnh đặc thù (phổ biến với tổn thương não hiếm gặp hoặc phân tâm học).",
+      "example_vi": "Theo dõi kỹ một bệnh nhân duy nhất có tổn thương vùng não hiếm để tìm hiểu ảnh hưởng lên cảm xúc.",
+      "order": 147
+    },
+    {
+      "id": "narrative-analysis",
+      "term_en": "Narrative Analysis",
+      "term_vi": "Phân tích tự sự",
+      "module": "m1",
+      "category": "Phương pháp định tính",
+      "definition_vi": "Phương pháp định tính tập trung phân tích chủ đề, cấu trúc và đối thoại trong các câu chuyện, lời kể cá nhân (văn bản, âm thanh hoặc video).",
+      "example_vi": "Phân tích cách một cá nhân thuật lại biến cố cuộc đời để hiểu góc nhìn và tâm lý đặc trưng của họ.",
+      "order": 148
+    },
+    {
+      "id": "quasi-experimental-design",
+      "term_en": "Quasi-Experimental Design",
+      "term_vi": "Thiết kế bán thực nghiệm",
+      "module": "m1",
+      "category": "Phương pháp nghiên cứu",
+      "definition_vi": "Thiết kế gần giống thực nghiệm (có biến độc lập và biến phụ thuộc) nhưng KHÔNG dùng phân bổ ngẫu nhiên mà dựa trên các nhóm sẵn có.",
+      "example_vi": "So sánh người đã kết hôn với người độc thân hoặc so sánh điểm hai lớp học chọn sẵn giảng viên (Dr. Smith vs. Dr. Khan).",
+      "order": 149
+    },
+    {
+      "id": "longitudinal-study",
+      "term_en": "Longitudinal Study",
+      "term_vi": "Nghiên cứu dọc",
+      "module": "m1",
+      "category": "Phương pháp nghiên cứu",
+      "definition_vi": "Thiết kế theo dõi cùng một nhóm người xuyên suốt nhiều tuần, nhiều tháng hoặc nhiều thập kỷ để ghi nhận sự thay đổi theo thời gian.",
+      "example_vi": "Nghiên cứu của Rich Lucas (2003) theo dõi hơn 20.000 người Đức suốt hai thập kỷ về hôn nhân và hạnh phúc.",
+      "order": 150
     }
   ]
 }

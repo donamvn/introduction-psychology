@@ -9,7 +9,7 @@
   "drive_folder_url": "https://drive.google.com/drive/folders/1xj1rTOFhr6S7RqlgFEDJ4yfSQ8lsvSy6",
   "default_voice_id": "SdmGnkViMeeyj8437zXa",
   "default_voice_name": "Nam - Deep, Calm & Versatile Vietnamese",
-  "updated_at": "2026-12-14T10:15:00Z",
+  "updated_at": "2026-12-27T11:45:00Z",
   "modules": [
     {
       "id": "m1",
@@ -31,23 +31,78 @@
           "drive_file_id": null
         },
         {
-          "id": "m1-why-psychology",
-          "slug": "m1-why-psychology",
+          "id": "m1-how-to-take-this-course",
+          "slug": "m1-how-to-take-this-course",
           "kind": "video",
-          "title_en": "Introduction & Big Questions of the Mind",
-          "title_vi": "Giới thiệu & Những câu hỏi lớn về tâm trí",
-          "duration": "15 phút",
+          "title_en": "How to take this course",
+          "title_vi": "Cách học khóa này",
+          "duration": "2 phút",
           "status": "planned",
           "lesson_file": null,
           "drive_file_id": null
         },
         {
-          "id": "m1-syllabus-reading",
-          "slug": "m1-syllabus-reading",
+          "id": "m1-about-this-course",
+          "slug": "m1-about-this-course",
           "kind": "reading",
-          "title_en": "Course Syllabus & Recommended Readings",
-          "title_vi": "Đề cương môn học & Tài liệu tham khảo",
-          "duration": "5 phút",
+          "title_en": "About this course",
+          "title_vi": "Giới thiệu về khóa học",
+          "duration": "10 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        },
+        {
+          "id": "m1-the-astonishing-hypothesis",
+          "slug": "m1-the-astonishing-hypothesis",
+          "kind": "video",
+          "title_en": "The astonishing hypothesis",
+          "title_vi": "Giả thuyết kinh ngạc",
+          "duration": "4 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        },
+        {
+          "id": "m1-intro-reading-history-of-psychology",
+          "slug": "m1-intro-reading-history-of-psychology",
+          "kind": "reading",
+          "title_en": "Introductory readings: History of Psychology (Noba)",
+          "title_vi": "Bài đọc nhập môn 1: Lịch sử Tâm lý học",
+          "duration": "15 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m1-intro-reading-history-of-psychology.json",
+          "drive_file_id": null
+        },
+        {
+          "id": "m1-intro-reading-research-designs",
+          "slug": "m1-intro-reading-research-designs",
+          "kind": "reading",
+          "title_en": "Introductory readings: Research Designs (Noba)",
+          "title_vi": "Bài đọc nhập môn 2: Các thiết kế nghiên cứu",
+          "duration": "15 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m1-intro-reading-research-designs.json",
+          "drive_file_id": null
+        },
+        {
+          "id": "m1-optional-happiness-survey",
+          "slug": "m1-optional-happiness-survey",
+          "kind": "reading",
+          "title_en": "Optional Happiness Survey",
+          "title_vi": "Khảo sát Hạnh phúc (Tùy chọn)",
+          "duration": "10 phút",
+          "status": "planned",
+          "lesson_file": null,
+          "drive_file_id": null
+        },
+        {
+          "id": "m1-your-interest-in-this-course",
+          "slug": "m1-your-interest-in-this-course",
+          "kind": "practice",
+          "title_en": "Your Interest in this course",
+          "title_vi": "Mối quan tâm của bạn với khóa học",
+          "duration": "10 phút",
           "status": "planned",
           "lesson_file": null,
           "drive_file_id": null

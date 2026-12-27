@@ -1,0 +1,229 @@
+{
+  "id": "m1-intro-reading-research-designs",
+  "slug": "m1-intro-reading-research-designs",
+  "module_id": "m1",
+  "kind": "reading",
+  "title_en": "Research Designs (Introductory Readings — Noba)",
+  "title_vi": "Bài đọc nhập môn 2: Các thiết kế nghiên cứu",
+  "authors": "Christie Napa Scollon (Singapore Management University)",
+  "source_url": "https://nobaproject.com/modules/research-designs",
+  "citation_apa": "Scollon, C. N. (2018/2026). Research designs. In R. Biswas-Diener & E. Diener (Eds.), Noba textbook series: Psychology. Champaign, IL: DEF publishers. Retrieved from http://noba.to/acxb2thy",
+  "license": "CC BY-NC-SA 4.0",
+  "summary_vi": "Bài đọc hệ thống hóa cách các nhà tâm lý học kiểm chứng giả thuyết khoa học thông qua các thiết kế nghiên cứu cốt lõi: thực nghiệm (suy luận nhân – quả nhờ phân bổ ngẫu nhiên và quy trình mù đôi), tương quan (đo hệ số r và cảnh báo biến thứ ba), định tính (quan sát tham dự, nghiên cứu ca bệnh, phân tích tự sự), bán thực nghiệm, nghiên cứu dọc và khảo sát — đồng thời nhấn mạnh sự đánh đổi về nguồn lực, đạo đức nghiên cứu và kỹ năng đọc hiểu tin tức khoa học.",
+  "key_takeaways_vi": [
+    "Phân biệt rạch ròi giữa thiết kế tương quan (quan sát thụ động, không kết luận nhân – quả) và thiết kế thực nghiệm (chủ động thao túng biến độc lập và phân bổ ngẫu nhiên để suy luận nhân – quả).",
+    "Hiểu đúng hệ số tương quan r: dấu (+/−) cho biết chiều hướng thuận hay nghịch, giá trị tuyệt đối |r| cho biết độ mạnh của mối liên hệ.",
+    "Nắm cơ chế chống biến nhiễu trong thí nghiệm: phân bổ ngẫu nhiên (random assignment) và quy trình mù đôi (double-blind) loại bỏ hiệu ứng giả dược, participant demand và kỳ vọng nhà thí nghiệm.",
+    "Nhận diện mối quan hệ linh hoạt giữa phương pháp khảo sát (survey) với cả nghiên cứu tương quan lẫn thực nghiệm.",
+    "Giải thích giá trị và chi phí của nghiên cứu dọc (theo dõi cùng nhóm người qua nhiều năm) cũng như vai trò của nghiên cứu bán thực nghiệm và định tính.",
+    "Cân nhắc ưu điểm, hạn chế thực tiễn (ngân sách, thời gian) và đạo đức nghiên cứu khi lựa chọn phương pháp phù hợp."
+  ],
+  "drive_file_id": null,
+  "drive_video_url": null,
+  "audio_vi_path": null,
+  "subtitle_en_vtt": null,
+  "subtitle_vi_vtt": null,
+  "illustrations": [
+    {
+      "src": "assets/m1-research-correlations-vi.png",
+      "caption_vi": "Hình 1–3 (tổng hợp Việt hóa): Biểu đồ phân tán minh họa tương quan thuận mạnh (r = +0,81), tương quan nghịch mạnh (r = −0,83) và tương quan nghịch yếu (r = −0,32).",
+      "alt_vi": "Ba biểu đồ phân tán Scatterplot bằng tiếng Việt minh họa ba dạng hệ số tương quan r"
+    },
+    {
+      "src": "assets/m1-research-designs-vi.png",
+      "caption_vi": "Hình 4: Sơ đồ so sánh 5 thiết kế nghiên cứu cốt lõi trong tâm lý học.",
+      "alt_vi": "Sơ đồ so sánh 5 thiết kế nghiên cứu tâm lý học bằng tiếng Việt"
+    }
+  ],
+  "sections": [
+    {
+      "heading_en": "Abstract & Learning Objectives",
+      "heading_vi": "Tóm tắt & Mục tiêu học tập",
+      "paragraphs": [
+        {
+          "en": "Key note: Psychologists test questions mainly via correlations (measuring naturally occurring associations) or experiments (manipulating variables for causal inference), alongside longitudinal, quasi-experimental, qualitative, and survey designs. Open the Noba Project source link above for the verbatim English text.",
+          "vi": "Tóm tắt: Các nhà tâm lý học kiểm chứng câu hỏi nghiên cứu bằng nhiều phương pháp khác nhau, chủ yếu là nghiên cứu tương quan hoặc thực nghiệm. Với tương quan, nhà nghiên cứu đo lường các biến như chúng diễn ra tự nhiên và tính mức độ đi kèm giữa hai biến. Với thực nghiệm, họ chủ động thay đổi một biến và quan sát sự biến đổi ở biến còn lại để đưa ra suy luận nhân – quả. Ngoài ra còn có nghiên cứu dọc, bán thực nghiệm và định tính. Nhiều yếu tố — kể cả giới hạn thực tiễn — chi phối việc lựa chọn phương pháp. (Lưu ý: Cột tiếng Anh bên trái tóm lược ý chính để đối chiếu nhanh; nguyên văn tiếng Anh có thể mở xem tại liên kết Noba Project ở đầu bài.)"
+        },
+        {
+          "en": "Core objectives: Distinguish correlation vs. experiment, interpret r, explain causal inference, relate surveys to both designs, define longitudinal studies, and weigh strengths/weaknesses of each design.",
+          "vi": "Mục tiêu học tập:\n• Diễn đạt rõ sự khác biệt giữa thiết kế tương quan và thực nghiệm.\n• Hiểu cách diễn giải hệ số tương quan (r).\n• Hiểu cách thí nghiệm giúp chúng ta suy luận quan hệ nhân – quả.\n• Hiểu cách khảo sát (survey) liên hệ với cả nghiên cứu tương quan lẫn thực nghiệm.\n• Giải thích thế nào là một nghiên cứu dọc (longitudinal study).\n• Nêu được ít nhất một điểm mạnh và một điểm yếu của từng thiết kế nghiên cứu."
+        }
+      ]
+    },
+    {
+      "heading_en": "Introduction: \"Show Me the Data!\"",
+      "heading_vi": "1. Mở đầu: Câu chuyện Uri Geller & \"Hãy cho tôi xem dữ liệu!\"",
+      "paragraphs": [
+        {
+          "en": "Key note: Uri Geller amazed 1970s audiences by seemingly bending spoons mentally, yet failed under controlled scientific testing — illustrating why psychology demands systematic data, not mere intuition.",
+          "vi": "Đầu thập niên 1970, một người đàn ông tên Uri Geller đã khiến cả thế giới kinh ngạc: ông ta thuyết phục hàng trăm nghìn khán giả rằng mình có thể làm cong thìa và làm chậm đồng hồ chỉ bằng sức mạnh tâm trí. Nếu ngồi dưới khán đài, hẳn bạn cũng tin ông có năng lực siêu nhiên. Thế nhưng vì sao ngày nay hầu như ít ai nhắc tới ông? Bởi khi được yêu cầu tái hiện các \"phép màu\" đó trong điều kiện thực nghiệm khoa học có kiểm soát, ông hoàn toàn không làm được và hóa ra chỉ là một ảo thuật gia khéo léo."
+        },
+        {
+          "en": "Key note: Like studying fossils or stars, psychology rests on systematic observation and hypothesis testing; choosing among methods depends on the research question and available resources.",
+          "vi": "Khi nghiên cứu xương khủng long để suy đoán sự sống đã tuyệt chủng, lập bản đồ sao trên bầu trời hay phân tích mánh khóe của ảo thuật gia, ta đều đang thực hiện quan sát — nền móng của khoa học. Dù dân gian có câu \"trăm nghe không bằng một thấy\", làm khoa học đòi hỏi nhiều hơn những gì mắt thường lướt qua: đó là quá trình nghiên cứu có hệ thống và có chủ đích. Nếu trong phim Jerry Maguire có câu thoại nổi tiếng \"Show me the money!\" thì trong tâm lý học, câu cửa miệng là \"Show me the data!\" (Hãy cho tôi xem dữ liệu!). Một bước quan trọng là kiểm chứng giả thuyết bằng phương pháp phù hợp với câu hỏi nghiên cứu và nguồn lực sẵn có. Mọi phương pháp đều có hạn chế, nên nghiên cứu tốt nhất luôn kết hợp đa dạng phương pháp — chủ yếu chia làm hai nhánh lớn: thực nghiệm và tương quan."
+        }
+      ]
+    },
+    {
+      "heading_en": "Experimental Research",
+      "heading_vi": "2. Nghiên cứu Thực nghiệm (Experimental Research)",
+      "paragraphs": [
+        {
+          "en": "Key note: Elizabeth Dunn (2008) tested whether spending $20 on oneself versus others boosts happiness — challenging intuition by using operational definitions (self-report questionnaires).",
+          "vi": "Giả sử ai đó cho bạn 20 USD và yêu cầu phải tiêu hết ngay trong hôm nay. Bạn sẽ mua món đồ mình thích hay quyên góp từ thiện? Trực giác đa số sẽ nói rằng chi cho bản thân giúp ta vui hơn. Biết rằng trực giác đôi lúc sai lầm, GS. Elizabeth Dunn (Đại học British Columbia, 2008) đã tiến hành một thí nghiệm: mỗi người tham gia nhận 20 USD và phải tiêu trong ngày. Một nhóm được yêu cầu chi cho bản thân; nhóm còn lại chi cho người khác (làm từ thiện hoặc mua quà tặng). Cuối ngày, bà đo mức độ hạnh phúc bằng bảng hỏi tự báo cáo. Để đo được khái niệm trừu tượng như hạnh phúc hay trí thông minh, các nhà tâm lý học luôn khởi đầu bằng định nghĩa thao tác (operational definitions) — cụ thể hóa khái niệm thành thước đo quan sát được."
+        },
+        {
+          "en": "Key note: Experimenters manipulate the independent variable (spending target) and measure the dependent variable (happiness). Dunn found prosocial spending caused higher happiness.",
+          "vi": "Trong thí nghiệm, nhà nghiên cứu thao túng biến độc lập (independent variable — biến nằm dưới sự kiểm soát và được chủ động tạo khác biệt giữa các nhóm) rồi đo lường tác động lên biến phụ thuộc (dependent variable — biến không bị thao túng, nơi kết quả xảy ra; dễ nhớ là biến phụ thuộc \"phụ thuộc\" vào biến độc lập). Ở thí nghiệm của Dunn, cách tiêu tiền (cho mình hay cho người khác) là biến độc lập, còn mức độ hạnh phúc cuối ngày là biến phụ thuộc. Kết quả thật bất ngờ: những người chi tiền cho người khác hạnh phúc hơn hẳn nhóm chi cho bản thân."
+        },
+        {
+          "en": "Key note: Random assignment (coin flip/lottery) balances preexisting traits like upbringing or a bad morning across groups, ensuring only the independent variable differs systematically — just like randomly splitting a basketball class.",
+          "vi": "Nhưng khoan đã: hạnh phúc còn chịu ảnh hưởng từ vô số yếu tố khác như tuổi thơ êm đềm hay việc sáng hôm đó vô tình đánh rơi lát bánh mì nướng úp mặt mứt xuống sàn! Làm sao chắc chắn rằng chính việc chi cho người khác đã GÂY RA hạnh phúc? Chìa khóa quan trọng nhất của thực nghiệm là phân bổ ngẫu nhiên (random assignment): người tham gia không được tự chọn nhóm mà được nhà thí nghiệm xếp nhóm ngẫu nhiên (tung đồng xu, gieo xúc xắc). Nhờ đó, những người có tuổi thơ hạnh phúc hay những người vừa gặp chuyện bực mình sẽ phân bổ đều sang cả hai nhóm — giúp hai nhóm trung bình tương đương về mọi đặc điểm ngoài biến độc lập. Hãy liên tưởng việc chia lớp thành hai đội bóng rổ: nếu đội trưởng được tự chọn, họ sẽ gom hết người cao và giỏi thể thao về một đội; chỉ khi rút thăm ngẫu nhiên thì chiều cao và năng lực trung bình hai đội mới cân bằng. Đó chính là sức mạnh của phân bổ ngẫu nhiên!"
+        }
+      ]
+    },
+    {
+      "heading_en": "Other Considerations: Confounds & Double-Blind",
+      "heading_vi": "3. Các yếu tố cần lưu ý khác: Biến nhiễu & Quy trình mù đôi",
+      "paragraphs": [
+        {
+          "en": "Key note: Confounds undermine causal claims — including the placebo effect, participant demand (acting as expected), and experimenter expectations biasing observations.",
+          "vi": "Bên cạnh phân bổ ngẫu nhiên, cần tránh đưa biến nhiễu (confounds) — những yếu tố làm suy yếu khả năng suy luận nhân – quả — vào thí nghiệm. Ví dụ, nếu thử nghiệm một viên \"thuốc vui vẻ\" mới, những người biết mình đang uống thuốc thật có thể nảy sinh kỳ vọng khiến họ tự cảm thấy hạnh phúc hơn: đó là hiệu ứng giả dược (placebo effect). Một khái niệm liên quan là áp lực kỳ vọng lên người tham gia (participant demand), xảy ra khi họ vô tình cư xử theo cách họ nghĩ nhà nghiên cứu mong muốn. Thậm chí chính kỳ vọng của nhà thí nghiệm (experimenter expectations) cũng làm lệch kết quả: nếu người đánh giá biết ai uống thuốc thật, họ dễ \"nhìn thấy\" sự cải thiện vốn không có thực."
+        },
+        {
+          "en": "Key note: A double-blind procedure keeps both participants and experimenters unaware of group assignments during data collection so expectations cannot confound outcomes.",
+          "vi": "Cách hữu hiệu để ngăn chặn cả ba nguồn nhiễu trên là dùng quy trình mù đôi (double-blind procedure): cả người tham gia lẫn nhà thí nghiệm đều KHÔNG biết ai đang thuộc điều kiện nào (viên thuốc thật hay giả dược) trong suốt quá trình thu thập dữ liệu — chỉ sau khi hoàn tất mới giải mã để phân tích thống kê. Khi cả hai phía đều \"mù\" trước thông tin nhóm, không bên nào có thể vô tình làm sai lệch kết quả, giúp đảm bảo sự khác biệt duy nhất giữa các nhóm là bản thân biến độc lập."
+        }
+      ]
+    },
+    {
+      "heading_en": "Correlational Designs",
+      "heading_vi": "4. Thiết kế Tương quan (Correlational Designs)",
+      "paragraphs": [
+        {
+          "en": "Key note: Correlational research passively measures two naturally occurring variables without manipulation; Dunn also found people reporting greater charitable spending reported higher happiness.",
+          "vi": "Khi các nhà khoa học chỉ quan sát và đo lường thụ động các hiện tượng mà không can thiệp thay đổi hành vi, đó là nghiên cứu tương quan (correlational research). Thiết kế này giúp phát hiện các mẫu mối liên hệ giữa hai biến số (mỗi phép tương quan chỉ xét đúng 2 biến), nhưng thường không cho phép suy luận nguyên nhân – kết quả. Chẳng hạn, nếu không có ngân sách phát 20 USD cho từng người, GS. Dunn vẫn có thể làm nghiên cứu tương quan: bà hỏi mọi người tỷ lệ thu nhập họ chi cho người khác/từ thiện rồi đo mức độ hạnh phúc. Kết quả vẫn cho thấy mối liên hệ rõ nét: ai báo cáo chi cho người khác càng nhiều thì càng cảm thấy hạnh phúc hơn."
+        }
+      ]
+    },
+    {
+      "heading_en": "More Details About the Correlation",
+      "heading_vi": "5. Chi tiết về tương quan: Biểu đồ phân tán & Hệ số r",
+      "paragraphs": [
+        {
+          "en": "Key note: Scatterplots display pairs of scores per data point; correlation coefficient r encodes direction (+ positive, − negative) and strength (|r|). See Figures 1–3 above.",
+          "vi": "Để quan sát mức độ tương ứng giữa hai biến, ta vẽ biểu đồ phân tán (scatterplot) trong đó mỗi chấm đại diện cho một điểm dữ liệu (một cá nhân hoặc một quốc gia) cung cấp cặp giá trị trên trục X và trục Y. Mối liên hệ được tóm tắt bằng hệ số tương quan r (correlation coefficient), phản ánh hai thông tin:\n• Chiều hướng: Tương quan thuận (dương, dấu + thường được lược bỏ) khi hai biến cùng tăng hoặc cùng giảm — các chấm hướng từ góc dưới-trái lên trên-phải. Ví dụ Hình 1: mối liên hệ giữa đánh giá tháng qua và mức độ hạnh phúc có r = +0,81.\n• Tương quan nghịch (âm, có dấu −) khi một biến tăng còn biến kia giảm — các chấm hướng từ góc trên-trái xuống dưới-phải. Ví dụ Hình 2 (Chiao, 2009): mối liên hệ giữa tỷ lệ phổ biến mầm bệnh và chiều cao trung bình nam giới ở các quốc gia có r = −0,83 (nơi nhiều dịch bệnh hơn thường có chiều cao trung bình thấp hơn)."
+        },
+        {
+          "en": "Key note: Strength reflects how tightly dots hug a line regardless of sign (high |r| = strong, low |r| = weak, near 0 = uncorrelated). Age vs. birth year is a perfect negative correlation.",
+          "vi": "Độ mạnh của tương quan cho biết hai biến gắn kết chặt chẽ tới đâu, được đo bằng giá trị tuyệt đối |r| (không phân biệt dấu âm hay dương). Nếu một mối liên hệ có ít hoặc không có ngoại lệ, đó là tương quan mạnh và các chấm xếp sát quanh một đường thẳng nghiêng (như Hình 1 với r = +0,81 và Hình 2 với r = −0,83). Ngược lại, nếu có nhiều ngoại lệ, các chấm phân tán rộng thì đó là tương quan yếu — ví dụ Hình 3 giữa việc đề cao hạnh phúc và điểm GPA có r = −0,32. Nếu r bằng 0 hoặc gần 0, hai biến hầu như không có tương quan. Hãy thử đoán mối tương quan giữa tuổi và năm sinh: người lớn tuổi hơn luôn có năm sinh nhỏ hơn (vd. 1950 so với 1995), tạo thành một tương quan nghịch hoàn hảo (không có ngoại lệ nào)."
+        }
+      ]
+    },
+    {
+      "heading_en": "Problems with the Correlation",
+      "heading_vi": "6. Vấn đề của tương quan & Biến thứ ba",
+      "paragraphs": [
+        {
+          "en": "Key note: Correlation cannot determine causal direction (reverse causation) or rule out a third variable (e.g., wealth driving both generosity and happiness). Thus correlation does not mean causation.",
+          "vi": "Nếu lòng hào phóng và hạnh phúc tương quan thuận, liệu ta có thể kết luận hào phóng GÂY RA hạnh phúc? Tương tự, có chắc dịch bệnh làm con người thấp đi? Chỉ dựa vào tương quan thôi thì KHÔNG thể khẳng định được! Trong ví dụ hào phóng và hạnh phúc, có ba khả năng cùng tồn tại: (1) hào phóng gây ra hạnh phúc, (2) hạnh phúc khiến người ta hào phóng hơn (nhân quả ngược), hoặc (3) tồn tại một biến thứ ba (third variable problem) — ví dụ sự giàu có — đồng thời làm tăng cả mức độ hào phóng lẫn hạnh phúc, tạo ra ảo giác về liên hệ trực tiếp. Đó là lý do các nhà tâm lý học luôn nhắc đi nhắc lại nguyên tắc vàng: \"Tương quan KHÔNG đồng nghĩa với quan hệ nhân – quả\" (correlation does not mean causation)."
+        }
+      ]
+    },
+    {
+      "heading_en": "Qualitative Designs",
+      "heading_vi": "7. Thiết kế Định tính (Qualitative Designs)",
+      "paragraphs": [
+        {
+          "en": "Key note: Qualitative methods — participant observation (e.g., Festinger et al., 1956), case studies (rare brain injuries, Freud), and narrative analysis — examine complex lived contexts deeply.",
+          "vi": "Tương tự tương quan, các thiết kế định tính giúp khảo sát những chủ đề khó hoặc không thể thao túng trong phòng thí nghiệm, gồm ba phương pháp tiêu biểu:\n• Quan sát tham dự (participant observation): Nhà nghiên cứu trực tiếp hòa nhập vào một nhóm để quan sát động lực tâm lý từ bên trong. Kinh điển là nghiên cứu của Festinger, Riecken và Schachter (1956) giả làm thành viên để thâm nhập một giáo phái khép kín (dù trong đa số nghiên cứu thông thường, nhóm được quan sát vẫn biết vai trò của nhà nghiên cứu).\n• Nghiên cứu ca bệnh / trường hợp (case study): Phân tích chuyên sâu một cá nhân hoặc bối cảnh đặc thù. Sigmund Freud nổi tiếng với phương pháp này; trong khoa học hiện đại, nó thường dùng cho các tổn thương não hiếm gặp — khi không thể gây chấn thương cho người khỏe mạnh mà số bệnh nhân lại quá ít để chạy thống kê tương quan.\n• Phân tích tự sự (narrative analysis): Nghiên cứu các câu chuyện và lời kể cá nhân (văn bản, âm thanh hoặc video) nhằm phân tích chủ đề, cấu trúc và đối thoại — tìm hiểu không chỉ điều người ta nói mà cả CÁCH họ kể câu chuyện đó."
+        }
+      ]
+    },
+    {
+      "heading_en": "Quasi-Experimental Designs",
+      "heading_vi": "8. Thiết kế Bán thực nghiệm (Quasi-Experimental Designs)",
+      "paragraphs": [
+        {
+          "en": "Key note: Quasi-experiments compare pre-existing groups (married vs. single; students choosing Dr. Smith vs. Dr. Khan) without random assignment, leaving confounds that weaken causal claims.",
+          "vi": "Làm sao nghiên cứu tác động của hôn nhân tới hạnh phúc? Bạn không thể phân bổ ngẫu nhiên người này phải kết hôn còn người kia phải độc thân! Khi đó, ta dùng thiết kế bán thực nghiệm (quasi-experimental design): giống thực nghiệm ở chỗ có biến độc lập và biến phụ thuộc, nhưng KHÔNG có phân bổ ngẫu nhiên mà dựa trên các nhóm sẵn có (đã kết hôn vs. độc thân). Do thiếu phân bổ ngẫu nhiên, suy luận nhân – quả trở nên rất khó khăn vì hai nhóm vốn đã khác nhau ở nhiều đặc điểm. Tương tự, nếu muốn so sánh xem GS. Smith hay GS. Khan dạy giỏi hơn bằng điểm thi cuối kỳ của hai lớp sinh viên tự đăng ký: nếu sinh viên lười học nghe đồn lớp GS. Smith dễ nên chọn lớp đó còn sinh viên giỏi dồn sang lớp GS. Khan, thì chính năng lực sẵn có của sinh viên trở thành biến nhiễu làm méo mó kết luận."
+        }
+      ]
+    },
+    {
+      "heading_en": "Longitudinal Studies",
+      "heading_vi": "9. Nghiên cứu Dọc (Longitudinal Studies)",
+      "paragraphs": [
+        {
+          "en": "Key note: Longitudinal studies track the same individuals over time (weeks to decades). Rich Lucas (2003) followed 20,000+ Germans for 20 years, finding future spouses began happier than peers who never married.",
+          "vi": "Một thiết kế mạnh mẽ khác là nghiên cứu dọc (longitudinal study), theo dõi lặp lại CÙNG một nhóm người xuyên suốt nhiều tuần, nhiều tháng, thậm chí hàng chục năm. Một công trình kinh điển theo dõi hơn 20.000 người Đức suốt hai thập kỷ; nhờ dữ liệu dài hạn đó, nhà tâm lý học Rich Lucas (2003) đã phát hiện ra rằng những người sau này kết hôn thực chất ngay từ ban đầu đã có mức độ hạnh phúc cao hơn đôi chút so với nhóm bạn cùng trang lứa không bao giờ kết hôn. Nghiên cứu dọc mang lại bằng chứng cực kỳ giá trị để kiểm chứng các lý thuyết phát triển và biến đổi theo thời gian, nhưng nhược điểm lớn là rất tốn kém chi phí và thời gian."
+        }
+      ]
+    },
+    {
+      "heading_en": "Surveys",
+      "heading_vi": "10. Phương pháp Khảo sát (Surveys)",
+      "paragraphs": [
+        {
+          "en": "Key note: Surveys gather data cheaply at scale and can power either experiments (King & Napa, 1998) or correlational work — while non-survey correlational work also exists (Harker & Keltner, 2001 yearbook smiles).",
+          "vi": "Khảo sát (survey) là cách thu thập thông tin qua bảng hỏi giấy truyền thống hoặc trực tuyến. So với nghiên cứu trong phòng thí nghiệm, khảo sát tiếp cận được số lượng người tham gia lớn hơn nhiều với chi phí và thời gian thấp hơn hẳn. Dù thường gắn với nghiên cứu tương quan, khảo sát vẫn dùng được cho thực nghiệm: ví dụ King và Napa (1998) phát cho người tham gia hai phiên bản hồ sơ trên giấy (người hạnh phúc vs. người bất hạnh) để xem họ đánh giá ai dễ \"lên thiên đường\" hơn — kết quả người hạnh phúc (biến độc lập) được đánh giá có khả năng cao hơn (biến phụ thuộc). Ngược lại, nghiên cứu tương quan cũng có thể không dùng khảo sát: Harker và Keltner (2001) đo cường độ nụ cười trong ảnh kỷ yếu đại học của các nữ sinh và thấy có mối tương quan với việc đã kết hôn 10 năm sau đó."
+        }
+      ]
+    },
+    {
+      "heading_en": "Tradeoffs in Research",
+      "heading_vi": "11. Sự đánh đổi về nguồn lực và đạo đức nghiên cứu",
+      "paragraphs": [
+        {
+          "en": "Key note: Method choice balances ideal rigor against real-world resources (time, budget) and ethics — researchers cannot ethically assign trauma, brain injury, abuse, or prolonged drug use.",
+          "vi": "Dù tương quan và bán thực nghiệm có những hạn chế rõ rệt, chúng không hề là \"hạng hai\" so với thực nghiệm hay nghiên cứu dọc. Việc chọn phương pháp luôn phải cân bằng giữa sự lý tưởng khoa học và hai rào cản thực tế:\n• Nguồn lực (thời gian & kinh phí): Không nên bắt đầu luận văn tốt nghiệp bằng một nghiên cứu dọc kéo dài nhiều năm nếu không muốn tốt nghiệp trễ! Trong nghiên cứu thăm dò ban đầu, dùng khảo sát nhanh và rẻ rồi mới đầu tư nghiên cứu chuyên sâu là chiến lược hợp lý.\n• Đạo đức nghiên cứu: Trong hàng loạt vấn đề cực kỳ quan trọng — như tổn thương não, trải nghiệm chiến tranh, bị cô lập dài hạn, bị bạo hành thời thơ ấu hay nghiện chất kéo dài — hoàn toàn PHI ĐẠO ĐỨC nếu cố tình gây ra và phân bổ ngẫu nhiên lên người khỏe mạnh. Vì vậy đạo đức luôn là trụ cột quyết định thiết kế nghiên cứu."
+        }
+      ]
+    },
+    {
+      "heading_en": "Research Methods: Why You Need Them",
+      "heading_vi": "12. Vì sao bạn cần hiểu Phương pháp nghiên cứu?",
+      "paragraphs": [
+        {
+          "en": "Key note: News headlines frequently confuse correlation with causation; understanding methodology turns readers into savvy consumers of scientific claims in every domain.",
+          "vi": "Chỉ cần mở bất kỳ trang tin tức lớn nào, bạn sẽ thấy vô số bài báo trích dẫn kết quả nghiên cứu khoa học. Có nhà báo hiểu đúng phương pháp, nhưng cũng không ít trường hợp đánh tráo bằng chứng tương quan thành quan hệ nhân – quả và vội vã kết luận thay cho người đọc. Sau bài đọc này, bạn đã nắm nguyên tắc cốt lõi: sức thuyết phục của một phát hiện khoa học nằm ở độ chặt chẽ của phương pháp tạo ra nó. Hiểu ưu – nhược điểm của từng thiết kế không chỉ giúp bạn trở thành người tiếp nhận thông tin khoa học tỉnh táo, mà còn rèn tư duy giải quyết vấn đề hệ thống trong cả công việc lẫn đời sống."
+        }
+      ]
+    },
+    {
+      "heading_en": "Discussion Questions, Outside Resources & References",
+      "heading_vi": "13. Câu hỏi thảo luận, Nguồn đọc thêm & Danh mục tham khảo",
+      "paragraphs": [
+        {
+          "en": "Review prompts: (1) Key contrasts between experimental and correlational designs, (2) Why non-experimental methods remain necessary, (3) How surveys fit both correlational and experimental research.",
+          "vi": "Câu hỏi thảo luận ôn tập:\n1. Những điểm khác biệt cốt lõi giữa nghiên cứu thực nghiệm và nghiên cứu tương quan là gì?\n2. Vì sao các nhà nghiên cứu đôi khi buộc phải dùng các phương pháp khác thay vì thực nghiệm?\n3. Phương pháp khảo sát (survey) liên hệ như thế nào với cả thiết kế tương quan lẫn thiết kế thực nghiệm?"
+        },
+        {
+          "en": "Key empirical studies cited in Noba: Chiao (2009), Dunn et al. (2008), Festinger et al. (1956), Harker & Keltner (2001), King & Napa (1998), and Lucas et al. (2003).",
+          "vi": "Nguồn đọc thêm & Công trình trích dẫn chính (từ Noba Project):\n• Chiao, J. (2009). Culture–gene coevolution of individualism–collectivism and the serotonin transporter gene. Proceedings of the Royal Society B, 277, 529–537.\n• Dunn, E. W., Aknin, L. B., & Norton, M. I. (2008). Spending money on others promotes happiness. Science, 319(5870), 1687–1688.\n• Festinger, L., Riecken, H. W., & Schachter, S. (1956). When prophecy fails. University of Minnesota Press.\n• Harker, L. A., & Keltner, D. (2001). Expressions of positive emotion in women's college yearbook pictures... Journal of Personality and Social Psychology, 80, 112–124.\n• King, L. A., & Napa, C. K. (1998). What makes a life good? Journal of Personality and Social Psychology, 75, 156–165.\n• Lucas, R. E., Clark, A. E., Georgellis, Y., & Diener, E. (2003). Re-examining adaptation and the setpoint model of happiness... Journal of Personality and Social Psychology, 84, 527–539.\n\nTác giả gốc: Christie Napa Scollon (Phó Giáo sư Tâm lý học, Singapore Management University). Bản dịch học tập tuân thủ giấy phép CC BY-NC-SA 4.0."
+        }
+      ]
+    }
+  ],
+  "study_guide": null,
+  "glossary_ids": [
+    "operational-definition",
+    "independent-variable",
+    "dependent-variable",
+    "random-assignment",
+    "confounds",
+    "placebo-effect",
+    "participant-demand",
+    "experimenter-expectations",
+    "double-blind-procedure",
+    "correlation",
+    "third-variable-problem",
+    "participant-observation",
+    "case-study",
+    "narrative-analysis",
+    "quasi-experimental-design",
+    "longitudinal-study",
+    "empirical-method"
+  ],
+  "updated_at": "2026-12-27T11:45:00Z"
+}

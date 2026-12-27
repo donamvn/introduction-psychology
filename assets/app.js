@@ -339,6 +339,13 @@
         <h1>${escapeHtml(lesson.title_vi || item.title_vi)}</h1>
         <p class="en-sub">${escapeHtml(lesson.title_en || item.title_en)}</p>
         ${lesson.summary_vi ? `<p class="lesson-summary">${escapeHtml(lesson.summary_vi)}</p>` : ""}
+        ${(lesson.authors || lesson.source_url || lesson.license) ? `
+          <div class="lesson-source-bar">
+            ${lesson.authors ? `<span>✍️ <strong>Tác giả gốc:</strong> ${escapeHtml(lesson.authors)}</span>` : ""}
+            ${lesson.license ? `<span class="badge">${escapeHtml(lesson.license)}</span>` : ""}
+            ${lesson.source_url ? `<a class="source-link" href="${escapeHtml(lesson.source_url)}" target="_blank" rel="noopener">Mở bài gốc Noba Project ↗</a>` : ""}
+          </div>
+        ` : ""}
       </div>
     `;
 
@@ -479,6 +486,16 @@
           </div>
         `;
       }
+    }
+
+    if (lesson.citation_apa) {
+      html += `
+        <div class="card citation-card">
+          <h3>📚 Trích dẫn nguồn (APA) &amp; Bản quyền</h3>
+          <p class="citation-text">${escapeHtml(lesson.citation_apa)}</p>
+          ${lesson.source_url ? `<a class="btn-outline" href="${escapeHtml(lesson.source_url)}" target="_blank" rel="noopener">Xem nguyên văn tiếng Anh tại Noba Project ↗</a>` : ""}
+        </div>
+      `;
     }
 
     el.lessonContainer.innerHTML = html;

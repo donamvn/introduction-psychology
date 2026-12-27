@@ -1,0 +1,267 @@
+{
+  "id": "m1-intro-reading-history-of-psychology",
+  "slug": "m1-intro-reading-history-of-psychology",
+  "module_id": "m1",
+  "kind": "reading",
+  "title_en": "History of Psychology (Introductory Readings — Noba)",
+  "title_vi": "Bài đọc nhập môn 1: Lịch sử Tâm lý học",
+  "authors": "David B. Baker & Heather Sperry (University of Akron)",
+  "source_url": "https://nobaproject.com/modules/history-of-psychology",
+  "citation_apa": "Baker, D. B. & Sperry, H. (2018/2026). History of psychology. In R. Biswas-Diener & E. Diener (Eds.), Noba textbook series: Psychology. Champaign, IL: DEF publishers. Retrieved from http://noba.to/j8xkgcz5",
+  "license": "CC BY-NC-SA 4.0",
+  "summary_vi": "Bài đọc cung cấp cái nhìn toàn cảnh về sự hình thành và phát triển của tâm lý học như một ngành khoa học và nghề nghiệp thực hành — từ nguồn gốc triết học, sinh lý học và tâm vật lý học thế kỷ XIX đến phòng thí nghiệm đầu tiên của Wilhelm Wundt (1879), sự du nhập và phân nhánh các trường phái tại Hoa Kỳ (Cấu trúc luận, Chức năng luận, Gestalt, Chủ nghĩa hành vi, Tâm lý học nhận thức), các mô hình đào tạo nghề nghiệp và vai trò của tâm lý học trong thúc đẩy công bằng xã hội.",
+  "key_takeaways_vi": [
+    "Mô tả được các tiền đề triết học (Chủ nghĩa kinh nghiệm của Locke, Reid) và sinh lý/tâm vật lý học (Helmholtz, Weber, Fechner) dẫn tới sự ra đời của khoa học tâm lý.",
+    "Nhận diện các nhân vật và cột mốc cốt lõi của tâm lý học hiện đại: Wundt (1879), Titchener, William James, G. Stanley Hall, Cattell, Wertheimer, Pavlov, Watson, Skinner và George Miller (7 ± 2).",
+    "Hiểu rõ tiến trình chuyên nghiệp hóa tâm lý học tại Hoa Kỳ: AAAP hợp nhất với APA sau Thế chiến II, mô hình Nhà khoa học – Thực hành (Hội nghị Boulder 1949) và mô hình Người thực hành – Học giả / bằng Psy.D. (Hội nghị Vail 1973).",
+    "Nắm được quy luật phát triển khoa học thông qua tranh luận giữa các trường phái (phân tích phần tử vs. dòng ý thức liên tục vs. tổng thể Gestalt vs. hành vi quan sát được vs. xử lý thông tin nhận thức).",
+    "Ghi nhận vai trò tiên phong của phụ nữ và người da màu trong lịch sử tâm lý học (Margaret Floy Washburn, Mary Whiton Calkins, Francis Cecil Sumner, Helen Thompson Woolley, Leta Hollingworth, Mamie & Kenneth Clark, Evelyn Hooker)."
+  ],
+  "drive_file_id": null,
+  "drive_video_url": null,
+  "audio_vi_path": null,
+  "subtitle_en_vtt": null,
+  "subtitle_vi_vtt": null,
+  "illustrations": [
+    {
+      "src": "assets/m1-history-timeline-vi.png",
+      "caption_vi": "Hình 1: Dòng thời gian các cột mốc chính trong lịch sử tâm lý học hiện đại (1600s – 1988).",
+      "alt_vi": "Sơ đồ dòng thời gian lịch sử tâm lý học hiện đại bằng tiếng Việt từ năm 1600s đến 1988"
+    },
+    {
+      "src": "assets/m1-history-schools-vi.png",
+      "caption_vi": "Hình 2: So sánh 5 trường phái nền tảng của tâm lý học — đại diện, câu hỏi trọng tâm và cách tiếp cận.",
+      "alt_vi": "Sơ đồ so sánh 5 trường phái nền tảng của tâm lý học bằng tiếng Việt"
+    }
+  ],
+  "sections": [
+    {
+      "heading_en": "Abstract & Learning Objectives",
+      "heading_vi": "Tóm tắt & Mục tiêu học tập",
+      "paragraphs": [
+        {
+          "en": "Key note: This Noba module surveys how American psychology evolved into a unified scientific and professional discipline despite increasing specialization. For the verbatim English original, open the Noba Project source link above.",
+          "vi": "Tóm tắt: Học phần này giới thiệu tổng quan lịch sử phát triển của khoa học và thực hành tâm lý học tại Hoa Kỳ. Sự chuyên môn hóa ngày càng sâu trong ngành thường khiến người học khó nhận ra cội nguồn chung mà tâm lý học đã cùng lớn lên. Khi khám phá quá khứ chung đó, sinh viên sẽ hiểu rõ hơn cách tâm lý học trở thành ngành khoa học và nghề nghiệp như ngày nay. (Lưu ý: Cột tiếng Anh bên trái tóm lược ý chính để đối chiếu nhanh; toàn bộ nguyên văn tiếng Anh có thể mở xem trực tiếp tại liên kết Noba Project ở đầu bài.)"
+        },
+        {
+          "en": "Core objectives: Trace pre-scientific precursors, identify key American pioneers and events, explain professionalization, grasp scientific change, and acknowledge contributions of women and people of color.",
+          "vi": "Mục tiêu học tập:\n• Mô tả các tiền đề dẫn tới sự ra đời của khoa học tâm lý.\n• Xác định những cá nhân và sự kiện then chốt trong lịch sử tâm lý học Hoa Kỳ.\n• Trình bày sự trỗi dậy của ngành tâm lý học chuyên nghiệp tại Hoa Kỳ.\n• Hình thành hiểu biết cơ bản về tiến trình phát triển và biến đổi của khoa học.\n• Ghi nhận vai trò của phụ nữ và các nhà tâm lý học da màu trong lịch sử tâm lý học Hoa Kỳ."
+        }
+      ]
+    },
+    {
+      "heading_en": "Introduction",
+      "heading_vi": "1. Giới thiệu",
+      "paragraphs": [
+        {
+          "en": "Key note: Historians trace psychology's roots either to ancient philosophy or to late-19th-century experimental labs; this chapter focuses on modern psychology from the mid-1800s onward, noting early ancient curiosity such as Pharaoh Psamtik I (7th century BCE).",
+          "vi": "Việc xác định điểm bắt đầu cho câu chuyện lịch sử tâm lý học luôn là một câu hỏi khó. Có người chọn khởi nguồn từ triết học Hy Lạp cổ đại, trong khi người khác lấy dấu mốc cuối thế kỷ XIX khi tâm lý học được chính thức đề xuất và thiết lập như một ngành khoa học. Cả hai góc nhìn này — cùng mọi giai đoạn ở giữa — đều hợp lý. Tài liệu này tập trung khảo sát sự phát triển của tâm lý học tại Hoa Kỳ với điểm xuất phát là giữa thế kỷ XIX, gọi tắt là lịch sử tâm lý học hiện đại. Dù vậy, những ghi chép sớm nhất về một dạng thí nghiệm tâm lý học còn truy ngược tới tận Pharaoh Psamtik I của Ai Cập vào thế kỷ VII trước Công nguyên."
+        },
+        {
+          "en": "Key note: Studying history gives context and identity — just like learning a person's background when first meeting them, knowing psychology's past clarifies where the field stands today.",
+          "vi": "Tâm lý học là một lĩnh vực đầy hứng thú, và lịch sử của nó giúp ta nhận ra cách ngành đã trưởng thành và biến đổi. Thay vì là một danh sách khô khan các tên tuổi và niên đại, lịch sử tâm lý học cho thấy sự giao thoa quan trọng giữa thời gian và bối cảnh đã định hình nên bản sắc của chúng ta. Hãy hình dung khi lần đầu gặp một ai đó, cuộc trò chuyện thường mở đầu bằng những câu hỏi như: \"Bạn lớn lên ở đâu?\", \"Bạn sống ở đây lâu chưa?\", \"Bạn học trường nào?\". Dù đi khám bác sĩ, trò chuyện với chuyên gia tham vấn hay ứng tuyển việc làm, mọi thứ đều bắt đầu bằng tiểu sử. Học lịch sử tâm lý học cũng vậy: hiểu quá khứ của ngành giúp ta lý giải rõ vị thế hiện tại và chặng đường đã đi qua."
+        }
+      ]
+    },
+    {
+      "heading_en": "A Prehistory of Psychology",
+      "heading_vi": "2. Tiền sử của Tâm lý học",
+      "paragraphs": [
+        {
+          "en": "Key note: Early American mental and moral philosophy courses drew on empiricists like John Locke and Thomas Reid, framing mind around intellect, will, and sensory experience.",
+          "vi": "Các tiền đề của tâm lý học Hoa Kỳ nằm trong triết học và sinh lý học. Những triết gia như John Locke (1632–1704) và Thomas Reid (1710–1796) đã cổ vũ chủ nghĩa kinh nghiệm (empiricism) — quan điểm cho rằng mọi tri thức đều bắt nguồn từ trải nghiệm. Công trình của Locke, Reid và nhiều học giả khác nhấn mạnh vai trò của người quan sát cũng như vị thế trung tâm của các giác quan trong việc lý giải cách tâm trí tiếp nhận tri thức. Tại các trường cao đẳng và đại học Hoa Kỳ đầu thế kỷ XIX, những nguyên lý này được giảng dạy qua các học phần triết học tinh thần và đạo đức (mental and moral philosophy), thường phân tích tâm trí dựa trên ba năng lực: trí tuệ, ý chí và giác quan."
+        }
+      ]
+    },
+    {
+      "heading_en": "Physiology and Psychophysics",
+      "heading_vi": "3. Sinh lý học và Tâm vật lý học",
+      "paragraphs": [
+        {
+          "en": "Key note: Hermann von Helmholtz measured nerve impulse speed and studied vision/hearing, proving sensory experience can be scientifically measured even though perception is fallible.",
+          "vi": "Những câu hỏi triết học về bản chất của tâm trí và tri thức trong thế kỷ XIX đã được bổ trợ bởi các nghiên cứu sinh lý học về hệ giác quan của con người. Nhà sinh lý học người Đức Hermann von Helmholtz (1821–1894) đã đo tốc độ xung thần kinh (neural impulse) và khảo sát sinh lý học thính giác lẫn thị giác. Kết quả của ông chỉ ra rằng các giác quan có thể đánh lừa chúng ta chứ không phải là tấm gương phản chiếu hoàn hảo thế giới bên ngoài. Quan trọng hơn, công trình ấy chứng minh rằng dù giác quan con người dễ sai lệch, tâm trí vẫn có thể đo lường được bằng phương pháp khoa học — mở ra khả năng xây dựng một nền khoa học tâm lý đích thực."
+        },
+        {
+          "en": "Key note: Helmholtz highlighted the gap between psychological reality and physical reality; Ernst Weber and Gustav Fechner pioneered psychophysics to quantify stimulus–perception links.",
+          "vi": "Một hệ quả quan trọng từ nghiên cứu của Helmholtz là tồn tại sự tách biệt giữa thực tại tâm lý và thực tại vật lý — hai thế giới này không đồng nhất với nhau. Ý tưởng này không mới (John Locke từng bàn sâu về nó), nhưng sang thế kỷ XIX, các suy tư triết học đã được đưa vào khuôn khổ nghiêm ngặt của thực nghiệm khoa học. Mối quan hệ giữa cái tinh thần (trải nghiệm giác quan) và cái vật chất (thế giới bên ngoài) được hai nhà nghiên cứu người Đức là Ernst Weber và Gustav Fechner khảo sát hệ thống qua lĩnh vực tâm vật lý học (psychophysics), đưa ra các phương pháp đo lường mối liên hệ giữa kích thích vật lý và tri giác con người làm nền móng cho ngành tâm lý học mới."
+        },
+        {
+          "en": "Key note: Wilhelm Wundt established the landmark experimental psychology lab at the University of Leipzig in 1879, marking modern psychology's formal birth.",
+          "vi": "Sự ra đời chính thức của tâm lý học hiện đại thường gắn với tên tuổi bác sĩ, nhà sinh lý học và triết gia người Đức Wilhelm Wundt (1832–1920). Ông tích cực thúc đẩy quan niệm rằng tâm lý học hoàn toàn có thể là một ngành thực nghiệm thông qua việc mở lớp giảng dạy, biên soạn giáo trình và huấn luyện sinh viên trong phòng thí nghiệm. Năm 1875, ông gia nhập Đại học Leipzig và nhanh chóng xây dựng chương trình tâm lý học thực nghiệm. Đến năm 1879, ông bổ sung hoạt động thực hành phòng thí nghiệm cho các bài giảng của mình — cột mốc phổ biến được xem là ngày khai sinh khoa học tâm lý hiện đại."
+        },
+        {
+          "en": "Key note: Wundt trained international students in introspection and reaction-time (mental chronometry) studies; the first U.S. lab followed just four years later.",
+          "vi": "Phản ứng của thế giới học thuật với ngành khoa học mới diễn ra tức thì và lan rộng toàn cầu. Wundt thu hút sinh viên từ khắp nơi đến phòng thí nghiệm ở Leipzig. Học viên được huấn luyện đưa ra báo cáo tự quan sát thật chi tiết về phản ứng của họ trước nhiều loại kích thích khác nhau — quy trình gọi là phương pháp nội quan (introspection) — nhằm nhận diện các thành tố cấu tạo nên ý thức (consciousness). Bên cạnh cảm giác và tri giác, phòng thí nghiệm còn nghiên cứu niên đại học tinh thần (mental chronometry), thường gọi là thời gian phản ứng. Các công trình của Wundt khẳng định tâm trí có thể đo lường khoa học; chỉ 4 năm sau khi phòng thí nghiệm Leipzig mở cửa (1879), phòng thí nghiệm tâm lý học đầu tiên tại Hoa Kỳ đã ra đời."
+        }
+      ]
+    },
+    {
+      "heading_en": "Scientific Psychology Comes to the United States",
+      "heading_vi": "4. Tâm lý học khoa học đến Hoa Kỳ",
+      "paragraphs": [
+        {
+          "en": "Key note: Wundt's student Edward Bradford Titchener introduced structuralism to America, targeting the generalized adult mind while excluding children, animals, and clinical cases.",
+          "vi": "Phiên bản tâm lý học của Wundt du nhập vào Hoa Kỳ rõ nét nhất qua công trình của Edward Bradford Titchener (1867–1927), một học trò của Wundt. Titchener mang tới Mỹ nhánh tâm lý học thực nghiệm mang tên \"Cấu trúc luận\" (structuralism). Các nhà cấu trúc luận quan tâm tới nội dung của tâm trí — tức tâm trí LÀ gì. Với Titchener, đối tượng phù hợp của ngành tâm lý học mới chỉ là tâm trí người trưởng thành bình thường; ông loại trừ trẻ em, động vật và những người khuyết tật tinh thần khỏi phạm vi nghiên cứu."
+        },
+        {
+          "en": "Key note: Rapid growth produced 40+ labs by 1900 and the APA in 1892. Titchener founded an all-male Society of Experimental Psychologists in 1904, yet his first Ph.D. student, Margaret Floy Washburn (1894), became the first U.S. woman with a psychology doctorate and second female APA president (1921).",
+          "vi": "Tâm lý học thực nghiệm lan rộng nhanh chóng khắp Bắc Mỹ: đến năm 1900 đã có hơn 40 phòng thí nghiệm tại Hoa Kỳ và Canada. Ngành cũng sớm tổ chức quy củ với sự ra đời của Hiệp hội Tâm lý học Hoa Kỳ (APA) năm 1892. Cho rằng APA chưa đại diện thỏa đáng cho lợi ích của giới thực nghiệm, năm 1904 Titchener thành lập nhóm riêng mà nay là Hiệp hội các Nhà Tâm lý học Thực nghiệm (Society of Experimental Psychologists). Phản ánh định kiến thời bấy giờ, các nhà nghiên cứu nữ không được mời tham dự. Điều thú vị là tiến sĩ đầu tiên hướng dẫn bởi Titchener lại chính là một phụ nữ: Margaret Floy Washburn (1871–1939). Vượt qua nhiều rào cản, năm 1894 bà trở thành người phụ nữ đầu tiên tại Hoa Kỳ nhận bằng Tiến sĩ tâm lý học và năm 1921 là người phụ nữ thứ hai được bầu làm Chủ tịch APA."
+        },
+        {
+          "en": "Key note: The tension between basic science and applied practice persists; APS (Association for Psychological Science) formed in 1988 to champion psychological science.",
+          "vi": "Nỗ lực cân bằng giữa nghiên cứu khoa học cơ bản và thực hành ứng dụng trong tâm lý học vẫn tiếp diễn đến tận ngày nay. Năm 1988, Hiệp hội Khoa học Tâm lý (ban đầu là American Psychological Society, nay là Association for Psychological Science — APS) được thành lập với sứ mệnh trọng tâm là thúc đẩy khoa học tâm lý."
+        }
+      ]
+    },
+    {
+      "heading_en": "Toward a Functional Psychology",
+      "heading_vi": "5. Hướng tới Tâm lý học Chức năng",
+      "paragraphs": [
+        {
+          "en": "Key note: Influenced by Darwin, functionalists (James, Hall, Cattell) asked what the mind does to help organisms adapt, broadening research to children and animals.",
+          "vi": "Trong khi Titchener và các môn đệ trung thành với cấu trúc luận, nhiều học giả khác tại Hoa Kỳ theo đuổi những hướng đi mới. William James, G. Stanley Hall và James McKeen Cattell nằm trong nhóm gắn liền với \"Chức năng luận\" (functionalism). Chịu ảnh hưởng mạnh từ thuyết tiến hóa của Charles Darwin, các nhà chức năng luận quan tâm tới hoạt động của tâm trí — tức tâm trí LÀM gì để thích nghi. Cách tiếp cận này mở đường cho nhiều hướng nghiên cứu phong phú hơn, bao gồm cả tâm lý học động vật và tâm lý học so sánh."
+        },
+        {
+          "en": "Key note: William James's 1890 Principles of Psychology rejected reductionism, describing consciousness as an ongoing stream enabling adaptive choice and personal responsibility.",
+          "vi": "William James (1842–1910) được đánh giá là tác giả của một trong những cuốn sách có ảnh hưởng sâu rộng nhất lịch sử ngành: Principles of Psychology (Các nguyên lý Tâm lý học, xuất bản năm 1890). Đối lập với tư duy quy giản của Titchener, James đề xuất rằng ý thức là một dòng chảy liên tục không ngừng nghỉ, không thể tách rời hay chia nhỏ thành các phần tử tĩnh. Theo ông, ý thức giúp chúng ta thích nghi với môi trường sống thông qua việc đưa ra lựa chọn và chịu trách nhiệm cá nhân đối với những lựa chọn ấy."
+        },
+        {
+          "en": "Key note: Harvard refused a diploma to James's student Mary Whiton Calkins despite her completing all Ph.D. requirements, yet she became APA's first female president in 1905.",
+          "vi": "Tại Đại học Harvard, James nắm giữ vị thế uy tín hàng đầu trong cả tâm lý học lẫn triết học và truyền cảm hứng cho nhiều thế hệ. Một học trò của ông, bà Mary Whiton Calkins (1863–1930), phải đối mặt với vô số rào cản tương tự Margaret Floy Washburn. Nhờ sự kiên trì bền bỉ, Calkins được theo học cùng James và hoàn thành đầy đủ mọi yêu cầu của chương trình tiến sĩ, nhưng Harvard vẫn từ chối cấp bằng vì bà là phụ nữ. Bất chấp nghịch cảnh, bà trở thành một nhà nghiên cứu xuất sắc và là người phụ nữ đầu tiên được bầu làm Chủ tịch APA vào năm 1905."
+        },
+        {
+          "en": "Key note: G. Stanley Hall launched the first U.S. lab (Johns Hopkins, 1883), first journal (1887), APA (1892), hosted Freud (1909), and mentored Francis Cecil Sumner — the first African American Ph.D. in psychology (1920).",
+          "vi": "G. Stanley Hall (1844–1924) có những đóng góp nền tảng và bền vững cho tâm lý học Hoa Kỳ: ông sáng lập phòng thí nghiệm tâm lý học đầu tiên tại Mỹ ở Đại học Johns Hopkins (1883), ra mắt tạp chí tâm lý học đầu tiên American Journal of Psychology (1887), thành lập APA (1892), và năm 1909 mời Sigmund Freud sang thuyết giảng tại Đại học Clark (chuyến thăm Mỹ duy nhất của Freud). Chịu ảnh hưởng từ thuyết tiến hóa, Hall dùng khảo sát và bảng hỏi để nghiên cứu sâu về phát triển trẻ em và giáo dục. Trong bối cảnh giáo dục sau đại học hầu như đóng cửa với người Mỹ gốc Phi, Hall đã hướng dẫn Francis Cecil Sumner (1895–1954) — người Mỹ gốc Phi đầu tiên nhận bằng Tiến sĩ tâm lý học tại Hoa Kỳ vào năm 1920."
+        },
+        {
+          "en": "Key note: James McKeen Cattell focused on individual differences and mental testing, influenced by Francis Galton's eugenics ideas, fueling early nature–nurture debates.",
+          "vi": "James McKeen Cattell (1860–1944) nhận bằng Tiến sĩ dưới sự hướng dẫn của Wundt nhưng sớm chuyển hướng sang đo lường khác biệt cá nhân (individual differences). Chịu ảnh hưởng từ Francis Galton (em họ Darwin), Cattell tin rằng năng lực tinh thần như trí thông minh mang tính di truyền và có thể đo bằng bài trắc nghiệm trí tuệ. Giống Galton, ông ủng hộ quan điểm xác định người có trí tuệ vượt trội và khuyến khích họ sinh sản — tư tưởng gắn với thuyết ưu sinh (eugenics), khơi mào những cuộc tranh luận gay gắt đầu tiên về vai trò tương đối giữa di truyền (bẩm sinh) và môi trường (nuôi dưỡng). Tại Đại học Columbia, ông xây dựng khoa tâm lý học lừng danh thế giới và tích cực thúc đẩy xuất bản tạp chí khoa học."
+        }
+      ]
+    },
+    {
+      "heading_en": "The Growth of Psychology",
+      "heading_vi": "6. Sự phát triển đa chiều: Gestalt, Hành vi & Nhận thức",
+      "paragraphs": [
+        {
+          "en": "Key note: German Gestalt psychologists (Wertheimer, Koffka, Köhler, Lewin) argued perception processes holistic patterns rather than isolated elements; fleeing Nazi Germany, they seeded American cognitive thinking.",
+          "vi": "Suốt nửa đầu thế kỷ XX, tâm lý học Hoa Kỳ phát triển rộng mở và dung nạp nhiều góc nhìn đa dạng. Tâm lý học Gestalt (Gestalt psychology) là một ví dụ tiêu biểu. Phong trào khởi nguồn ở Đức qua công trình của Max Wertheimer (1880–1943) cùng các đồng nghiệp Kurt Koffka (1886–1941), Wolfgang Köhler (1887–1967) và Kurt Lewin (1890–1947). Phản đối cách tiếp cận quy giản của Wundt, họ khẳng định việc nghiên cứu toàn vẹn một trải nghiệm phong phú hơn nhiều so với mổ xẻ từng phần tử rời rạc — gói gọn trong câu nói \"Tổng thể lớn hơn tổng các phần\". Giống như một giai điệu là thứ vượt lên trên tập hợp từng nốt nhạc riêng lẻ, tâm trí thường xử lý thông tin đồng thời thay vì tuần tự (khi nhìn ảnh, ta thấy cả bức tranh chứ không chỉ từng điểm màu). Đa số nhà tâm lý học Gestalt Đức là người Do Thái và buộc phải rời bỏ chế độ Đức Quốc xã sang Mỹ, từ đó gieo mầm cho sự trỗi dậy của tâm lý học nhận thức."
+        },
+        {
+          "en": "Key note: Behaviorism (Watson, Skinner), inspired by Ivan Pavlov's classical conditioning, dominated U.S. psychology by focusing strictly on observable behavior and learning laws.",
+          "vi": "Chủ nghĩa hành vi (behaviorism) nổi lên đầu thế kỷ XX và nhanh chóng trở thành thế lực chi phối tại Mỹ. Dưới ngọn cờ của John B. Watson (1878–1958) và B. F. Skinner (1904–1990), trường phái này bác bỏ mọi viện dẫn đến \"tâm trí\" vô hình và xem hành vi công khai, quan sát được mới là đối tượng đích thực của tâm lý học. Mục tiêu là khám phá các quy luật học tập nhằm dự đoán và kiểm soát hành vi. Nhà sinh lý học người Nga Ivan Pavlov (1849–1936) có ảnh hưởng lớn tới nhánh hành vi sơ khai: công trình về học tập có điều kiện (điều kiện hóa cổ điển) cho thấy hành vi do các sự kiện môi trường điều khiển mà không cần nhắc tới ý thức."
+        },
+        {
+          "en": "Key note: By the 1960s, limits of strict behaviorism revived cognitive psychology (Bartlett, Bruner, Brown's flashbulb memory & tip-of-the-tongue, George Miller's 1956 7 ± 2 working memory paper) alongside the computer analogy.",
+          "vi": "Sau nhiều thập kỷ thống trị, đến thập niên 1960 giới tâm lý học nhận ra chủ nghĩa hành vi không thể lý giải trọn vẹn hành vi con người vì đã bỏ quên các tiến trình tinh thần. Sự chuyển hướng sang tâm lý học nhận thức (cognitive psychology) thực ra đã được manh nha từ thập niên 1930 khi nhà tâm lý học Anh Frederic C. Bartlett (1886–1969) nghiên cứu ý tưởng \"tâm trí kiến tạo\" (dùng kinh nghiệm quá khứ dựng khung hiểu trải nghiệm mới). Những người tiên phong tại Mỹ gồm Jerome Bruner (nhận thức trong cảm giác/tri giác thập niên 1950), Roger Brown (ngôn ngữ và trí nhớ, người đặt ra thuật ngữ ký ức chớp sáng — flashbulb memory — và cách nghiên cứu hiện tượng trên đầu lưỡi — tip-of-the-tongue phenomenon) cùng George Miller (1920–2012). Bài báo kinh điển năm 1956 của Miller về con số kỳ diệu \"7 ± 2\" trong trí nhớ làm việc trở thành một trong những công trình được trích dẫn nhiều nhất ngành. Song hành với sự ra đời của khoa học máy tính (ví tâm trí như hệ thống xử lý thông tin), làn sóng này thúc đẩy bùng nổ lĩnh vực nhận thức và khoa học thần kinh đương đại."
+        }
+      ]
+    },
+    {
+      "heading_en": "Applied Psychology in America",
+      "heading_vi": "7. Tâm lý học Ứng dụng tại Hoa Kỳ",
+      "paragraphs": [
+        {
+          "en": "Key note: Intelligence testing began with Alfred Binet in France, was introduced to the U.S. by Henry Goddard, and standardized by Lewis Terman at Stanford — sparking lasting nature–nurture debates.",
+          "vi": "Tại Hoa Kỳ luôn tồn tại mối quan tâm lớn đến việc ứng dụng tâm lý học vào đời sống thường ngày, tiêu biểu là trắc nghiệm tinh thần. Bài kiểm tra trí thông minh hiện đại do nhà tâm lý học Pháp Alfred Binet (1857–1911) khởi xướng nhằm nhận diện học sinh cần hỗ trợ giáo dục qua các nhiệm vụ suy luận và giải quyết vấn đề. Henry Goddard (1866–1957) đưa bài trắc nghiệm này sang Mỹ, và sau đó Lewis Terman (1877–1956) tại Đại học Stanford chuẩn hóa lại. Việc đánh giá và diễn giải trí thông minh đã châm ngòi cho gần một thế kỷ tranh luận gay gắt xung quanh vấn đề bẩm sinh – nuôi dưỡng (tỷ trọng giữa di truyền và môi trường)."
+        },
+        {
+          "en": "Key note: Applied pioneers expanded psychology into industry, law, marketing, and ergonomics — notably Hugo Münsterberg, Walter D. Scott, Harry Hollingworth, and Lillian & Frank Gilbreth.",
+          "vi": "Tâm lý học ứng dụng không dừng lại ở trắc nghiệm trí tuệ mà lan nhanh vào quân đội, kinh doanh, công nghiệp và giáo dục. Đầu thế kỷ XX, Hugo Münsterberg (Harvard) đóng góp vào tuyển dụng nhân sự, lời khai nhân chứng và trị liệu tâm lý; Walter D. Scott và Harry Hollingworth tiên phong nghiên cứu tâm lý học quảng cáo và tiếp thị. Đặc biệt, Lillian Gilbreth (1878–1972) là nữ tiên phong trong tâm lý học công nghiệp và kỹ thuật (công thái học). Cùng chồng là Frank, bà thúc đẩy các nghiên cứu thời gian và chuyển động để tối ưu hiệu suất nhà máy, đồng thời ứng dụng vào không gian gia đình khi thiết kế bếp, thùng rác bật nắp và kệ bên cánh cửa tủ lạnh. Cách quản lý khoa học với 12 người con của ông bà chính là nguồn cảm hứng cho bộ phim nổi tiếng Cheaper by the Dozen."
+        },
+        {
+          "en": "Key note: Lightner Witmer opened the first psychological clinic in 1896 at UPenn, founding both clinical and school psychology.",
+          "vi": "Tâm lý học lâm sàng cũng sớm ra đời từ nền tảng thực nghiệm. Lightner Witmer (1867–1956), học trò tiến sĩ của Wundt, trở về Đại học Pennsylvania và mở phòng khám tâm lý đầu tiên năm 1896. Ông tin rằng các hiểu biết về cảm giác và tri giác có thể giúp trị liệu cho trẻ gặp khó khăn học tập và hành vi, nhờ đó được ghi nhận là người sáng lập cả tâm lý học lâm sàng lẫn tâm lý học học đường."
+        }
+      ]
+    },
+    {
+      "heading_en": "Psychology as a Profession",
+      "heading_vi": "8. Tâm lý học như một ngành nghề chuyên nghiệp",
+      "paragraphs": [
+        {
+          "en": "Key note: To prevent unregulated practice, applied psychologists pushed for training standards starting in 1917 and formed the AAAP in the 1930s alongside the academic APA.",
+          "vi": "Khi vai trò của nhà tâm lý học và nhu cầu xã hội không ngừng mở rộng, ngành buộc phải tự định hình như một nghề nghiệp chuyên môn chuẩn hóa. Nếu không có tiêu chuẩn đào tạo và hành nghề, bất kỳ ai cũng có thể tự xưng là \"nhà tâm lý học\" để cung cấp dịch vụ. Từ năm 1917, giới tâm lý học ứng dụng đã tổ chức xây dựng tiêu chuẩn giáo dục, huấn luyện và cấp phép hành nghề. Tới thập niên 1930, những nỗ lực ấy hình thành nên Hiệp hội Tâm lý học Ứng dụng Hoa Kỳ (AAAP): trong khi APA đại diện giới học thuật thì AAAP phục vụ các chuyên gia trong giáo dục, công nghiệp, tư vấn và lâm sàng."
+        },
+        {
+          "en": "Key note: WWII mental health shortages merged AAAP and APA; the 1946 National Mental Health Act funded training, leading to the 1949 Boulder scientist-practitioner Ph.D. model and the 1973 Vail scholar-practitioner Psy.D. model.",
+          "vi": "Thế chiến II đã làm thay đổi hoàn toàn cục diện. Số lượng thương vong tâm thần do chiến tranh tăng vọt trong khi nhân lực chăm sóc sức khỏe tinh thần thiếu hụt trầm trọng. Trước tình thế đó, chính phủ liên bang thúc giục AAAP và APA hợp nhất để tập trung đào tạo nhà tâm lý học chuyên nghiệp. Đạo luật Sức khỏe Tâm thần Quốc gia năm 1946 (National Mental Health Act) cấp ngân sách để APA, Cơ quan Cựu chiến binh và Dịch vụ Y tế Công cộng phối hợp xây dựng chương trình đào tạo lâm sàng. Nỗ lực này dẫn đến Hội nghị Boulder năm 1949 (Colorado), chính thức khai sinh mô hình Nhà khoa học – Người thực hành (scientist-practitioner model) cho bằng Ph.D. lâm sàng (cũng như tham vấn và học đường). Đến năm 1973, Hội nghị Vail đề xuất giải pháp thay thế là mô hình Người thực hành – Học giả (practitioner-scholar model) gắn với bằng Tiến sĩ Tâm lý học thực hành (Psy.D.), ngày càng trở nên phổ biến."
+        }
+      ]
+    },
+    {
+      "heading_en": "Psychology and Society",
+      "heading_vi": "9. Tâm lý học và Xã hội",
+      "paragraphs": [
+        {
+          "en": "Key note: Through SPSSI (1936) and empirical research, Helen Thompson Woolley and Leta S. Hollingworth dismantled early gender myths about women's emotionality and cognitive ability.",
+          "vi": "Vì nghiên cứu trực tiếp thân phận và hành vi con người, tâm lý học luôn gắn bó chặt chẽ với các vấn đề xã hội. Hơn một thế kỷ qua, giới tâm lý học đã dùng công cụ khoa học để thách thức định kiến, khuôn mẫu và kỳ thị. Ra đời năm 1936, Hiệp hội Nghiên cứu Tâm lý về Các Vấn đề Xã hội (SPSSI) hỗ trợ nhiều công trình thúc đẩy công bằng xã hội. Ở cấp độ cá nhân, Helen Thompson Woolley (1874–1947) và Leta S. Hollingworth (1886–1939) là những người tiên phong nghiên cứu khác biệt giới. Giữa thời kỳ quyền phụ nữ còn bị gạt ra bên lề, Woolley chứng minh cảm xúc không chi phối quyết định của phụ nữ nhiều hơn nam giới, còn Hollingworth chứng minh chu kỳ kinh nguyệt không làm suy giảm năng lực nhận thức hay vận động của phụ nữ."
+        },
+        {
+          "en": "Key note: Mamie Phipps Clark and Kenneth Clark documented how school segregation harmed Black children's self-esteem, directly informing Brown v. Board of Education (1954); ABPsi formed in 1968.",
+          "vi": "Thuộc thế hệ nhà tâm lý học người Mỹ gốc Phi đầu tiên, bà Mamie Phipps Clark (1917–1983) và chồng là ông Kenneth Clark (1914–2005) đã nghiên cứu tâm lý học chủng tộc và chỉ ra tác động tiêu cực của nạn phân biệt trường học đối với lòng tự trọng của trẻ em da màu. Công trình của hai ông bà có ảnh hưởng mang tính bước ngoặt trong phán quyết lịch sử Brown v. Board of Education (1954) của Tòa án Tối cao Hoa Kỳ nhằm chấm dứt phân biệt chủng tộc trong giáo dục công. Năm 1968, Hiệp hội các Nhà Tâm lý học Da màu (ABPsi) ra đời nhằm đẩy mạnh tiếng nói cho cộng đồng."
+        },
+        {
+          "en": "Key note: Evelyn Hooker's 1957 research showed comparable psychological adjustment between gay and straight men, helping lead the APA (Psychiatric) to remove homosexuality from the DSM in 1973.",
+          "vi": "Năm 1957, nhà tâm lý học Evelyn Hooker (1907–1996) công bố nghiên cứu cho thấy không có sự khác biệt đáng kể nào về mức độ thích nghi tâm lý giữa nam giới đồng tính và dị tính. Công trình của bà góp phần phi bệnh lý hóa đồng tính luyến ái và tác động trực tiếp đến quyết định của Hiệp hội Tâm thần học Hoa Kỳ (American Psychiatric Association) loại bỏ đồng tính luyến ái khỏi Sổ tay Chẩn đoán và Thống kê các Rối loạn Tâm thần (DSM) vào năm 1973."
+        }
+      ]
+    },
+    {
+      "heading_en": "Conclusion",
+      "heading_vi": "10. Kết luận",
+      "paragraphs": [
+        {
+          "en": "Key note: Psychology has expanded continuously from early philosophy and labs into social, developmental, personality, and modern neuroscience — united by shared historical roots.",
+          "vi": "Sự tăng trưởng và mở rộng không ngừng là đặc trưng xuyên suốt của tâm lý học hiện đại. Vào nửa sau thế kỷ XX, các nhánh tâm lý học xã hội, phát triển và nhân cách đã đóng góp to lớn vào hiểu biết của nhân loại về bản thân mình. Ngày nay, khoa học thần kinh tiếp tục thu hút sự quan tâm và bùng nổ mạnh mẽ. Dù không thể gom trọn toàn bộ lịch sử đồ sộ của ngành vào một bài đọc ngắn, bức tranh tổng quan này giúp đặt nền móng để bạn kết nối mạch lạc các học phần tiếp theo trong khóa học — trân trọng cả tính thống nhất lẫn sự đa dạng của tâm lý học."
+        }
+      ]
+    },
+    {
+      "heading_en": "Timeline (1600s – 1988)",
+      "heading_vi": "11. Dòng thời gian đầy đủ (26 cột mốc)",
+      "paragraphs": [
+        {
+          "en": "Key milestones from 17th-century empiricism to the founding of APS in 1988 (summarized alongside the complete Vietnamese chronology).",
+          "vi": "• 1600s — Chủ nghĩa kinh nghiệm trỗi dậy, nhấn mạnh vai trò trung tâm của người quan sát trong tiếp nhận tri thức.\n• 1850s — Helmholtz đo xung thần kinh; Weber và Fechner nghiên cứu tâm vật lý học.\n• 1859 — Darwin xuất bản Nguồn gốc các loài (Origin of Species).\n• 1879 — Wilhelm Wundt mở phòng thí nghiệm tâm lý học thực nghiệm tại Leipzig.\n• 1883 — Phòng thí nghiệm tâm lý học đầu tiên tại Hoa Kỳ mở cửa (Johns Hopkins).\n• 1887 — Ra mắt tạp chí tâm lý học đầu tiên của Hoa Kỳ: American Journal of Psychology.\n• 1890 — William James xuất bản Principles of Psychology.\n• 1892 — Thành lập Hiệp hội Tâm lý học Hoa Kỳ (APA).\n• 1894 — Margaret Floy Washburn là phụ nữ Mỹ đầu tiên nhận bằng Tiến sĩ tâm lý học.\n• 1904 — Titchener thành lập nhóm các nhà thực nghiệm.\n• 1905 — Mary Whiton Calkins là nữ Chủ tịch đầu tiên của APA.\n• 1909 — Chuyến thăm Hoa Kỳ duy nhất của Sigmund Freud (Đại học Clark).\n• 1913 — John B. Watson kêu gọi xây dựng một nền tâm lý học về hành vi.\n• 1920 — Francis Cecil Sumner là người Mỹ gốc Phi đầu tiên nhận bằng Tiến sĩ tâm lý học.\n• 1921 — Margaret Floy Washburn là nữ Chủ tịch thứ hai của APA.\n• 1930s — Thành lập AAAP / Tâm lý học Gestalt du nhập vào Hoa Kỳ.\n• 1936 — Thành lập Hiệp hội Nghiên cứu Tâm lý về Các Vấn đề Xã hội (SPSSI).\n• 1940s — Chủ nghĩa hành vi thống trị tâm lý học Hoa Kỳ.\n• 1946 — Đạo luật Sức khỏe Tâm thần Quốc gia (National Mental Health Act).\n• 1949 — Hội nghị Boulder về đào tạo tiến sĩ tâm lý học lâm sàng.\n• 1950s — Tâm lý học nhận thức bắt đầu lên ngôi.\n• 1954 — Phán quyết lịch sử Brown v. Board of Education.\n• 1957 — Evelyn Hooker công bố nghiên cứu về sự thích nghi của nam giới đồng tính.\n• 1968 — Thành lập Hiệp hội các Nhà Tâm lý học Da màu (ABPsi).\n• 1973 — Đề xuất bằng Psy.D. tại Hội nghị Vail về đào tạo tâm lý học chuyên nghiệp.\n• 1988 — Thành lập American Psychological Society (nay là APS)."
+        }
+      ]
+    },
+    {
+      "heading_en": "Discussion Questions & Outside Resources",
+      "heading_vi": "12. Câu hỏi thảo luận & Tài liệu mở rộng",
+      "paragraphs": [
+        {
+          "en": "Prompts to review: (1) Why psychophysics enabled scientific psychology, (2) Psychologists' role in social change, (3) Everyday applications of early psychology, (4) Links from structuralism/functionalism to behaviorism and cognition.",
+          "vi": "Câu hỏi thảo luận ôn tập:\n1. Vì sao tâm vật lý học lại đóng vai trò quan trọng đối với sự hình thành của tâm lý học như một ngành khoa học?\n2. Các nhà tâm lý học đã tham gia thúc đẩy những vấn đề xã hội nào trong lịch sử?\n3. Hãy kể tên những lĩnh vực đời sống đầu tiên mà tâm lý học được ứng dụng vào thực tế.\n4. Hãy mô tả Chức năng luận và Cấu trúc luận cùng ảnh hưởng của chúng đối với Chủ nghĩa hành vi và Tâm lý học nhận thức."
+        },
+        {
+          "en": "Recommended Noba external archives: History of Psychology Podcast, Advances in the History of Psychology, Center for the History of Psychology, Classics in the History of Psychology, Psychology's Feminist Voices.",
+          "vi": "Tài liệu tham khảo mở rộng (từ Noba Project):\n• Podcast: History of Psychology Podcast Series — http://www.yorku.ca/christo/podcasts/\n• Web: Advances in the History of Psychology — http://ahp.apps01.yorku.ca/\n• Web: Center for the History of Psychology (University of Akron) — http://www.uakron.edu/chp\n• Web: Classics in the History of Psychology — http://psychclassics.yorku.ca/\n• Web: Psychology's Feminist Voices — http://www.feministvoices.com/\n\nTác giả gốc: David B. Baker (Giám đốc Trung tâm Lịch sử Tâm lý học, Đại học Akron) & Heather A. Sperry (M.A., Đại học Akron). Bản dịch học tập tuân thủ giấy phép CC BY-NC-SA 4.0."
+        }
+      ]
+    }
+  ],
+  "study_guide": null,
+  "glossary_ids": [
+    "empiricism",
+    "psychophysics",
+    "neural-impulse",
+    "introspection",
+    "structuralism",
+    "functionalism",
+    "consciousness",
+    "eugenics",
+    "gestalt-psychology",
+    "behaviorism",
+    "cognitive-psychology",
+    "flashbulb-memory",
+    "tip-of-the-tongue",
+    "individual-differences",
+    "realism",
+    "scientist-practitioner-model",
+    "practitioner-scholar-model",
+    "empirical-method"
+  ],
+  "updated_at": "2026-12-27T11:45:00Z"
+}

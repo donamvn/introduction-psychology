@@ -1,0 +1,67 @@
+{
+  "id": "m2-bf-skinner",
+  "slug": "m2-bf-skinner",
+  "module_id": "m2",
+  "kind": "video",
+  "title_en": "B.F. Skinner",
+  "title_vi": "B.F. Skinner & Chủ nghĩa Hành vi (Skinner)",
+  "summary_vi": "Bài giảng mở đầu phần Skinner của GS. Paul Bloom (Đại học Yale) giới thiệu cuộc đời, bối cảnh ra đời của Chủ nghĩa Hành vi (Behaviorism) cùng ba nguyên lý cốt lõi đặt nền móng cho khoa học hành vi thực nghiệm hiện đại.",
+  "key_takeaways_vi": [
+    "Chủ nghĩa Hành vi (tiêu biểu là John B. Watson và B.F. Skinner) ra đời nhằm biến tâm lý học thành khoa học khách quan chỉ nghiên cứu hành vi quan sát được, phản ứng lại cả phép nội quan lẫn phân tâm học Freud.",
+    "Ba nguyên lý nền tảng: (1) đề cao vai trò học tập từ môi trường và tính dễ uốn nắn của con người; (2) bác bỏ các giải thích tinh thần nội tại mơ hồ ('hộp đen tâm trí'); (3) cho rằng quy luật học tập phổ quát ở cả động vật lẫn con người.",
+    "Skinner từng nuôi tham vọng dùng khoa học hành vi để thiết kế một xã hội tối ưu hơn (như mô tả trong tiểu thuyết không tưởng Walden Two)."
+  ],
+  "drive_file_id": "1KWHPXzjfVIuOVRwlBhviM5JidJV1uFXz",
+  "drive_video_url": "https://drive.google.com/file/d/1KWHPXzjfVIuOVRwlBhviM5JidJV1uFXz/view",
+  "audio_vi_path": "media/m2-bf-skinner.vi.mp3",
+  "subtitle_en_vtt": null,
+  "subtitle_vi_vtt": null,
+  "illustrations": [
+    {
+      "src": "assets/m2-skinner-behaviorism-overview-vi.png",
+      "caption_vi": "Đối chiếu 'Hộp đen Tâm trí' bị bác bỏ và mô hình Kích thích – Hành vi – Hệ quả của B.F. Skinner.",
+      "alt_vi": "Sơ đồ tổng quan Chủ nghĩa hành vi của B.F. Skinner bằng tiếng Việt"
+    }
+  ],
+  "sections": [
+    {
+      "heading_en": "1. The Behaviorist Revolution",
+      "heading_vi": "1. Cuộc cách mạng Chủ nghĩa Hành vi",
+      "paragraphs": [
+        {
+          "en": "Reacting against both subjective introspection and Freud's untestable unconscious mind, John B. Watson and B.F. Skinner strove to establish psychology strictly as an objective natural science of observable behavior.",
+          "vi": "Nếu Sigmund Freud đi sâu vào thế giới vô thức đầy bí ẩn, thì John B. Watson và sau đó là B.F. Skinner (1904–1990) lại rẽ sang hướng hoàn toàn đối lập. Phản ứng mạnh mẽ trước phép nội quan chủ quan (introspection) và những giả thuyết khó kiểm chứng của phân tâm học, họ chủ trương biến tâm lý học thành một ngành khoa học thực nghiệm nghiêm ngặt chỉ tập trung đo lường những hành vi có thể quan sát trực tiếp."
+        }
+      ]
+    },
+    {
+      "heading_en": "2. Three Core Principles of Behaviorism",
+      "heading_vi": "2. Ba nguyên lý cốt lõi của Chủ nghĩa Hành vi",
+      "paragraphs": [
+        {
+          "en": "Behaviorism emphasized environmental learning and human malleability, rejected unobservable mental states ('the black box'), and sought universal conditioning laws shared across humans and non-human animals.",
+          "vi": "Trong bài giảng, GS. Paul Bloom khái quát ba trụ cột của Chủ nghĩa Hành vi:\n• Nhấn mạnh học tập và môi trường (Anti-nativism): Con người không sinh ra với bản chất cố định mà vô cùng dễ uốn nắn (malleable) thông qua trải nghiệm.\n• Chống duy tâm / 'Hộp đen tâm trí': Bác bỏ việc dùng ước muốn, niềm tin hay vô thức mơ hồ để giải thích hành vi — chỉ phân tích mối liên hệ giữa kích thích đầu vào, hành vi quan sát được và hệ quả đầu ra.\n• Tính phổ quát sinh học: Các quy luật học tập cơ bản vận hành tương tự ở chuột, chim bồ câu và con người, cho phép kiểm nghiệm chính xác trong phòng thí nghiệm."
+        }
+      ]
+    },
+    {
+      "heading_en": "3. Walden Two & Skinner's Ambition",
+      "heading_vi": "3. Tham vọng cải tạo xã hội (Walden Two) & Vị trí lịch sử",
+      "paragraphs": [
+        {
+          "en": "Skinner envisioned applying behavioral engineering to education and society (depicted in Walden Two); although radical behaviorism was later overturned, its three foundational learning mechanisms remain indispensable.",
+          "vi": "Skinner không chỉ dừng lại ở phòng thí nghiệm mà còn viết tiểu thuyết Walden Two (1948) mô tả một cộng đồng vận hành hoàn toàn bằng các nguyên lý củng cố hành vi để tối đa hóa hạnh phúc và giảm xung đột. Dù tham vọng loại bỏ toàn bộ khái niệm tinh thần về sau không đứng vững trước cuộc Cách mạng Nhận thức, ba cơ chế học tập cốt lõi mà loạt bài này trình bày — quen nhờn, điều kiện hóa cổ điển và điều kiện hóa công cụ — vẫn là di sản khoa học bất biến."
+        }
+      ]
+    }
+  ],
+  "study_guide": null,
+  "glossary_ids": [
+    "behaviorism",
+    "empirical-method",
+    "operant-conditioning",
+    "classical-conditioning",
+    "habituation"
+  ],
+  "updated_at": "2026-12-28T10:30:00Z"
+}

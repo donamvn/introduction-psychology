@@ -1,0 +1,66 @@
+{
+  "id": "m2-habituation",
+  "slug": "m2-habituation",
+  "module_id": "m2",
+  "kind": "video",
+  "title_en": "Habituation",
+  "title_vi": "Sự quen nhờn — Hình thức học tập đơn giản nhất (Skinner)",
+  "summary_vi": "Bài giảng giải thích cơ chế quen nhờn (Habituation) — hình thức học tập phi liên kết đơn giản nhất nhưng vô cùng quan trọng đối với sinh tồn và là công cụ nghiên cứu đắc lực để khám phá tư duy của trẻ sơ sinh.",
+  "key_takeaways_vi": [
+    "Quen nhờn (Habituation) là sự suy giảm dần phản ứng định hướng khi một kích thích vô hại lặp đi lặp lại nhiều lần (như tiếng tích tắc đồng hồ hay tiếng xe cộ ngoài phố).",
+    "Về mặt tiến hóa, quen nhờn giúp não bộ tự động lọc bỏ thông tin nền nhàm chán để bảo toàn sự chú ý cho những biến đổi bất ngờ hoặc mối đe dọa mới.",
+    "Trong tâm lý học phát triển, đo thời gian nhìn (looking-time) và sự phục hồi phản ứng (dishabituation) cho phép nhà khoa học hiểu trẻ sơ sinh nhận biết điều gì dù chưa biết nói."
+  ],
+  "drive_file_id": "1f6xddEXmNKAwEWEqQtNLEfarjFqfbXc5",
+  "drive_video_url": "https://drive.google.com/file/d/1f6xddEXmNKAwEWEqQtNLEfarjFqfbXc5/view",
+  "audio_vi_path": "media/m2-habituation.vi.mp3",
+  "subtitle_en_vtt": null,
+  "subtitle_vi_vtt": null,
+  "illustrations": [
+    {
+      "src": "assets/m2-skinner-habituation-vi.png",
+      "caption_vi": "Đường cong suy giảm phản ứng do quen nhờn, phục hồi khi đổi kích thích mới và ứng dụng đo thời gian nhìn ở trẻ sơ sinh.",
+      "alt_vi": "Sơ đồ sự quen nhờn và phục hồi phản ứng bằng tiếng Việt"
+    }
+  ],
+  "sections": [
+    {
+      "heading_en": "1. What Is Habituation?",
+      "heading_vi": "1. Sự quen nhờn (Habituation) là gì?",
+      "paragraphs": [
+        {
+          "en": "Habituation is non-associative learning in which an organism gradually stops reacting to a harmless, repeatedly presented stimulus — distinct from sensory fatigue or receptor adaptation.",
+          "vi": "Quen nhờn (Habituation) là dạng học tập đơn giản nhất: khi một kích thích vô hại xuất hiện lặp đi lặp lại, cường độ phản ứng chú ý của bạn giảm dần theo thời gian. Chẳng hạn khi mới bước vào phòng có tiếng đồng hồ tích tắc hoặc tiếng xe ngoài đường, bạn để ý rất rõ; nhưng vài phút sau, não bộ dường như không còn bận tâm nữa. Khác với sự mỏi giác quan, chỉ cần kích thích thay đổi nhẹ (như đồng hồ đột ngột ngừng chạy), sự chú ý sẽ bật trở lại ngay — gọi là phục hồi phản ứng (dishabituation)."
+        }
+      ]
+    },
+    {
+      "heading_en": "2. Adaptive Value for Survival",
+      "heading_vi": "2. Ý nghĩa thích nghi sinh tồn",
+      "paragraphs": [
+        {
+          "en": "By filtering out predictable background noise, habituation frees limited attentional resources for genuinely novel opportunities or sudden threats in the environment.",
+          "vi": "Nếu phải giật mình trước mọi cơn gió hay âm thanh nền quen thuộc, sinh vật sẽ kiệt sức vì tiêu hao quá nhiều năng lượng và sự chú ý. Cơ chế quen nhờn đóng vai trò như một bộ lọc thông minh do tiến hóa rèn giũa: giữ cho hệ thần kinh nhạy bén tối đa với những tín hiệu mới lạ — nơi có thể ẩn chứa nguy hiểm hoặc nguồn thức ăn mới."
+        }
+      ]
+    },
+    {
+      "heading_en": "3. A Window into the Infant Mind",
+      "heading_vi": "3. Công cụ vàng nghiên cứu tâm trí trẻ sơ sinh",
+      "paragraphs": [
+        {
+          "en": "Developmental psychologists exploit infant habituation and looking-time methods to uncover what pre-verbal babies perceive, categorize, and find surprising about the physical and social world.",
+          "vi": "Các nhà tâm lý học phát triển tại Yale và nhiều đại học khác tận dụng sự quen nhờn như một \"chiếc cửa sổ\" nhìn vào thế giới nội tâm của trẻ sơ sinh chưa biết nói. Bằng cách cho trẻ nhìn lặp lại một hình ảnh cho tới khi trẻ chán và quay đi (giảm thời gian nhìn), sau đó thay đổi một chi tiết (màu sắc, số lượng hay quy luật vật lý), nếu trẻ nhìn lâu hơn hẳn (dishabituation), nhà nghiên cứu biết chắc rằng trẻ đã phân biệt được sự khác biệt đó."
+        }
+      ]
+    }
+  ],
+  "study_guide": null,
+  "glossary_ids": [
+    "habituation",
+    "empirical-method",
+    "behaviorism",
+    "attention"
+  ],
+  "updated_at": "2026-12-28T10:30:00Z"
+}

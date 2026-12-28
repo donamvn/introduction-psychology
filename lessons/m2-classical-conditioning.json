@@ -1,0 +1,70 @@
+{
+  "id": "m2-classical-conditioning",
+  "slug": "m2-classical-conditioning",
+  "module_id": "m2",
+  "kind": "video",
+  "title_en": "Classical conditioning",
+  "title_vi": "Điều kiện hóa cổ điển — Ivan Pavlov (Skinner)",
+  "summary_vi": "Bài giảng phân tích sâu thí nghiệm kinh điển của nhà sinh lý học Ivan Pavlov, giải phẫu mối quan hệ US – UR – CS – CR, các hiện tượng mở rộng (phổ quát hóa, phân biệt, dập tắt, phục hồi tự phát) và ứng dụng vào nỗi sợ lẫn nghiện chất.",
+  "key_takeaways_vi": [
+    "Điều kiện hóa cổ điển (Pavlov) dạy sinh vật liên kết hai kích thích: một tín hiệu trung tính ban đầu (CS) khi ghép lặp lại với kích thích có ý nghĩa sinh học (US) sẽ tự nó khơi gợi phản ứng có điều kiện (CR).",
+    "Bản chất của điều kiện hóa cổ điển không phải 'bấm nút phản xạ máy móc' mà giúp cơ thể dự báo và chuẩn bị trước cho sự kiện sắp tới — quá trình này đòi hỏi giá trị dự báo / sai số dự đoán.",
+    "Cơ chế này giải thích trực tiếp nguồn gốc của nhiều nỗi ám ảnh sợ hãi (phobia), ác cảm mùi vị và phản ứng bù trừ sinh lý khi dùng chất gây nghiện trong môi trường quen thuộc."
+  ],
+  "drive_file_id": "11cx-K_25O_vmY_jPtpuS31rocGbUjNal",
+  "drive_video_url": "https://drive.google.com/file/d/11cx-K_25O_vmY_jPtpuS31rocGbUjNal/view",
+  "audio_vi_path": "media/m2-classical-conditioning.vi.mp3",
+  "subtitle_en_vtt": null,
+  "subtitle_vi_vtt": null,
+  "illustrations": [
+    {
+      "src": "assets/m2-skinner-classical-conditioning-vi.png",
+      "caption_vi": "Quy trình 3 giai đoạn trong thí nghiệm Pavlov (US – UR – CS – CR) cùng 4 hiện tượng mở rộng cốt lõi.",
+      "alt_vi": "Sơ đồ thí nghiệm điều kiện hóa cổ điển Pavlov bằng tiếng Việt"
+    }
+  ],
+  "sections": [
+    {
+      "heading_en": "1. Ivan Pavlov's Accidental Discovery",
+      "heading_vi": "1. Ivan Pavlov và phát hiện tình cờ vĩ đại",
+      "paragraphs": [
+        {
+          "en": "While studying canine digestion (for which he won the 1904 Nobel Prize), Russian physiologist Ivan Pavlov noticed dogs began salivating before food arrived — merely at the sight of the assistant or sound of footsteps.",
+          "vi": "Ivan Pavlov vốn là một nhà sinh lý học người Nga đoạt giải Nobel năm 1904 nhờ nghiên cứu hệ tiêu hóa. Trong phòng thí nghiệm, ông tình cờ phát hiện lũ chó không chỉ tiết nước bọt khi thức ăn chạm lưỡi, mà còn chảy dãi ngay khi thấy người trợ lý bước vào hoặc nghe tiếng mở cửa. Thay vì coi đó là \"nhiễu thí nghiệm\", Pavlov nhận ra mình đang đứng trước một quy luật học tập nền tảng về cách não bộ dự đoán thế giới."
+        }
+      ]
+    },
+    {
+      "heading_en": "2. Anatomy of US, UR, CS, and CR",
+      "heading_vi": "2. Giải phẫu công thức US – UR – CS – CR & Vai trò dự báo",
+      "paragraphs": [
+        {
+          "en": "Before conditioning, food (US) naturally elicits salivation (UR) while a neutral bell elicits nothing. After repeated pairings, the bell becomes a conditioned stimulus (CS) that predicts food and triggers a conditioned response (CR).",
+          "vi": "Bốn ký hiệu cần ghi nhớ xuyên suốt học phần:\n• US (Kích thích không điều kiện): Thức ăn — tự nhiên mang ý nghĩa sinh học.\n• UR (Phản ứng không điều kiện): Tiết nước bọt tự nhiên khi có thức ăn.\n• CS (Kích thích có điều kiện): Tiếng chuông (hoặc ánh đèn) ban đầu trung tính, nhưng sau nhiều lần xuất hiện ngay trước US đã trở thành tín hiệu dự báo.\n• CR (Phản ứng có điều kiện): Tiết nước bọt khi chỉ mới nghe tiếng chuông.\n\nĐiểm tinh tế mà nghiên cứu hiện đại nhấn mạnh là điều kiện hóa không chỉ cần hai sự kiện xảy ra cạnh nhau, mà CS phải giúp GIẢM bất ngờ / cung cấp thông tin dự báo cho US (cơ chế liên quan tới sai số dự đoán)."
+        }
+      ]
+    },
+    {
+      "heading_en": "3. Extensions & Real-World Applications",
+      "heading_vi": "3. Phổ quát hóa, Phân biệt, Dập tắt & Ứng dụng đời thực",
+      "paragraphs": [
+        {
+          "en": "Key phenomena include generalization, discrimination, extinction, and spontaneous recovery — explaining emotional phobias, advertising associations, and conditioned compensatory responses linked to drug tolerance and overdose.",
+          "vi": "Ngoài giai đoạn hình thành phản xạ, cần nắm bốn quy luật mở rộng:\n• Phổ quát hóa (Generalization): Phản ứng với các kích thích na ná CS (như tiếng chuông có cao độ gần giống).\n• Phân biệt (Discrimination): Học cách chỉ phản ứng với đúng tín hiệu dự báo thức ăn.\n• Dập tắt (Extinction) & Phục hồi tự phát (Spontaneous Recovery): Nếu rung chuông lặp lại mà không cho ăn, CR giảm dần; nhưng sau một thời gian nghỉ, CR có thể bất ngờ quay lại.\n\nTrong đời thực, cơ chế này lý giải vì sao logo đồ ăn nhanh gây đói, vì sao trải nghiệm sang chấn tạo nên ám ảnh sợ hãi (phobia), và vì sao người nghiện chất phát sinh phản ứng bù trừ sinh lý (compensatory response) trong môi trường quen — dẫn tới nguy cơ sốc thuốc quá liều khi sử dụng cùng liều lượng ở một nơi hoàn toàn xa lạ."
+        }
+      ]
+    }
+  ],
+  "study_guide": null,
+  "glossary_ids": [
+    "classical-conditioning",
+    "unconditioned-stimulus",
+    "unconditioned-response",
+    "conditioned-stimulus",
+    "conditioned-response",
+    "extinction-learning",
+    "spontaneous-recovery",
+    "conditioned-compensatory-response"
+  ],
+  "updated_at": "2026-12-28T10:30:00Z"
+}

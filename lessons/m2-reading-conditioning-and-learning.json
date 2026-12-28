@@ -1,0 +1,234 @@
+{
+  "id": "m2-reading-conditioning-and-learning",
+  "slug": "m2-reading-conditioning-and-learning",
+  "module_id": "m2",
+  "kind": "reading",
+  "title_en": "Conditioning and Learning (Noba Textbook Reading)",
+  "title_vi": "Bài đọc bổ trợ: Điều kiện hóa và Học tập (Conditioning & Learning)",
+  "authors": "Mark E. Bouton (University of Vermont)",
+  "source_url": "https://nobaproject.com/modules/conditioning-and-learning",
+  "citation_apa": "Bouton, M. E. (2026). Conditioning and learning. In R. Biswas-Diener & E. Diener (Eds.), Noba textbook series: Psychology. Champaign, IL: DEF publishers. Retrieved from http://noba.to/ajxhcqdr",
+  "license": "CC BY-NC-SA 4.0",
+  "summary_vi": "Bài đọc chuyên sâu của GS. Mark E. Bouton (Đại học Vermont) tổng hợp ba trụ cột của khoa học học tập: Điều kiện hóa cổ điển (Pavlov, hiệu ứng chặn, sai số dự đoán, dập tắt & tái phát, phản ứng bù trừ khi dùng thuốc), Điều kiện hóa công cụ/tạo tác (Thorndike, Skinner, kiểm soát kích thích, định luật hiệu quả định lượng, giảm giá trị vật củng cố & thói quen trong khung S–R–O) và Học tập qua quan sát (Albert Bandura & thí nghiệm búp bê Bobo).",
+  "key_takeaways_vi": [
+    "Điều kiện hóa cổ điển (S–O) liên kết kích thích môi trường với sự kiện có ý nghĩa; điều kiện hóa công cụ (R–O) liên kết hành vi tự chủ với hệ quả — ngoài phòng thí nghiệm, cả hai luôn đan xen trong khung tích hợp S–R–O.",
+    "Chỉ ghép đôi CS và US là chưa đủ để học: thí nghiệm Hiệu ứng Chặn (Blocking — Kamin, 1969) cho thấy học tập đòi hỏi yếu tố bất ngờ / sai số dự đoán (Prediction Error) và chịu ảnh hưởng bởi sự chuẩn bị sinh học tiến hóa.",
+    "Sự dập tắt (Extinction) không xóa sạch trí nhớ gốc mà chỉ tạo sự ức chế phụ thuộc bối cảnh — lý giải hiện tượng Phục hồi tự phát và Hiệu ứng Tái phát (Renewal) trong trị liệu lo âu.",
+    "Vật củng cố không chỉ 'đóng dấu' phản xạ: hiệu ứng giảm giá trị vật củng cố chứng minh sinh vật hiểu giá trị mục tiêu (hành vi hướng đích), trước khi sự lặp lại kéo dài biến nó thành thói quen tự động (S–R); bên cạnh đó, con người còn học hành vi mới qua quan sát hình mẫu xã hội (Bandura)."
+  ],
+  "drive_file_id": null,
+  "drive_video_url": null,
+  "audio_vi_path": null,
+  "subtitle_en_vtt": null,
+  "subtitle_vi_vtt": null,
+  "illustrations": [
+    {
+      "src": "assets/m2-noba-blocking-effect-vi.png",
+      "caption_vi": "Hình 1 (Kamin, 1969): Hiệu ứng Chặn (Blocking) chứng minh vai trò của yếu tố bất ngờ và sai số dự đoán trong học tập liên kết.",
+      "alt_vi": "Sơ đồ hiệu ứng chặn Kamin và sai số dự đoán bằng tiếng Việt"
+    },
+    {
+      "src": "assets/m2-noba-reinforcer-devaluation-vi.png",
+      "caption_vi": "Hình 2 (Colwill & Rescorla, 1986; Holland, 2004): Hiệu ứng giảm giá trị vật củng cố phân biệt hành vi hướng đích và thói quen tự động.",
+      "alt_vi": "Sơ đồ thí nghiệm giảm giá trị vật củng cố bằng tiếng Việt"
+    },
+    {
+      "src": "assets/m2-noba-integrated-sro-framework-vi.png",
+      "caption_vi": "Hình 3 (Bouton & Bandura): Khung tích hợp S – R – O trong đời thực và 4 bước Học tập qua quan sát của Albert Bandura.",
+      "alt_vi": "Sơ đồ tích hợp S-R-O và 4 bước học tập xã hội Bandura bằng tiếng Việt"
+    }
+  ],
+  "sections": [
+    {
+      "heading_en": "Abstract & Learning Objectives",
+      "heading_vi": "Tóm tắt & Mục tiêu học tập",
+      "paragraphs": [
+        {
+          "en": "Key note: This Noba module covers classical (Pavlovian) and instrumental (operant) conditioning — how they work separately and jointly in everyday and clinical behavior — plus Bandura's observational learning. Open the Noba link above for the verbatim English original.",
+          "vi": "Tóm tắt: Các nguyên lý học tập cơ bản luôn vận hành ngầm và chi phối hành vi con người mọi lúc mọi nơi. Học phần này đi sâu vào hai dạng học tập nền tảng nhất: (1) Điều kiện hóa cổ điển (Pavlov) — học cách liên kết các kích thích môi trường với sự kiện có ý nghĩa; và (2) Điều kiện hóa công cụ/tạo tác (Thorndike & Skinner) — học cách liên kết chính hành vi của mình với phần thưởng và trừng phạt. Cuối bài giới thiệu Học tập qua quan sát (Observational learning) theo Thuyết Học tập Xã hội của Albert Bandura. (Lưu ý: Cột tiếng Anh bên trái tóm lược ý chính để đối chiếu nhanh; nguyên văn tiếng Anh có thể mở xem trực tiếp tại liên kết Noba Project ở đầu bài.)"
+        },
+        {
+          "en": "Core objectives: Distinguish classical vs. operant conditioning, understand key associative rules, see how both interact outside the lab, and list Bandura's four observational learning steps.",
+          "vi": "4 Mục tiêu học tập:\n• Phân biệt rành mạch điều kiện hóa cổ điển (Pavlov) và điều kiện hóa công cụ / tạo tác (Skinner).\n• Nắm vững các phát hiện thực nghiệm quan trọng giải thích cơ chế vận hành bên trong từng loại hình học tập.\n• Hiểu cách hai cơ chế này hoạt động riêng rẽ lẫn phối hợp chặt chẽ để chi phối hành vi đời thường bên ngoài phòng thí nghiệm.\n• Nêu đúng 4 thành phần của quá trình học tập qua quan sát theo Thuyết Học tập Xã hội."
+        }
+      ]
+    },
+    {
+      "heading_en": "1. Two Types of Conditioning: Classical (Pavlovian) Conditioning",
+      "heading_vi": "1. Hai dạng điều kiện hóa: Điều kiện hóa cổ điển (Pavlov)",
+      "paragraphs": [
+        {
+          "en": "Key note: Ivan Pavlov's classic bell-and-food study explains far more than canine salivation — from anxiety on a crowded bus and hatred of morning alarms to fast-food logo cravings and food aversions.",
+          "vi": "Dù Ivan Pavlov giành giải Nobel nhờ nghiên cứu sinh lý tiêu hóa, tên tuổi ông lại bất tử nhờ thí nghiệm với chú chó, chiếc chuông và bát nước bọt. Hiểu sâu về điều kiện hóa cổ điển (Pavlovian conditioning) giúp lý giải vì sao nhiều người thấy hồi hộp chỉ khi nhìn thấy chiếc xe buýt đông đúc, ghét cay ghét đắng tiếng chuông báo thức buổi sáng, thèm ăn ngay khi thấy logo chuỗi thức ăn nhanh, hay thề không bao giờ ăn lại một món từng làm mình ngộ độc. Thậm chí nó còn được xem là một phần của lý thuyết về bản sắc: gu nhạc, phong cách ăn mặc hay thiện cảm của bạn đôi khi bắt nguồn từ chính cơ chế liên kết này."
+        },
+        {
+          "en": "Key note: A neutral stimulus becomes a conditioned stimulus (CS) when paired with an unconditioned stimulus (US) that naturally elicits an unconditioned response (UR), eventually evoking a conditioned response (CR).",
+          "vi": "Về nguyên lý chung, điều kiện hóa cổ điển xảy ra mỗi khi một kích thích trung tính được ghép đôi với một sự kiện có ý nghĩa tâm lý/sinh học:\n• US (Kích thích không điều kiện): Thức ăn của chó, tiếng nổ lớn hay vòi sen nước nóng — tự nhiên gây phản xạ mà không cần huấn luyện.\n• UR (Phản ứng không điều kiện): Tiết nước bọt, giật mình hoặc cảm giác dễ chịu do US khơi gợi một cách bẩm sinh.\n• CS (Kích thích có điều kiện): Tín hiệu ban đầu vô nghĩa (tiếng chuông, logo quán ăn, nhạc chuông báo thức) nhưng được ghép lặp lại với US.\n• CR (Phản ứng có điều kiện): Phản ứng do CS khơi dậy sau quá trình học — thường tương tự UR (như chảy dãi khi chỉ thấy logo đồ ăn, hay cáu kỉnh giữa ban ngày chỉ vì nghe lại đúng giai điệu chuông báo thức sáng sớm)."
+        }
+      ]
+    },
+    {
+      "heading_en": "2. Two Types of Conditioning: Instrumental (Operant) Conditioning",
+      "heading_vi": "2. Điều kiện hóa công cụ / tạo tác (Thorndike & Skinner)",
+      "paragraphs": [
+        {
+          "en": "Key note: Pioneered by Edward Thorndike and expanded by B.F. Skinner, operant conditioning links voluntary behaviors ('emitted') with their consequences — reinforcers increase and punishers decrease future likelihood.",
+          "vi": "Dạng học tập thứ hai do Edward Thorndike khởi xướng và B.F. Skinner phát triển sâu rộng là điều kiện hóa công cụ / tạo tác (instrumental / operant conditioning). Khác với liên kết giữa hai kích thích, ở đây sinh vật học cách liên kết CHÍNH HÀNH VI của mình với hệ quả quan trọng. Trong ví dụ kinh điển, chú chuột khám phá Lồng Skinner tình cờ nhấn trúng cần gạt và nhận viên thức ăn — hành vi nhấn cần gạt trở thành hành vi tạo tác (operant) vì nó \"tác động\" lên môi trường. Tương tự, khi chơi game đua xe, tìm ra một lối tắt giúp về đích nhanh hơn chính là một chuỗi hành vi đã được củng cố tích cực."
+        },
+        {
+          "en": "Key note: Classical learning relies on involuntary elicited reflexes (passive dog), whereas operant learning governs voluntary emitted actions (active rat) following Thorndike's Law of Effect — 'laws of learning are always in effect.'",
+          "vi": "Theo Định luật Hiệu quả (Law of Effect) của Thorndike, hành vi có hệ quả hài lòng sẽ tăng xác suất lặp lại (vật củng cố — reinforcer), còn hành vi dẫn tới khó chịu sẽ giảm xác suất (hình phạt — punisher). Điểm phân biệt sống còn giữa hai loại điều kiện hóa:\n• Điều kiện hóa cổ điển: Học mối liên kết Kích thích – Sự kiện; phản ứng mang tính không tự chủ, bị \"khơi gợi\" (elicited) thụ động bởi tín hiệu đến trước.\n• Điều kiện hóa công cụ: Học mối liên kết Hành vi – Sự kiện; phản ứng mang tính tự chủ, được \"phát ra\" (emitted) chủ động để tác động tới kết quả (như sinh viên chủ động phát biểu đúng chủ đề để lấy điểm cộng, tránh nói lạc đề bị trừ điểm).\nNhư Spreat & Spreat (1982) từng ví: \"Cũng giống như định luật vạn vật hấp dẫn, các quy luật học tập luôn vận hành không ngừng trong đời sống.\""
+        }
+      ]
+    },
+    {
+      "heading_en": "3. Classical Conditioning Has Many Effects on Behavior",
+      "heading_vi": "3. Nhiều tác động của Điều kiện hóa cổ điển lên Hành vi & Lâm sàng",
+      "paragraphs": [
+        {
+          "en": "Key note: A classical CS activates an entire preparatory behavioral system (gastric acid, insulin, approach) beyond a single reflex, fueling cue-triggered eating and conditioned taste aversions (e.g., chemotherapy clinics).",
+          "vi": "Một CS kiểu Pavlov không chỉ kích hoạt một phản xạ đơn lẻ! Theo Timberlake (2001), tiếng chuông báo bữa ăn còn huy động cả một hệ thống chuẩn bị tiêu hóa: tiết axit dạ dày, enzyme tuyến tụy, hormone insulin đưa đường vào tế bào, kèm hành vi tiến tới đầy hứng khởi — thậm chí kích thích động vật ăn thêm dù dạ dày đã no. Ở người hiện đại, tiếng xé túi khoai tây chiên, logo Coca-Cola hay chiếc ghế sofa trước TV đều đóng vai trò CS gợi cơn thèm ăn. Ngược lại, trong học tập chán ghét mùi vị (taste aversion conditioning), món ăn/đồ uống gắn với cơn ngộ độc (như quá chén tequila) lập tức trở nên đáng ghét. Ở lâm sàng ung thư, thuốc hóa trị gây buồn nôn khiến bệnh nhân nảy sinh ác cảm với món ăn trước giờ truyền hoặc thậm chí ghét cả phòng chờ bệnh viện (Bernstein, 1991; Scalera & Bavieri, 2009)."
+        },
+        {
+          "en": "Key note: Fear conditioning underlies phobias and panic disorders. Drug cues elicit conditioned compensatory responses (Siegel) that explain situational tolerance and overdoses in unfamiliar settings; cues also motivate operant action.",
+          "vi": "Điều kiện hóa cổ điển còn chi phối mạnh cảm xúc và nghiện chất:\n• Điều kiện hóa nỗi sợ (Fear conditioning): Ghép âm thanh với cú giật nhẹ tạo phản xạ lo âu chỉ sau 1–2 lần thử — cơ chế góp phần hình thành ám ảnh sợ hãi (phobia) và rối loạn hoảng loạn khi không gian kín hay trung tâm thương mại trở thành tín hiệu báo cơn sợ (Mineka & Zinbarg, 2006).\n• Phản ứng bù trừ có điều kiện (Conditioned compensatory response — Siegel, 1989): Khi dùng thuốc giảm đau như morphine trong môi trường quen thuộc (mùi hương, căn phòng, dụng cụ), tín hiệu đó làm cơ thể chuẩn bị NGƯỢC LẠI với tác dụng thuốc (tăng nhạy cảm đau, thay đổi thân nhiệt) để cân bằng nội môi. Chính điều này tạo nên sự dung nạp thuốc phụ thuộc bối cảnh: nhiều ca tử vong quá liều KHÔNG phải do tăng liều, mà do dùng đúng liều cũ ở một địa điểm xa lạ thiếu vắng tín hiệu giúp cơ thể tự bù trừ (Siegel et al., 1982)!\n• Thúc đẩy hành vi công cụ: Các CS báo thức ăn, thuốc hay mối nguy còn làm sinh vật nỗ lực mạnh hơn trong hành vi tạo tác (nhấn cần gạt hăng hơn hoặc chạy trốn nhanh hơn — Balleine, 2005)."
+        }
+      ]
+    },
+    {
+      "heading_en": "4. The Learning Process: Blocking, Prediction Error & Preparedness",
+      "heading_vi": "4. Quá trình học tập: Hiệu ứng Chặn (Blocking), Sai số dự đoán & Sự chuẩn bị tiến hóa",
+      "paragraphs": [
+        {
+          "en": "Key note: Simply pairing CS and US is insufficient for learning — Kamin's (1969) blocking effect reveals that associative learning requires surprise or prediction error (Rescorla-Wagner framework).",
+          "vi": "Ngược với trực giác thông thường, việc chỉ đặt CS và US cạnh nhau KHÔNG ĐỦ để tạo nên sự học tập! Hãy xem Hiệu ứng Chặn (Blocking — Kamin, 1969, xem Hình 1): đầu tiên sinh vật học chắc rằng Tiếng chuông (A) luôn báo trước Thức ăn (US). Sang giai đoạn 2, nhà nghiên cứu bật thêm Đèn sáng (B) đồng thời với Tiếng chuông (A) rồi vẫn cho ăn. Kết quả: khi kiểm tra riêng Đèn B, sinh vật hầu như KHÔNG hề tiết nước bọt hay phản ứng! Vì Tiếng chuông A đã dự báo trọn vẹn sự xuất hiện của thức ăn nên không có yếu tố bất ngờ hay \"sai số dự đoán\" (prediction error = 0) để não bộ cần học thêm về Đèn B. Ví dụ đời thường: nếu bạn đã quen nhìn tem ngôi sao để nhận biết hàng giảm giá trong siêu thị, bạn sẽ chẳng thèm để ý khi siêu thị gắn thêm thẻ giá màu cam cùng lúc lên các món đó."
+        },
+        {
+          "en": "Key note: Learning strength also depends on salience, novelty, and evolutionary preparedness — organisms rapidly link flavors with illness rather than lights or tones.",
+          "vi": "Ngoài giá trị dự báo (mô hình Rescorla & Wagner, 1972; Pearce & Bouton, 2001), tốc độ học còn tăng mạnh khi CS và US nổi bật, mới lạ (chưa từng tiếp xúc quá nhiều lần trước đó), và đặc biệt là chịu sự dẫn dắt của Sự chuẩn bị sinh học – tiến hóa (Preparedness): chuột và con người được tiến hóa \"lập trình\" để gắn cơn ngộ độc/buồn nôn với MÙI VỊ thực phẩm nhanh hơn gấp bội so với gắn với ánh sáng hay âm thanh — vì nhận diện độc tố qua vị giác mới giúp tránh ăn nhầm thức ăn gây chết người."
+        }
+      ]
+    },
+    {
+      "heading_en": "5. Erasing Classical Learning: Extinction, Spontaneous Recovery & Renewal",
+      "heading_vi": "5. Xóa bỏ học tập cổ điển: Dập tắt, Phục hồi tự phát & Hiệu ứng Tái phát",
+      "paragraphs": [
+        {
+          "en": "Key note: Repeatedly presenting the CS without the US causes extinction — the basis of clinical exposure therapy for phobias — yet Bouton (2004) shows extinction inhibits rather than erases original learning.",
+          "vi": "Nếu rung chuông mãi mà không cho ăn, phản ứng CR sẽ suy yếu dần cho tới khi biến mất — gọi là sự dập tắt (extinction). Đây chính là nền tảng khoa học của liệu pháp phơi nhiễm (exposure therapy) trong tâm lý học lâm sàng: cho bệnh nhân sợ nhện tiếp xúc có hệ thống với hình ảnh nhện trong điều kiện an toàn để cắt đứt dự báo nguy hiểm. Tuy nhiên, phát hiện trọng đại của chính tác giả bài viết (Bouton, 2004) là: DẬP TẮT KHÔNG XÓA SẠCH TRÍ NHỚ GỐC! Nó chủ yếu tạo ra một mạch ức chế mới phụ thuộc mạnh vào bối cảnh (context)."
+        },
+        {
+          "en": "Key note: Spontaneous recovery (return after time) and the renewal effect (return in a new context) cause relapse — prompting clinicians to run exposure across multiple vulnerable real-world contexts.",
+          "vi": "Hai bằng chứng rõ nét cho thấy ký ức gốc vẫn nằm ngủ yên bên dưới:\n• Phục hồi tự phát (Spontaneous recovery): Sau khi dập tắt thành công và nghỉ một thời gian, gặp lại CS vẫn có thể làm CR bùng trở lại.\n• Hiệu ứng tái phát theo bối cảnh (Renewal effect): Nếu mùi bảng phấn từng gắn với ác mộng bị phạt ở lại lớp cấp 2, rồi bạn đã \"dập tắt\" nó sau nhiều năm đi học bình thường, nhưng một ngày bước vào một tòa nhà xa lạ và ngửi thấy đúng mùi bảng phấn — nỗi ám ảnh bỗng ùa về nguyên vẹn! Vì vậy, để chống tái phát trong điều trị rối loạn lo âu, các nhà lâm sàng hiện đại (Craske et al., 2008) chủ động thực hiện phơi nhiễm ở đa dạng bối cảnh giống môi trường dễ tái phát ngoài đời thực (như nơi làm việc, phương tiện công cộng)."
+        }
+      ]
+    },
+    {
+      "heading_en": "6. Instrumental Conditioning: Stimulus Control & Categorization",
+      "heading_vi": "6. Điều kiện hóa công cụ: Kiểm soát kích thích & Phân loại khái niệm",
+      "paragraphs": [
+        {
+          "en": "Key note: Discriminative stimuli signal when an operant response will be reinforced ('set the occasion'), putting behavior under stimulus control — like waiting for a green turn arrow or a painter starting before a canvas.",
+          "vi": "Phần lớn quy luật của học tập cổ điển (như cường độ phần thưởng, dập tắt, tái phát) đều áp dụng tương tự cho học tập công cụ, nhưng hành vi tạo tác còn nổi bật ở khả năng đặt dưới Sự kiểm soát của kích thích (Stimulus control). Trong Lồng Skinner, nếu nhấn cần chỉ ra thức ăn khi ĐÈN BẬT, chú chuột sẽ nhanh chóng phân biệt và chỉ nhấn cần lúc đèn sáng. Đèn bật gọi là kích thích phân biệt (discriminative stimulus): nó không ép buộc phản xạ như CS mà \"mở ra cơ hội\" (sets the occasion) cho hành vi diễn ra — giống mũi tên đèn xanh cho phép rẽ trái, hay tấm toan vẽ đặt trước mặt họa sĩ tạo điều kiện thuận lợi để bắt đầu sáng tác."
+        },
+        {
+          "en": "Key note: Stimulus control lets researchers probe animal perception (color, ultrasound, magnetic fields) and higher cognition — e.g., Wasserman's (1995) pigeons categorizing novel photos of flowers, chairs, cars, and people.",
+          "vi": "Kỹ thuật kiểm soát kích thích là công cụ tuyệt vời để đo lường thế giới tri giác và nhận thức bậc cao ở động vật: nhà khoa học có thể kiểm tra xem chuột có nghe thấy sóng siêu âm hay phát hiện từ trường không bằng cách chỉ thưởng thức ăn khi tín hiệu đó xuất hiện. Thậm chí trong nghiên cứu nổi tiếng của Wasserman (1995), chim bồ câu học cách mổ đúng 4 nút riêng biệt cho 4 nhóm ảnh (hoa, ô tô, ghế, người) trên màn hình TV nhỏ — và ấn tượng hơn là phân loại đúng cả những bức ảnh hoàn toàn MỚI chưa từng gặp trước đây!"
+        }
+      ]
+    },
+    {
+      "heading_en": "7. Operant Conditioning Involves Choice: Quantitative Law of Effect",
+      "heading_vi": "7. Điều kiện hóa tạo tác và Sự lựa chọn: Định luật Hiệu quả Định lượng",
+      "paragraphs": [
+        {
+          "en": "Key note: Every action involves choosing over competing alternatives with their own payoffs. Herrnstein's (1970) quantitative law of effect shows a reinforcer's power drops as rich alternative reinforcers fill the environment.",
+          "vi": "Trong thực tế, mọi hành vi tạo tác luôn là một bài toán LỰA CHỌN giữa các phương án cạnh tranh: sinh viên chọn đi quán bar tối thứ Năm thay vì ở nhà ôn thi; chú chuột chọn nhấn cần gạt thay vì ngủ hay gãi tai. Bằng thí nghiệm Lồng Skinner có hai cần gạt với tỷ lệ thưởng khác nhau, Herrnstein (1970) đúc kết Định luật Hiệu quả Định lượng (Quantitative law of effect): sức mạnh củng cố của một phần thưởng không đứng độc lập mà phụ thuộc vào TỔNG LƯỢNG phần thưởng sẵn có từ các hành vi thay thế khác trong môi trường (cũng như chi phí năng lượng bỏ ra). Một hàm ý xã hội sâu sắc: rượu bia, ma túy hay các thói quen gây nghiện sẽ bớt sức cám dỗ đi rất nhiều khi đời sống của con người giàu có các nguồn củng cố thay thế lành mạnh như thành tựu nghề nghiệp, tình yêu thương gia đình và gắn kết cộng đồng."
+        }
+      ]
+    },
+    {
+      "heading_en": "8. Cognition in Instrumental Learning: Reinforcer Devaluation & Habits",
+      "heading_vi": "8. Nhận thức trong Học tập công cụ: Giảm giá trị vật củng cố, Hành vi hướng đích & Thói quen",
+      "paragraphs": [
+        {
+          "en": "Key note: Reinforcer devaluation tests (Colwill & Rescorla, 1986) reveal goal-directed actions guided by the current value of outcomes — refuting Thorndike's simple 'stamping in' view.",
+          "vi": "Nghiên cứu hiện đại bác bỏ quan điểm đơn giản ban đầu của Thorndike rằng phần thưởng chỉ máy móc \"đóng dấu\" phản xạ. Minh chứng sắc bén nhất là Hiệu ứng giảm giá trị vật củng cố (Reinforcer devaluation effect — Colwill & Rescorla, 1986, xem Hình 2): (1) Chuột học nhấn cần Trái để lấy nước đường và cần Phải để lấy viên thức ăn; (2) Sau đó nước đường được ghép RIÊNG với cảm giác buồn nôn ở ngoài lồng; (3) Khi thả lại vào lồng ở bài kiểm tra không có thức ăn rơi ra, chuột lập tức chủ động NGỪNG nhấn cần Trái và chỉ nhấn cần Phải! Điều đó chứng minh động vật thực sự ghi nhớ cụ thể hành vi nào gắn với kết quả nào và đánh giá giá trị mục tiêu hiện tại — gọi là hành vi hướng đích (goal-directed behavior — Dickinson & Balleine, 1994)."
+        },
+        {
+          "en": "Key note: Extensive overtraining (Holland, 2004) shifts goal-directed behavior into automatic habits insensitive to outcome devaluation — useful for everyday routines like making coffee.",
+          "vi": "Tuy nhiên, khi một hành vi được lặp đi lặp lại suốt nhiều tháng (quá luyện — overtraining), câu chuyện thay đổi ngoạn mục: ngay cả sau khi nước đường đã bị làm mất giá trị bằng cơn buồn nôn, chú chuột vẫn cứ nhấn cần Trái một cách máy móc (Holland, 2004)! Lúc này, hành vi hướng đích ban đầu đã chuyển hóa thành thói quen tự động (habit) — không còn nhạy cảm với giá trị thực của kết quả nữa. Ở con người, thói quen vừa có thể gây rắc rối (cắn móng tay, lướt điện thoại vô thức) vừa cực kỳ hữu ích vì giúp giải phóng tâm trí khi ta đánh răng hay pha cà phê buổi sáng."
+        }
+      ]
+    },
+    {
+      "heading_en": "9. Putting Classical and Instrumental Conditioning Together",
+      "heading_vi": "9. Kết hợp Điều kiện hóa Cổ điển và Công cụ trong Đời thực (Mô hình S – R – O)",
+      "paragraphs": [
+        {
+          "en": "Key note: Outside the lab, classical and operant learning always intertwine. Bouton's S–R–O framework summarizes four concurrent links: R–O (instrumental), S–O (classical), S–R (habit), and S→(R–O) (occasion setting).",
+          "vi": "Dù được dạy tách biệt trên giảng đường, ngoài phòng thí nghiệm hai loại hình điều kiện hóa luôn đan quyện chặt chẽ: người uống rượu hay ăn quá mức luôn thực hiện hành vi trong những bối cảnh cụ thể (quán quen, hội bạn, ghế sofa trước TV). Mô hình tích hợp S – R – O (Stimulus – Response – Outcome, xem Hình 3) tóm lược toàn bộ 4 mối liên kết có thể học đồng thời:\n1. R – O (Điều kiện hóa công cụ / hướng đích): Hành vi R dẫn tới kết quả O; nhạy cảm với giá trị mục tiêu hiện tại và sai số dự đoán.\n2. S – O (Điều kiện hóa cổ điển — Pavlov): Bối cảnh/tín hiệu S gắn với kết quả O; chuẩn bị phản ứng sinh lý (insulin, thân nhiệt), gợi hướng tới/né tránh và thúc đẩy hành vi.\n3. S – R (Học tập thói quen tự động): Sau rất nhiều lần lặp lại, bối cảnh S kích hoạt thẳng hành vi R mà không cần cân nhắc giá trị O.\n4. S → [R – O] (Kích thích phân biệt tạo cơ hội): Tín hiệu S báo rằng quy luật \"nếu làm R sẽ nhận O\" đang có hiệu lực — giống tấm toan vẽ báo hiệu cho họa sĩ rằng hành động vẽ lúc này sẽ được đền đáp."
+        }
+      ]
+    },
+    {
+      "heading_en": "10. Observational Learning & Bandura's Bobo Doll Experiment",
+      "heading_vi": "10. Học tập qua Quan sát & Thí nghiệm Búp bê Bobo của Albert Bandura",
+      "paragraphs": [
+        {
+          "en": "Key note: Bandura's (1977) Social Learning Theory explains learning without direct reinforcement by watching social models across four steps: Attention, Retention, Initiation, and Motivation.",
+          "vi": "Không phải mọi kiến thức đều đòi hỏi trực tiếp thử sai hay nhận thưởng phạt. Khi một đứa trẻ ngồi bên lề sân chơi quan sát nhóm bạn hiểu luật chơi trước khi nhập cuộc, em đang thực hiện Học tập qua quan sát (Observational learning) — trọng tâm trong Thuyết Học tập Xã hội của Albert Bandura (1977). Cơ chế này xoay quanh các hình mẫu xã hội (social models — người có uy tín, quyền hạn hoặc kinh nghiệm như cha mẹ, thầy cô, bạn cùng lứa giỏi hơn) qua 4 bước bắt buộc:\n1. Chú ý (Attention): Phải quan sát tập trung vào hành vi của hình mẫu.\n2. Ghi nhớ (Retention): Lưu giữ chuỗi hành động đã thấy vào trí nhớ.\n3. Khởi phát hành vi (Initiation): Có đủ năng lực thể chất/nhận thức để bắt chước lại.\n4. Động lực (Motivation): Có lý do hay mong muốn thực hiện hành vi đó."
+        },
+        {
+          "en": "Key note: Bandura, Ross & Ross (1961) showed children imitated aggressive adult models toward Bobo dolls; the 1963 follow-up revealed vicarious reinforcement — less imitation if the model was punished.",
+          "vi": "Thí nghiệm kinh điển nhất minh họa học tập xã hội là thí nghiệm Búp bê Bobo (Bandura, Ross & Ross, 1961): nhóm trẻ chứng kiến người lớn đấm, đá, dùng búa đồ chơi đập búp bê bơm hơi Bobo sau đó biểu lộ hành vi hung hăng cao vượt trội so với nhóm chứng kiến người lớn chơi hiền hòa. Trong nghiên cứu tiếp theo năm 1963, Bandura phát hiện trẻ bớt hung hăng rõ rệt nếu nhìn thấy hình mẫu người lớn BỊ TRỪNG PHẠT vì hành vi đó — gọi là củng cố gián tiếp (vicarious reinforcement): không cần tự trải qua thưởng phạt, chỉ cần quan sát hệ quả của người khác cũng đủ điều chỉnh hành vi của chính ta. Kết lại, ba cơ chế — cổ điển, tạo tác và quan sát — lý giải trọn vẹn từ gu ăn mặc, lựa chọn nhà hàng tới thói quen nộp bài đúng hạn của mỗi người."
+        }
+      ]
+    },
+    {
+      "heading_en": "11. Discussion Questions & Selected References",
+      "heading_vi": "11. Câu hỏi Thảo luận (8 câu) & Tài liệu Tham khảo chọn lọc",
+      "paragraphs": [
+        {
+          "en": "Key note: Eight reflective discussion questions connect classical, instrumental, and social learning to real-world habits, drug use, overeating, blocking, devaluation, and media violence.",
+          "vi": "8 Câu hỏi thảo luận (tự kiểm tra hiểu bài):\n1. Nêu 3 ví dụ về điều kiện hóa cổ điển (Pavlov) bạn từng quan sát thấy ở bản thân, bạn bè hoặc gia đình trong vài ngày gần đây.\n2. Nêu 3 ví dụ về điều kiện hóa công cụ/tạo tác (Skinner) trong đời sống vài ngày qua.\n3. Ma túy/chất gây nghiện là vật củng cố cực mạnh: hãy phân tích cách điều kiện hóa cổ điển và tạo tác PHỐI HỢP dẫn dắt hành vi sử dụng chất.\n4. Trong thế giới hiện đại đầy thực phẩm chế biến sẵn ngon miệng, hãy giải thích sự kết hợp của hai cơ chế điều kiện hóa khiến con người dễ ăn quá mức.\n5. Hiệu ứng Chặn (Blocking) thách thức quan niệm \"chỉ cần ghép đôi CS và US là đủ để học\" như thế nào? Yếu tố then chốt thực sự tạo ra học tập Pavlov là gì?\n6. Hiệu ứng giảm giá trị vật củng cố bác bỏ ý tưởng phần thưởng chỉ \"đóng dấu\" phản xạ ra sao? Động vật thực sự học được gì?\n7. Theo góc nhìn học tập xã hội, việc xem cảnh bạo lực trên phim có thể làm tăng hành vi bạo lực không? Vì sao có hoặc vì sao không?\n8. Cá nhân bạn nghĩ mình đã học được điều gì thông qua học tập xã hội, và ai là những \"hình mẫu xã hội\" của bạn?"
+        },
+        {
+          "en": "Key note: Selected academic references cited by Mark E. Bouton (2026) in Noba Project (CC BY-NC-SA 4.0). See full bibliography at the Noba source link.",
+          "vi": "Tài liệu tham khảo chọn lọc:\n• Balleine, B. W. (2005). Neural basis of food-seeking. Physiology & Behavior, 86, 717–730.\n• Bandura, A. (1977). Social learning theory. Prentice Hall.\n• Bandura, A., Ross, D., & Ross, S. A. (1961; 1963). Bobo doll transmission & film-mediated aggression studies. Journal of Abnormal and Social Psychology.\n• Bouton, M. E. (2004). Context and behavioral processes in extinction. Learning & Memory, 11, 485–494.\n• Colwill, R. M., & Rescorla, R. A. (1986). Associative structures in instrumental learning. Academic Press.\n• Craske, M. G., et al. (2008). Optimizing inhibitory learning during exposure therapy. Behaviour Research and Therapy, 46, 5–27.\n• Dickinson, A., & Balleine, B. W. (1994). Motivational control of goal-directed behavior. Animal Learning & Behavior, 22, 1–18.\n• Herrnstein, R. J. (1970). On the law of effect. Journal of the Experimental Analysis of Behavior, 13, 243–266.\n• Holland, P. C. (2004). Relations between Pavlovian-instrumental transfer and reinforcer devaluation. JEP: ABP, 30, 104–117.\n• Kamin, L. J. (1969). Predictability, surprise, attention, and conditioning.\n• Rescorla, R. A., & Wagner, A. R. (1972). A theory of Pavlovian conditioning.\n• Siegel, S., Hinson, R. E., Krank, M. D., & McCully, J. (1982). Heroin 'overdose' death: Contribution of drug associated environmental cues. Science, 216, 436–437.\n• Wasserman, E. A. (1995). The conceptual abilities of pigeons. American Scientist, 83, 246–255."
+        }
+      ]
+    }
+  ],
+  "study_guide": null,
+  "glossary_ids": [
+    "classical-conditioning",
+    "unconditioned-stimulus",
+    "unconditioned-response",
+    "conditioned-stimulus",
+    "conditioned-response",
+    "operant-conditioning",
+    "law-of-effect",
+    "positive-reinforcement",
+    "negative-reinforcement",
+    "punishment-operant",
+    "extinction-learning",
+    "spontaneous-recovery",
+    "renewal-effect",
+    "blocking-effect",
+    "prediction-error",
+    "preparedness",
+    "taste-aversion-learning",
+    "fear-conditioning",
+    "conditioned-compensatory-response",
+    "stimulus-control",
+    "discriminative-stimulus",
+    "quantitative-law-of-effect",
+    "reinforcer-devaluation-effect",
+    "goal-directed-vs-habit",
+    "observational-learning",
+    "social-learning-theory",
+    "vicarious-reinforcement"
+  ],
+  "updated_at": "2026-12-28T10:30:00Z"
+}

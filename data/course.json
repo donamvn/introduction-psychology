@@ -9,7 +9,7 @@
   "drive_folder_url": "https://drive.google.com/drive/folders/1xj1rTOFhr6S7RqlgFEDJ4yfSQ8lsvSy6",
   "default_voice_id": "SdmGnkViMeeyj8437zXa",
   "default_voice_name": "Nam - Deep, Calm & Versatile Vietnamese",
-  "updated_at": "2026-12-28T09:15:00Z",
+  "updated_at": "2026-12-28T10:30:00Z",
   "modules": [
     {
       "id": "m1",
@@ -282,16 +282,76 @@
           "group_vi": "Phần 2: Phân tâm học Freud & Tư duy Khoa học"
         },
         {
-          "id": "m2-skinner",
-          "slug": "m2-skinner",
+          "id": "m2-bf-skinner",
+          "slug": "m2-bf-skinner",
           "kind": "video",
-          "title_en": "Pavlov, Skinner & Behaviorism",
-          "title_vi": "Pavlov, Skinner & Chủ nghĩa hành vi",
-          "duration": "21 phút",
-          "status": "planned",
-          "lesson_file": null,
+          "title_en": "B.F. Skinner",
+          "title_vi": "B.F. Skinner & Chủ nghĩa Hành vi (Skinner)",
+          "duration": "4 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m2-bf-skinner.json",
+          "drive_file_id": "1KWHPXzjfVIuOVRwlBhviM5JidJV1uFXz",
+          "group_vi": "Phần 3: Chủ nghĩa Hành vi Skinner & Học tập"
+        },
+        {
+          "id": "m2-habituation",
+          "slug": "m2-habituation",
+          "kind": "video",
+          "title_en": "Habituation",
+          "title_vi": "Sự quen nhờn — Hình thức học tập đơn giản nhất (Skinner)",
+          "duration": "2 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m2-habituation.json",
+          "drive_file_id": "1f6xddEXmNKAwEWEqQtNLEfarjFqfbXc5",
+          "group_vi": "Phần 3: Chủ nghĩa Hành vi Skinner & Học tập"
+        },
+        {
+          "id": "m2-classical-conditioning",
+          "slug": "m2-classical-conditioning",
+          "kind": "video",
+          "title_en": "Classical conditioning",
+          "title_vi": "Điều kiện hóa cổ điển — Ivan Pavlov (Skinner)",
+          "duration": "12 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m2-classical-conditioning.json",
+          "drive_file_id": "11cx-K_25O_vmY_jPtpuS31rocGbUjNal",
+          "group_vi": "Phần 3: Chủ nghĩa Hành vi Skinner & Học tập"
+        },
+        {
+          "id": "m2-instrumental-conditioning",
+          "slug": "m2-instrumental-conditioning",
+          "kind": "video",
+          "title_en": "Instrumental conditioning",
+          "title_vi": "Điều kiện hóa công cụ / tạo tác — Thorndike & Skinner (Skinner)",
+          "duration": "15 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m2-instrumental-conditioning.json",
+          "drive_file_id": "19hGN6kWI62k0ucCpHmRFQGXT7ddFDTKd",
+          "group_vi": "Phần 3: Chủ nghĩa Hành vi Skinner & Học tập"
+        },
+        {
+          "id": "m2-scientific-assessment-of-skinner",
+          "slug": "m2-scientific-assessment-of-skinner",
+          "kind": "video",
+          "title_en": "Scientific assessment of Skinner",
+          "title_vi": "Đánh giá khoa học về B.F. Skinner & Chủ nghĩa hành vi (Skinner)",
+          "duration": "11 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m2-scientific-assessment-of-skinner.json",
+          "drive_file_id": "1CncFgwr5SXLdMqb_vMlg4nLanogU40U0",
+          "group_vi": "Phần 3: Chủ nghĩa Hành vi Skinner & Học tập"
+        },
+        {
+          "id": "m2-reading-conditioning-and-learning",
+          "slug": "m2-reading-conditioning-and-learning",
+          "kind": "reading",
+          "title_en": "Reading: Conditioning and Learning (Noba)",
+          "title_vi": "Bài đọc bổ trợ: Điều kiện hóa và Học tập (Conditioning & Learning)",
+          "duration": "35 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m2-reading-conditioning-and-learning.json",
           "drive_file_id": null,
-          "group_vi": "Phần 3: Chủ nghĩa hành vi & Ôn tập"
+          "group_vi": "Phần 3: Chủ nghĩa Hành vi Skinner & Học tập"
         },
         {
           "id": "m2-foundations-quiz",
@@ -303,7 +363,7 @@
           "status": "planned",
           "lesson_file": null,
           "drive_file_id": null,
-          "group_vi": "Phần 3: Chủ nghĩa hành vi & Ôn tập"
+          "group_vi": "Ôn tập cuối Module 2"
         }
       ]
     },

@@ -1,0 +1,69 @@
+{
+  "id": "m2-instrumental-conditioning",
+  "slug": "m2-instrumental-conditioning",
+  "module_id": "m2",
+  "kind": "video",
+  "title_en": "Instrumental conditioning",
+  "title_vi": "Điều kiện hóa công cụ / tạo tác — Thorndike & Skinner (Skinner)",
+  "summary_vi": "Bài giảng trình bày hành trình từ Hộp câu đố của Edward Thorndike (Định luật Hiệu quả) tới Lồng Skinner, ma trận 2×2 Củng cố/Trừng phạt, kỹ thuật Định hình hành vi (Shaping) và Hiệu ứng củng cố gián đoạn.",
+  "key_takeaways_vi": [
+    "Khác với điều kiện hóa cổ điển (phản xạ thụ động), điều kiện hóa công cụ/tạo tác nghiên cứu hành vi tự chủ được điều chỉnh bởi hệ quả thưởng hoặc phạt ngay sau hành vi.",
+    "Đừng nhầm chữ 'Tích cực / Tiêu cực' với 'Tốt / Xấu': Tích cực (+) là THÊM một kích thích vào; Tiêu cực (−) là GỠ BỎ một kích thích. Củng cố luôn LÀM TĂNG hành vi, còn Trừng phạt luôn LÀM GIẢM hành vi.",
+    "Hiệu ứng củng cố gián đoạn (chỉ thưởng ngẫu nhiên hoặc không đều) tạo ra những hành vi cực kỳ bền bỉ và khó dập tắt nhất — điển hình là cơ chế cuốn hút của máy đánh bạc."
+  ],
+  "drive_file_id": "19hGN6kWI62k0ucCpHmRFQGXT7ddFDTKd",
+  "drive_video_url": "https://drive.google.com/file/d/19hGN6kWI62k0ucCpHmRFQGXT7ddFDTKd/view",
+  "audio_vi_path": "media/m2-instrumental-conditioning.vi.mp3",
+  "subtitle_en_vtt": null,
+  "subtitle_vi_vtt": null,
+  "illustrations": [
+    {
+      "src": "assets/m2-skinner-instrumental-conditioning-vi.png",
+      "caption_vi": "Hộp câu đố Thorndike, Lồng Skinner (Shaping) và ma trận 2×2 phân biệt Củng cố vs. Trừng phạt (Tích cực / Tiêu cực).",
+      "alt_vi": "Ma trận 2x2 Điều kiện hóa công cụ tạo tác của Thorndike và Skinner bằng tiếng Việt"
+    }
+  ],
+  "sections": [
+    {
+      "heading_en": "1. Thorndike's Puzzle Box & Law of Effect",
+      "heading_vi": "1. Hộp câu đố Thorndike & Định luật Hiệu quả",
+      "paragraphs": [
+        {
+          "en": "Edward Thorndike observed cats escaping puzzle boxes through trial and error, formulating the Law of Effect: behaviors followed by satisfying outcomes become strengthened, while those followed by discomfort weaken.",
+          "vi": "Trước Skinner, Edward Thorndike đã đặt những chú mèo đói vào chiếc \"hộp câu đố\" (puzzle box) có đĩa cá đặt bên ngoài. Ban đầu mèo cào cấu ngẫu nhiên cho tới khi tình cờ chạm đúng chốt mở cửa. Qua nhiều lần thử sai, thời gian thoát ra rút ngắn rõ rệt. Từ đó Thorndike phát biểu Định luật Hiệu quả (Law of Effect): hành vi nào dẫn tới kết quả hài lòng sẽ được \"đóng dấu\" và lặp lại, còn hành vi dẫn tới kết quả khó chịu sẽ suy yếu dần."
+        }
+      ]
+    },
+    {
+      "heading_en": "2. Skinner Box & the 2×2 Matrix",
+      "heading_vi": "2. Lồng Skinner & Ma trận 2×2 Củng cố / Trừng phạt",
+      "paragraphs": [
+        {
+          "en": "B.F. Skinner systematized operant conditioning using Skinner boxes and introduced the four consequences: positive reinforcement, negative reinforcement, positive punishment, and negative punishment.",
+          "vi": "B.F. Skinner hoàn thiện phương pháp này với \"Lồng Skinner\" tự động ghi lại số lần chuột nhấn cần gạt hoặc bồ câu mổ nút. Bốn loại hệ quả hành vi thường gây nhầm lẫn nhất trong bài thi được phân biệt chuẩn xác như sau:\n• Củng cố tích cực (+, tăng): Thêm phần thưởng (điểm cộng, lời khen, tiền) để tăng hành vi.\n• Củng cố tiêu cực (−, tăng): Gỡ bỏ điều khó chịu (tắt tiếng chuông báo thắt dây an toàn, hết bị cằn nhằn) để tăng hành vi.\n• Trừng phạt tích cực (+, giảm): Thêm chế tài khó chịu (phạt tiền, phê bình) để giảm hành vi.\n• Trừng phạt tiêu cực (−, giảm): Tước bỏ đặc quyền dễ chịu (thu điện thoại, cấm ra chơi) để giảm hành vi."
+        }
+      ]
+    },
+    {
+      "heading_en": "3. Shaping & Partial Reinforcement Schedules",
+      "heading_vi": "3. Định hình hành vi (Shaping) & Củng cố gián đoạn",
+      "paragraphs": [
+        {
+          "en": "Shaping rewards successive approximations to build complex behaviors step by step, while intermittent (variable-ratio) reinforcement produces remarkably persistent, extinction-resistant habits like gambling.",
+          "vi": "Để dạy động vật thực hiện chuỗi hành vi phức tạp vốn chẳng bao giờ xuất hiện ngẫu nhiên, Skinner dùng kỹ thuật Định hình hành vi (Shaping): chia nhỏ mục tiêu và thưởng dần cho từng bước tiến sát mục tiêu nhất. Đồng thời, các lịch trình củng cố cho thấy một nghịch lý hấp dẫn — Hiệu ứng củng cố gián đoạn (Partial Reinforcement Effect): nếu cứ mỗi lần làm đúng đều được thưởng, hành vi sẽ tắt rất nhanh khi ngừng thưởng; ngược lại, khi phần thưởng xuất hiện bất định (như máy đánh bạc hoặc tỷ lệ ngẫu nhiên biến thiên), hành vi lại trở nên cực kỳ dai dẳng và khó từ bỏ."
+        }
+      ]
+    }
+  ],
+  "study_guide": null,
+  "glossary_ids": [
+    "operant-conditioning",
+    "law-of-effect",
+    "positive-reinforcement",
+    "negative-reinforcement",
+    "punishment-operant",
+    "shaping",
+    "partial-reinforcement-effect"
+  ],
+  "updated_at": "2026-12-28T10:30:00Z"
+}

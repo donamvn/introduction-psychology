@@ -1,0 +1,68 @@
+{
+  "id": "m2-scientific-assessment-of-skinner",
+  "slug": "m2-scientific-assessment-of-skinner",
+  "module_id": "m2",
+  "kind": "video",
+  "title_en": "Scientific assessment of Skinner",
+  "title_vi": "Đánh giá khoa học về B.F. Skinner & Chủ nghĩa hành vi (Skinner)",
+  "summary_vi": "Bài giảng khép lại phần Skinner của GS. Paul Bloom với cái nhìn cân bằng: tôn vinh những đóng góp thực nghiệm bền vững, đồng thời phân tích 3 bằng chứng làm lung lay chủ nghĩa hành vi cực đoan — học tập ngầm (Tolman), giới hạn sinh học (Garcia) và cuộc phản biện ngôn ngữ của Noam Chomsky (1959).",
+  "key_takeaways_vi": [
+    "Chủ nghĩa hành vi để lại di sản thực tiễn đồ sộ: chuẩn hóa phương pháp thực nghiệm khách quan, liệu pháp hành vi ứng dụng (ABA), huấn luyện kỹ năng và quản trị hành vi giáo dục.",
+    "Tuy nhiên, giả định 'tâm trí là tờ giấy trắng' đã bị bác bỏ bởi thí nghiệm bản đồ nhận thức / học tập ngầm của Edward Tolman và hiện tượng chuẩn bị sinh học – chán ghét mùi vị của John Garcia.",
+    "Bài phê bình năm 1959 của Noam Chomsky về cuốn Verbal Behavior cho thấy trẻ em tạo ra vô hạn câu nói mới không cần củng cố từng câu — góp phần mở màn cho Cách mạng Nhận thức."
+  ],
+  "drive_file_id": "1CncFgwr5SXLdMqb_vMlg4nLanogU40U0",
+  "drive_video_url": "https://drive.google.com/file/d/1CncFgwr5SXLdMqb_vMlg4nLanogU40U0/view",
+  "audio_vi_path": "media/m2-scientific-assessment-of-skinner.vi.mp3",
+  "subtitle_en_vtt": null,
+  "subtitle_vi_vtt": null,
+  "illustrations": [
+    {
+      "src": "assets/m2-skinner-chomsky-critique-vi.png",
+      "caption_vi": "Ba giới hạn cốt lõi của chủ nghĩa hành vi cực đoan (Chomsky, Tolman, Garcia) và những đóng góp thực nghiệm bền vững.",
+      "alt_vi": "Sơ đồ đánh giá khoa học về Skinner và phê phán của Chomsky bằng tiếng Việt"
+    }
+  ],
+  "sections": [
+    {
+      "heading_en": "1. Enduring Achievements of Behaviorism",
+      "heading_vi": "1. Những đóng góp thực nghiệm bền vững",
+      "paragraphs": [
+        {
+          "en": "Skinner transformed psychology into a rigorous laboratory science and sparked effective applied interventions in education, animal training, habit change, and Applied Behavior Analysis (ABA).",
+          "vi": "Dù bị chỉ trích gay gắt ở nửa sau thế kỷ XX, công lao của Skinner là không thể phủ nhận. Ông đẩy tiêu chuẩn thực nghiệm của tâm lý học lên tầm cao mới với các phép đo chính xác, lặp lại được và loại bỏ suy diễn cảm tính. Những ứng dụng thực tế từ nguyên lý củng cố vẫn tỏa sáng tới hôm nay: trị liệu hành vi nhận thức, Phân tích Hành vi Ứng dụng (ABA) hỗ trợ trẻ tự kỷ, huấn luyện động vật nghiệp vụ và thiết kế động lực học tập."
+        }
+      ]
+    },
+    {
+      "heading_en": "2. Latent Learning & Biological Constraints",
+      "heading_vi": "2. Học tập ngầm (Tolman) & Giới hạn sinh học (Garcia)",
+      "paragraphs": [
+        {
+          "en": "Edward Tolman showed rats build internal cognitive maps without reinforcement (latent learning), while John Garcia demonstrated evolutionary preparedness — animals rapidly link taste, not lights or tones, to nausea.",
+          "vi": "Hai phát hiện trong phòng thí nghiệm đã trực tiếp phá vỡ tuyên bố rằng mọi hành vi đều chỉ do lịch sử thưởng – phạt thuần túy:\n• Học tập ngầm (Latent Learning — Edward Tolman): Những chú chuột chạy tự do trong mê cung suốt nhiều ngày không hề được thưởng thức ăn vẫn âm thầm xây dựng \"bản đồ nhận thức\" bên trong não. Ngay khi có thức ăn ở đích, chúng chạy thẳng tới đó nhanh không kém nhóm đã được thưởng từ đầu.\n• Giới hạn sinh học & Chuẩn bị tiến hóa (John Garcia): Sinh vật KHÔNG dễ gắn mọi cặp kích thích như nhau. Chuột (và người) chỉ cần một lần buồn nôn là ghét cay ghét đắng mùi vị món ăn đó, nhưng rất khó học gắn cơn đau dạ dày với ánh đèn hay âm thanh — vì lịch sử tiến hóa đã lập trình sẵn cấu trúc não bộ."
+        }
+      ]
+    },
+    {
+      "heading_en": "3. Noam Chomsky (1959) & the Cognitive Revolution",
+      "heading_vi": "3. Phê phán của Noam Chomsky (1959) & Cách mạng Nhận thức",
+      "paragraphs": [
+        {
+          "en": "In a landmark 1959 review of Skinner's Verbal Behavior, Noam Chomsky argued that humans generate and understand limitless novel sentences — impossible to explain through imitation and reinforcement alone, ushering in cognitive science.",
+          "vi": "Đòn giáng mạnh nhất vào chủ nghĩa hành vi cực đoan đến từ nhà ngôn ngữ học Noam Chomsky khi ông viết bài bình luận chấn động năm 1959 về cuốn Verbal Behavior của Skinner. Chomsky chỉ ra rằng hầu hết những câu bạn nói và hiểu mỗi ngày (như chính câu tiếng Việt này) là hoàn toàn mới lạ, chưa từng được thưởng hay bắt chước nguyên xi trước đó. Trẻ em nhanh chóng nắm bắt cấu trúc ngữ pháp sáng tạo vô hạn — đòi hỏi tâm lý học phải mở lại \"hộp đen tâm trí\" để nghiên cứu biểu tượng nội tại, trí nhớ và bộ xử lý nhận thức."
+        }
+      ]
+    }
+  ],
+  "study_guide": null,
+  "glossary_ids": [
+    "behaviorism",
+    "cognitive-psychology",
+    "preparedness",
+    "taste-aversion-learning",
+    "universal-grammar",
+    "observational-learning"
+  ],
+  "updated_at": "2026-12-28T10:30:00Z"
+}

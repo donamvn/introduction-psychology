@@ -1,6 +1,6 @@
 {
   "course": "Introduction to Psychology (Yale)",
-  "count": 197,
+  "count": 218,
   "terms": [
     {
       "id": "dualism",
@@ -1971,6 +1971,216 @@
       "definition_vi": "Quan điểm cho rằng một hiện tượng tâm lý có thể được giải thích đồng thời và bổ trợ nhau ở nhiều cấp độ: Sinh học, Nhận thức, Hành vi và Xã hội / Văn hóa.",
       "example_vi": "Hiện tượng học nhồi nhét có thể xét ở hoạt động não (sinh học), trí nhớ (nhận thức), giờ học (hành vi) và ảnh hưởng bạn bè (xã hội).",
       "order": 197
+    },
+    {
+      "id": "unconditioned-response",
+      "term_en": "Unconditioned Response (UR)",
+      "term_vi": "Phản ứng không điều kiện (UR)",
+      "module": "m2",
+      "category": "Học tập & Hành vi",
+      "definition_vi": "Trong điều kiện hóa cổ điển, đây là phản xạ tự nhiên, bẩm sinh được kích thích không điều kiện (US) khơi gợi trước khi trải qua bất kỳ quá trình huấn luyện hay ghép đôi nào.",
+      "example_vi": "Tiết nước bọt tự nhiên khi ngửi/ăn thức ăn, hoặc giật mình trước tiếng nổ bất ngờ.",
+      "order": 198
+    },
+    {
+      "id": "law-of-effect",
+      "term_en": "Law of Effect",
+      "term_vi": "Định luật Hiệu quả (Thorndike)",
+      "module": "m2",
+      "category": "Học tập & Hành vi",
+      "definition_vi": "Nguyên lý do Edward Thorndike đề xuất khẳng định rằng những hành vi dẫn đến hệ quả dễ chịu/hài lòng sẽ được củng cố và dễ lặp lại, còn hành vi dẫn đến hệ quả khó chịu sẽ suy yếu.",
+      "example_vi": "Mèo trong hộp câu đố nhanh chóng học cách kéo đúng chốt cửa vì thao tác đó giúp thoát ra ăn cá.",
+      "order": 199
+    },
+    {
+      "id": "punishment-operant",
+      "term_en": "Punishment (Operant)",
+      "term_vi": "Trừng phạt (trong Điều kiện hóa tạo tác)",
+      "module": "m2",
+      "category": "Học tập & Hành vi",
+      "definition_vi": "Hệ quả làm GIẢM xác suất lặp lại của một hành vi tự chủ: trừng phạt tích cực là thêm kích thích khó chịu, còn trừng phạt tiêu cực là lấy đi phần thưởng hoặc đặc quyền dễ chịu.",
+      "example_vi": "Phạt tiền khi vượt đèn đỏ (tích cực) hoặc tạm thu điện thoại khi con thức khuya (tiêu cực).",
+      "order": 200
+    },
+    {
+      "id": "partial-reinforcement-effect",
+      "term_en": "Partial Reinforcement Effect",
+      "term_vi": "Hiệu ứng củng cố gián đoạn",
+      "module": "m2",
+      "category": "Học tập & Hành vi",
+      "definition_vi": "Hiện tượng các hành vi chỉ được thưởng không đều đặn (gián đoạn/ngẫu nhiên) lại bền bỉ và khó dập tắt hơn nhiều so với hành vi được thưởng liên tục ở mọi lần thực hiện.",
+      "example_vi": "Máy đánh bạc hay nút kéo làm mới bảng tin tạo phần thưởng bất định khiến người dùng khó dừng lại.",
+      "order": 201
+    },
+    {
+      "id": "extinction-learning",
+      "term_en": "Extinction",
+      "term_vi": "Sự dập tắt phản ứng đã học",
+      "module": "m2",
+      "category": "Học tập & Hành vi",
+      "definition_vi": "Sự suy giảm dần phản ứng đã học khi CS xuất hiện lặp lại mà không còn US (cổ điển) hoặc khi hành vi không còn được củng cố (tạo tác); thực chất là ức chế theo bối cảnh chứ không xóa sạch trí nhớ gốc.",
+      "example_vi": "Liệu pháp phơi nhiễm giúp người sợ nhện tiếp xúc an toàn nhiều lần cho tới khi phản xạ sợ giảm hẳn.",
+      "order": 202
+    },
+    {
+      "id": "spontaneous-recovery",
+      "term_en": "Spontaneous Recovery",
+      "term_vi": "Sự phục hồi tự phát",
+      "module": "m2",
+      "category": "Học tập & Hành vi",
+      "definition_vi": "Hiện tượng phản ứng đã bị dập tắt bất ngờ quay trở lại sau một khoảng thời gian nghỉ không tiếp xúc với kích thích có điều kiện (CS), chứng tỏ ký ức học tập ban đầu chưa hề bị xóa bỏ hoàn toàn.",
+      "example_vi": "Sau nhiều tháng không còn sợ âm thanh còi báo động, nghe lại bất chợt vẫn có thể gợi cảm giác hồi hộp.",
+      "order": 203
+    },
+    {
+      "id": "renewal-effect",
+      "term_en": "Renewal Effect",
+      "term_vi": "Hiệu ứng tái phát theo bối cảnh",
+      "module": "m2",
+      "category": "Học tập & Hành vi",
+      "definition_vi": "Sự tái xuất hiện của phản ứng đã bị dập tắt khi cá nhân chuyển sang một bối cảnh môi trường mới khác với nơi diễn ra quá trình dập tắt (đặc biệt khi quay lại bối cảnh học ban đầu).",
+      "example_vi": "Hết sợ trong phòng trị liệu nhưng nỗi lo âu có thể bùng lại khi bước vào một tòa nhà xa lạ.",
+      "order": 204
+    },
+    {
+      "id": "blocking-effect",
+      "term_en": "Blocking",
+      "term_vi": "Hiệu ứng chặn (Kamin)",
+      "module": "m2",
+      "category": "Học tập & Hành vi",
+      "definition_vi": "Phát hiện của Leon Kamin (1969) cho thấy không có sự điều kiện hóa mới với kích thích B nếu B chỉ được ghép đôi cùng kích thích A vốn đã dự báo chắc chắn US — chứng minh học tập cần yếu tố bất ngờ.",
+      "example_vi": "Đã biết tiếng chuông luôn báo bữa ăn thì khi thêm bóng đèn sáng cùng lúc, động vật không học ý nghĩa của đèn.",
+      "order": 205
+    },
+    {
+      "id": "prediction-error",
+      "term_en": "Prediction Error",
+      "term_vi": "Sai số dự đoán",
+      "module": "m2",
+      "category": "Học tập & Hành vi",
+      "definition_vi": "Sự chênh lệch giữa kết quả thực tế (US) và điều mà các tín hiệu hiện có dự báo. Sai số dự đoán chính là động lực cập nhật tri thức trong điều kiện hóa liên kết (mô hình Rescorla–Wagner).",
+      "example_vi": "Siêu thị vốn dùng tem ngôi sao báo giảm giá; nếu đổi đột ngột sang thẻ cam không kèm ngôi sao, bạn mới bắt đầu học tín hiệu mới.",
+      "order": 206
+    },
+    {
+      "id": "preparedness",
+      "term_en": "Preparedness",
+      "term_vi": "Sự chuẩn bị sinh học – tiến hóa",
+      "module": "m2",
+      "category": "Học tập & Hành vi",
+      "definition_vi": "Khuynh hướng tiến hóa khiến sinh vật học một số mối liên kết nhanh và bền vững hơn nhiều so với những liên kết khác nhằm tối ưu hóa khả năng sinh tồn.",
+      "example_vi": "Con người dễ gắn nỗi sợ với rắn hay nhện hơn là hoa lá, và dễ gắn buồn nôn với mùi vị hơn là ánh đèn.",
+      "order": 207
+    },
+    {
+      "id": "taste-aversion-learning",
+      "term_en": "Taste Aversion Conditioning",
+      "term_vi": "Học tập chán ghét mùi vị",
+      "module": "m2",
+      "category": "Học tập & Hành vi",
+      "definition_vi": "Hiện tượng điều kiện hóa mạnh mẽ trong đó một mùi vị thực phẩm đi kèm với cảm giác buồn nôn/ngộ độc khiến sinh vật tránh né và ghét bỏ mùi vị đó dù chỉ sau một lần trải nghiệm.",
+      "example_vi": "Bệnh nhân hóa trị dễ phát sinh ác cảm với món ăn đã ăn ngay trước buổi truyền thuốc gây buồn nôn.",
+      "order": 208
+    },
+    {
+      "id": "fear-conditioning",
+      "term_en": "Fear Conditioning",
+      "term_vi": "Điều kiện hóa nỗi sợ",
+      "module": "m2",
+      "category": "Học tập & Hành vi",
+      "definition_vi": "Dạng điều kiện hóa cổ điển ghép đôi một tín hiệu trung tính (CS) với sự kiện khó chịu/nguy hiểm (US), khiến tín hiệu đó về sau tự động khơi dậy nỗi sợ và liên quan mật thiết tới rối loạn lo âu.",
+      "example_vi": "Người từng hoảng loạn trong không gian kín có thể sợ hãi mỗi khi chỉ nhìn thấy thang máy.",
+      "order": 209
+    },
+    {
+      "id": "conditioned-compensatory-response",
+      "term_en": "Conditioned Compensatory Response",
+      "term_vi": "Phản ứng bù trừ có điều kiện",
+      "module": "m2",
+      "category": "Học tập & Hành vi",
+      "definition_vi": "Phản ứng có điều kiện diễn ra NGƯỢC CHIỀU với tác động trực tiếp của US (nhất là dược chất) nhằm chuẩn bị giúp cơ thể cân bằng nội môi, góp phần gây dung nạp thuốc và quá liều khi đổi môi trường.",
+      "example_vi": "Trước khi dùng morphine giảm đau trong phòng quen, cơ thể tăng nhạy cảm đau để bù trừ — mất tín hiệu quen ở nơi lạ dễ gây quá liều.",
+      "order": 210
+    },
+    {
+      "id": "stimulus-control",
+      "term_en": "Stimulus Control",
+      "term_vi": "Sự kiểm soát của kích thích",
+      "module": "m2",
+      "category": "Học tập & Hành vi",
+      "definition_vi": "Tình trạng một hành vi công cụ/tạo tác được thực hiện hay kìm hãm tùy thuộc vào sự hiện diện của kích thích bối cảnh báo hiệu phía trước.",
+      "example_vi": "Tài xế chỉ rẽ trái khi thấy mũi tên xanh bật sáng và dừng lại khi đèn đỏ.",
+      "order": 211
+    },
+    {
+      "id": "discriminative-stimulus",
+      "term_en": "Discriminative Stimulus",
+      "term_vi": "Kích thích phân biệt (Tạo cơ hội)",
+      "module": "m2",
+      "category": "Học tập & Hành vi",
+      "definition_vi": "Kích thích trong điều kiện hóa tạo tác báo hiệu rằng một hành vi cụ thể sẽ được củng cố nếu thực hiện; không cưỡng ép phản xạ như CS mà 'mở ra cơ hội' (set the occasion) cho mối quan hệ R – O.",
+      "example_vi": "Tấm toan vẽ đặt trước mặt họa sĩ mở cơ hội cho việc vẽ chứ không ép buộc họa sĩ như một phản xạ.",
+      "order": 212
+    },
+    {
+      "id": "quantitative-law-of-effect",
+      "term_en": "Quantitative Law of Effect",
+      "term_vi": "Định luật Hiệu quả Định lượng (Herrnstein)",
+      "module": "m2",
+      "category": "Học tập & Hành vi",
+      "definition_vi": "Quy luật cho rằng hiệu lực củng cố của một phần thưởng đối với hành vi A phụ thuộc vào lượng phần thưởng sẵn có từ tất cả các hành vi thay thế khác trong môi trường.",
+      "example_vi": "Rượu hay chất gây nghiện có sức hút yếu hơn khi cuộc sống có nhiều nguồn củng cố lành mạnh như gia đình và công việc.",
+      "order": 213
+    },
+    {
+      "id": "reinforcer-devaluation-effect",
+      "term_en": "Reinforcer Devaluation Effect",
+      "term_vi": "Hiệu ứng giảm giá trị vật củng cố",
+      "module": "m2",
+      "category": "Học tập & Hành vi",
+      "definition_vi": "Phát hiện thực nghiệm cho thấy động vật chủ động ngừng thực hiện hành vi vốn mang lại phần thưởng khi phần thưởng đó bị làm cho mất giá trị riêng rẽ (vd: ghép với buồn nôn), chứng tỏ hành vi dựa trên nhận thức về kết quả.",
+      "example_vi": "Chuột ngừng nhấn cần gạt từng cho nước đường ngay khi nước đường riêng lẻ được ghép với cơn buồn nôn.",
+      "order": 214
+    },
+    {
+      "id": "goal-directed-vs-habit",
+      "term_en": "Goal-Directed Behavior vs. Habit",
+      "term_vi": "Hành vi hướng đích vs. Thói quen tự động",
+      "module": "m2",
+      "category": "Học tập & Hành vi",
+      "definition_vi": "Hành vi hướng đích chịu chi phối bởi giá trị hiện tại của mục tiêu (nhạy với giảm giá trị vật củng cố), còn thói quen tự động diễn ra máy móc theo kích thích S – R sau thời gian dài lặp lại.",
+      "example_vi": "Lúc mới học nấu cà phê bạn để ý từng bước (hướng đích); sau nhiều năm tay tự thao tác không cần suy nghĩ (thói quen).",
+      "order": 215
+    },
+    {
+      "id": "observational-learning",
+      "term_en": "Observational Learning",
+      "term_vi": "Học tập qua quan sát",
+      "module": "m2",
+      "category": "Học tập xã hội",
+      "definition_vi": "Hình thức học tập hành vi mới bằng cách quan sát hành động và hệ quả của người khác mà không nhất thiết phải trải qua củng cố trực tiếp.",
+      "example_vi": "Đứa trẻ học luật chơi cờ hoặc cách xếp khăn ăn trên bàn nhờ chăm chú nhìn người lớn làm mẫu.",
+      "order": 216
+    },
+    {
+      "id": "social-learning-theory",
+      "term_en": "Social Learning Theory & Social Models",
+      "term_vi": "Thuyết Học tập Xã hội & Hình mẫu xã hội",
+      "module": "m2",
+      "category": "Học tập xã hội",
+      "definition_vi": "Học thuyết của Albert Bandura khẳng định con người tiếp thu hành vi qua việc quan sát các 'hình mẫu xã hội' (người có uy tín/kinh nghiệm) gồm 4 bước: Chú ý, Ghi nhớ, Khởi phát và Động lực.",
+      "example_vi": "Trong thí nghiệm búp bê Bobo (1961), trẻ em bắt chước hành vi hung hăng từ người lớn làm mẫu.",
+      "order": 217
+    },
+    {
+      "id": "vicarious-reinforcement",
+      "term_en": "Vicarious Reinforcement",
+      "term_vi": "Củng cố gián tiếp (qua quan sát)",
+      "module": "m2",
+      "category": "Học tập xã hội",
+      "definition_vi": "Quá trình điều chỉnh xu hướng hành vi của người quan sát dựa trên việc chứng kiến hình mẫu xã hội được thưởng hay bị phạt, dù bản thân không chịu hệ quả trực tiếp.",
+      "example_vi": "Bạn luôn nộp bài đúng hạn sau khi chứng kiến người nộp trễ trong lớp bị trừ điểm nặng.",
+      "order": 218
     }
   ]
 }

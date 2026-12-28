@@ -9,7 +9,7 @@
   "drive_folder_url": "https://drive.google.com/drive/folders/1xj1rTOFhr6S7RqlgFEDJ4yfSQ8lsvSy6",
   "default_voice_id": "SdmGnkViMeeyj8437zXa",
   "default_voice_name": "Nam - Deep, Calm & Versatile Vietnamese",
-  "updated_at": "2026-12-28T03:20:00Z",
+  "updated_at": "2026-12-28T03:35:00Z",
   "modules": [
     {
       "id": "m1",
@@ -184,15 +184,70 @@
           "drive_file_id": null
         },
         {
-          "id": "m2-freud",
-          "slug": "m2-freud",
+          "id": "m2-sigmund-freud",
+          "slug": "m2-sigmund-freud",
           "kind": "video",
-          "title_en": "Sigmund Freud & The Unconscious Mind",
-          "title_vi": "Sigmund Freud & Tâm trí vô thức",
-          "duration": "22 phút",
-          "status": "planned",
-          "lesson_file": null,
-          "drive_file_id": null
+          "title_en": "Sigmund Freud",
+          "title_vi": "Sigmund Freud (Freud)",
+          "duration": "3 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m2-sigmund-freud.json",
+          "drive_file_id": "1hk9_GdS9xptW7SKgXb18wC92y2Qotvvv"
+        },
+        {
+          "id": "m2-psychodynamic-approach",
+          "slug": "m2-psychodynamic-approach",
+          "kind": "video",
+          "title_en": "The psychodynamic approach",
+          "title_vi": "Cách tiếp cận Tâm động học — Id, Ego, Superego (Freud)",
+          "duration": "10 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m2-psychodynamic-approach.json",
+          "drive_file_id": "1rffgy3u7P-Ya5wluX6KYdQ0X2_j_AtVm"
+        },
+        {
+          "id": "m2-freud-stages-of-development",
+          "slug": "m2-freud-stages-of-development",
+          "kind": "video",
+          "title_en": "Stages of development",
+          "title_vi": "Các giai đoạn phát triển tâm tính dục (Freud)",
+          "duration": "6 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m2-freud-stages-of-development.json",
+          "drive_file_id": "1I4ul2ZAbWUk3_NAlI9oy4WVLpenUrWUf"
+        },
+        {
+          "id": "m2-defense-mechanisms",
+          "slug": "m2-defense-mechanisms",
+          "kind": "video",
+          "title_en": "Defense mechanisms",
+          "title_vi": "Các cơ chế phòng vệ tâm lý (Freud)",
+          "duration": "7 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m2-defense-mechanisms.json",
+          "drive_file_id": "17osLwuTdU6BFXy0JIdUOwiFwtUEadMpi"
+        },
+        {
+          "id": "m2-scientific-assessment-of-freud",
+          "slug": "m2-scientific-assessment-of-freud",
+          "kind": "video",
+          "title_en": "Scientific assessment of Freud",
+          "title_vi": "Đánh giá khoa học về học thuyết Freud (Freud)",
+          "duration": "8 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m2-scientific-assessment-of-freud.json",
+          "drive_file_id": "1uyv5ImGrued7tnSTFKvMCMIIj5HpCyzQ"
+        },
+        {
+          "id": "m2-taking-freud-seriously",
+          "slug": "m2-taking-freud-seriously",
+          "kind": "video",
+          "title_en": "Taking Freud seriously",
+          "title_vi": "Nhìn nhận nghiêm túc di sản của Freud (Freud)",
+          "duration": "4 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m2-taking-freud-seriously.json",
+          "drive_file_id": "1GTudg_vxlmWuWP-AJz3kcO4TGx5GPWdI"
         },
         {
           "id": "m2-skinner",

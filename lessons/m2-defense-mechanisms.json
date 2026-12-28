@@ -1,0 +1,67 @@
+{
+  "id": "m2-defense-mechanisms",
+  "slug": "m2-defense-mechanisms",
+  "module_id": "m2",
+  "kind": "video",
+  "title_en": "Defense mechanisms",
+  "title_vi": "Các cơ chế phòng vệ tâm lý (Freud)",
+  "summary_vi": "Bài giảng giới thiệu các chiến lược vô thức giúp Cái Tôi (Ego) tự bảo vệ trước lo âu và xung đột nội tâm — gồm dồn nén, phóng chiếu, dịch chuyển, hợp lý hóa, thoái lui và thăng hoa — một trong những khái niệm trực quan và bền bỉ nhất từ di sản của Freud.",
+  "key_takeaways_vi": [
+    "Cơ chế phòng vệ (Defense Mechanisms) vận hành hoàn toàn ở tầng vô thức nhằm bóp méo hoặc làm dịu thực tại gây đe dọa, giúp giảm lo âu cho Cái Tôi (Ego).",
+    "6 cơ chế kinh điển: Dồn nén (Repression), Phóng chiếu (Projection), Dịch chuyển (Displacement), Hợp lý hóa (Rationalization), Thoái lui (Regression) và Thăng hoa (Sublimation).",
+    "Trong số đó, Thăng hoa (Sublimation) được xem là cơ chế lành mạnh và hữu ích nhất cho xã hội (chuyển xung động khó chịu thành nghệ thuật, thể thao, sáng tạo)."
+  ],
+  "drive_file_id": "17osLwuTdU6BFXy0JIdUOwiFwtUEadMpi",
+  "drive_video_url": "https://drive.google.com/file/d/17osLwuTdU6BFXy0JIdUOwiFwtUEadMpi/view",
+  "audio_vi_path": "media/m2-defense-mechanisms.vi.mp3",
+  "subtitle_en_vtt": null,
+  "subtitle_vi_vtt": null,
+  "illustrations": [
+    {
+      "src": "assets/m2-freud-defense-mechanisms-vi.png",
+      "caption_vi": "Sơ đồ 6 cơ chế phòng vệ tâm lý kinh điển giúp Cái Tôi (Ego) giảm lo âu.",
+      "alt_vi": "Sơ đồ 6 cơ chế phòng vệ tâm lý của Freud bằng tiếng Việt"
+    }
+  ],
+  "sections": [
+    {
+      "heading_en": "1. Why the Ego Uses Defense Mechanisms",
+      "heading_vi": "1. Vì sao Cái Tôi kích hoạt cơ chế phòng vệ?",
+      "paragraphs": [
+        {
+          "en": "Rather than consciously choosing excuses, the Ego automatically deploys defense mechanisms whenever unacceptable urges, guilt, or painful memories trigger severe anxiety.",
+          "vi": "Cơ chế phòng vệ không phải là những lời nói dối có chủ đích; chúng vận hành hoàn toàn vô thức và tự động khi Cái Tôi (Ego) đối mặt với nỗi lo âu quá tải trước xung động bị cấm đoán, cảm giác tội lỗi hay ký ức gây tổn thương."
+        }
+      ]
+    },
+    {
+      "heading_en": "2. Six Classic Mechanisms Explained",
+      "heading_vi": "2. Sáu cơ chế phòng vệ kinh điển",
+      "paragraphs": [
+        {
+          "en": "Repression pushes threats out of awareness; projection attributes our flaws to others; displacement redirects anger to safer targets; rationalization invents logical excuses; regression reverts to childish behavior; sublimation channels impulses into constructive achievement.",
+          "vi": "• Dồn nén (Repression): Cơ chế nền tảng — đẩy ký ức hoặc xung động đau buồn xuống sâu vô thức.\n• Phóng chiếu (Projection): Gán những suy nghĩ, khuyết điểm hoặc cảm xúc khó chấp nhận của chính mình sang cho người khác (vd. người hay ganh tỵ lại nghĩ ai cũng ganh tỵ với mình).\n• Dịch chuyển (Displacement): Trút cơn giận hoặc bực bội từ đối tượng mạnh/nguy hiểm (như sếp) sang đối tượng yếu hơn (như người nhà hoặc đồ vật).\n• Hợp lý hóa (Rationalization): Tự nghĩ ra lý do nghe rất hợp lý để bào chữa cho thất bại hay hành vi sai trái.\n• Thoái lui (Regression): Quay về các hành vi trẻ con (hờn dỗi, khóc lóc, bám víu) khi gặp căng thẳng lớn.\n• Thăng hoa (Sublimation): Chuyển hóa năng lượng xung động mạnh thành hoạt động có ích và được xã hội đánh giá cao như thể thao, âm nhạc, nghiên cứu khoa học hay hội họa."
+        }
+      ]
+    },
+    {
+      "heading_en": "3. Connection to Everyday Life",
+      "heading_vi": "3. Liên hệ trong tâm lý học hiện đại",
+      "paragraphs": [
+        {
+          "en": "Contemporary social and cognitive psychology recognizes self-protective biases closely echoing Freud's defense mechanisms, especially rationalization and projection.",
+          "vi": "Dù khoa học hiện đại ít dùng đúng khung thuật ngữ phân tâm học cổ điển, rất nhiều thiên kiến tự bảo vệ cái tôi (như tự biện minh, đổ lỗi hay thiên vị bản thân) được tâm lý học xã hội thực nghiệm xác nhận vẫn phản ánh tinh thần sắc bén của những cơ chế phòng vệ mà Freud và con gái Anna Freud đã mô tả."
+        }
+      ]
+    }
+  ],
+  "study_guide": null,
+  "glossary_ids": [
+    "defense-mechanisms",
+    "repression",
+    "ego",
+    "unconscious",
+    "psychodynamic-theory"
+  ],
+  "updated_at": "2026-12-28T03:35:00Z"
+}

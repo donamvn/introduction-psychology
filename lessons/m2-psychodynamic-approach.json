@@ -1,0 +1,69 @@
+{
+  "id": "m2-psychodynamic-approach",
+  "slug": "m2-psychodynamic-approach",
+  "module_id": "m2",
+  "kind": "video",
+  "title_en": "The psychodynamic approach",
+  "title_vi": "Cách tiếp cận Tâm động học — Id, Ego, Superego (Freud)",
+  "summary_vi": "Bài giảng giải thích sâu cấu trúc tâm trí theo mô hình tảng băng trôi (ý thức, tiền ý thức, vô thức) và bộ ba thực thể nhân cách luôn xung đột trong lý thuyết tâm động học của Freud: Cái Ấy (Id), Cái Tôi (Ego) và Cái Siêu tôi (Superego).",
+  "key_takeaways_vi": [
+    "Mô hình tảng băng trôi mô tả ý thức chỉ là phần nổi nhỏ bé; phía dưới là tiền ý thức (ký ức dễ gợi lại) và khối vô thức khổng lồ chứa ham muốn, nỗi sợ và ký ức bị dồn nén.",
+    "Cái Ấy (Id) vận hành theo nguyên lý khoái cảm — đòi hỏi thỏa mãn bản năng ngay lập tức và hoàn toàn phi logic.",
+    "Cái Siêu tôi (Superego) đại diện cho lương tâm và chuẩn mực đạo đức đã nội tâm hóa từ gia đình và xã hội.",
+    "Cái Tôi (Ego) vận hành theo nguyên lý thực tế, đóng vai trò 'trọng tài' cân bằng giữa đòi hỏi bốc đồng của Id, quy tắc khắt khe của Superego và hoàn cảnh thực tế."
+  ],
+  "drive_file_id": "1rffgy3u7P-Ya5wluX6KYdQ0X2_j_AtVm",
+  "drive_video_url": "https://drive.google.com/file/d/1rffgy3u7P-Ya5wluX6KYdQ0X2_j_AtVm/view",
+  "audio_vi_path": "media/m2-psychodynamic-approach.vi.mp3",
+  "subtitle_en_vtt": null,
+  "subtitle_vi_vtt": null,
+  "illustrations": [
+    {
+      "src": "assets/m2-freud-id-ego-superego-vi.png",
+      "caption_vi": "Mô hình tảng băng trôi (Ý thức, Tiền ý thức, Vô thức) và cấu trúc ba phần nhân cách (Id – Ego – Superego).",
+      "alt_vi": "Sơ đồ mô hình tảng băng trôi và Id Ego Superego bằng tiếng Việt"
+    }
+  ],
+  "sections": [
+    {
+      "heading_en": "1. The Iceberg Model of the Mind",
+      "heading_vi": "1. Mô hình Tảng băng trôi của tâm trí",
+      "paragraphs": [
+        {
+          "en": "Freud likened the mind to an iceberg: conscious thoughts sit above water, easily retrieved memories rest in the preconscious just beneath the surface, and a vast unconscious holds repressed desires, anxieties, and impulses.",
+          "vi": "Freud ví tâm trí như một tảng băng trôi trên đại dương. Phần chóp nhỏ nhô lên mặt nước là Ý thức (những suy nghĩ bạn đang trực tiếp nhận biết). Ngay dưới mặt nước là Tiền ý thức (những ký ức hay thông tin không nghĩ tới ngay lúc này nhưng dễ dàng gọi lại). Phần khối băng khổng lồ chìm sâu trong nước chính là Vô thức (Unconscious) — nơi ẩn chứa các ham muốn nguyên thủy, nỗi sợ hãi và ký ức gây đau buồn đã bị đẩy ra khỏi nhận thức."
+        }
+      ]
+    },
+    {
+      "heading_en": "2. Id, Ego, and Superego in Constant Tension",
+      "heading_vi": "2. Bộ ba nhân cách: Id, Ego và Superego",
+      "paragraphs": [
+        {
+          "en": "Personality emerges from ongoing negotiation among the Id (pleasure principle, innate drives), the Superego (internalized morality and ideal self), and the Ego (reality principle, executive mediator).",
+          "vi": "Theo lý thuyết tâm động học (psychodynamic theory), nhân cách con người gồm ba hệ thống tương tác và thường xuyên xung đột:\n• Cái Ấy (Id): Tồn tại từ khi mới sinh, hoàn toàn vô thức, hoạt động theo nguyên lý khoái cảm (đòi ăn, đòi vui, giải tỏa xung động ngay lập tức bất chấp hậu quả).\n• Cái Siêu tôi (Superego): Phát triển qua quá trình giáo dục và tiếp thu chuẩn mực xã hội; hoạt động như \"người gác cổng đạo đức\" khiến ta cảm thấy tự hào hoặc tội lỗi.\n• Cái Tôi (Ego): Phần lý trí hoạt động theo nguyên lý thực tế; phải tìm cách thỏa mãn phần nào đòi hỏi của Id theo cách an toàn, thực tế mà không làm Superego trừng phạt bằng cảm giác tội lỗi."
+        }
+      ]
+    },
+    {
+      "heading_en": "3. Anxiety as an Alarm Signal",
+      "heading_vi": "3. Lo âu như tín hiệu cảnh báo xung đột",
+      "paragraphs": [
+        {
+          "en": "When the Ego feels overwhelmed by conflicting pressures from the Id, Superego, and external reality, psychological anxiety arises — prompting unconscious defense mechanisms.",
+          "vi": "Khi Cái Tôi (Ego) bị kẹp quá mạnh giữa các đòi hỏi trái ngược của Id, Superego và thực tại khắc nghiệt bên ngoài, tâm trí phát sinh cảm giác lo âu. Để tự bảo vệ khỏi áp lực đó, Cái Tôi kích hoạt các cơ chế phòng vệ vô thức (sẽ tìm hiểu kỹ ở bài tiếp theo)."
+        }
+      ]
+    }
+  ],
+  "study_guide": null,
+  "glossary_ids": [
+    "psychodynamic-theory",
+    "unconscious",
+    "id",
+    "ego",
+    "superego",
+    "consciousness"
+  ],
+  "updated_at": "2026-12-28T03:35:00Z"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "m2-sigmund-freud",
+  "slug": "m2-sigmund-freud",
+  "module_id": "m2",
+  "kind": "video",
+  "title_en": "Sigmund Freud",
+  "title_vi": "Sigmund Freud (Freud)",
+  "summary_vi": "Bài giảng mở đầu phần Freud của GS. Paul Bloom (Đại học Yale) giới thiệu cuộc đời, bối cảnh lịch sử tại Vienna cuối thế kỷ XIX – đầu thế kỷ XX và ba trụ cột tư tưởng cách mạng của phân tâm học: tâm trí vô thức, xung đột nội tâm và dấu ấn thời thơ ấu.",
+  "key_takeaways_vi": [
+    "Sigmund Freud (1856–1939) là bác sĩ thần kinh người Áo sáng lập trường phái Phân tâm học (Psychoanalysis) và có sức ảnh hưởng sâu rộng tới cả tâm lý học lâm sàng lẫn văn hóa – nghệ thuật thế kỷ XX.",
+    "Ba luận điểm nền tảng: phần lớn đời sống tinh thần diễn ra ngoài tầm ý thức (vô thức), hành vi chịu chi phối bởi xung đột nội tâm và trải nghiệm thời thơ ấu định hình sâu sắc nhân cách trưởng thành.",
+    "Trong khóa học này, Freud được nhìn nhận khách quan ở hai mặt: nhiều giả thuyết cụ thể không đứng vững trước thực nghiệm, nhưng cách ông đặt câu hỏi về tâm trí vẫn vô cùng có giá trị."
+  ],
+  "drive_file_id": "1hk9_GdS9xptW7SKgXb18wC92y2Qotvvv",
+  "drive_video_url": "https://drive.google.com/file/d/1hk9_GdS9xptW7SKgXb18wC92y2Qotvvv/view",
+  "audio_vi_path": "media/m2-sigmund-freud.vi.mp3",
+  "subtitle_en_vtt": null,
+  "subtitle_vi_vtt": null,
+  "illustrations": [
+    {
+      "src": "assets/m2-freud-overview-vi.png",
+      "caption_vi": "Ba trụ cột tư tưởng cốt lõi của Sigmund Freud và cuộc cách mạng phân tâm học.",
+      "alt_vi": "Sơ đồ tổng quan ba trụ cột tư tưởng Sigmund Freud bằng tiếng Việt"
+    }
+  ],
+  "sections": [
+    {
+      "heading_en": "1. Who Was Sigmund Freud?",
+      "heading_vi": "1. Sigmund Freud là ai?",
+      "paragraphs": [
+        {
+          "en": "Trained as a neurologist in Vienna, Sigmund Freud shifted from biological medicine to treating 'hysteria' and psychological distress through conversation — launching psychoanalysis and the modern 'talking cure.'",
+          "vi": "Sigmund Freud (1856–1939) xuất thân là một bác sĩ chuyên khoa thần kinh tại Vienna (Áo). Khi gặp nhiều bệnh nhân có triệu chứng thể chất (như tê liệt hoặc mất tiếng) không tìm thấy tổn thương thần kinh tương ứng, ông chuyển hướng sang khám phá căn nguyên tâm lý ẩn sâu và phát triển phương pháp \"liệu pháp trò chuyện\" (talking cure), khai sinh phân tâm học."
+        }
+      ]
+    },
+    {
+      "heading_en": "2. Three Core Pillars of His Thought",
+      "heading_vi": "2. Ba trụ cột tư tưởng làm thay đổi cách nhìn về con người",
+      "paragraphs": [
+        {
+          "en": "Freud challenged the rational Enlightenment view of the mind by arguing that unconscious motives, inner conflict, and early childhood relationships silently drive everyday feelings, slips, dreams, and choices.",
+          "vi": "Freud thách thức hình ảnh con người hoàn toàn lý trí khi nhấn mạnh ba trụ cột:\n• Tâm trí vô thức (Unconscious): Phần lớn động cơ, ham muốn và ký ức nằm ngoài tầm nhận biết ý thức.\n• Xung đột nội tâm (Inner conflict): Đời sống tinh thần là cuộc giằng co liên tục giữa bản năng, thực tế và chuẩn mực đạo đức.\n• Dấu ấn thời thơ ấu: Những trải nghiệm sớm với cha mẹ ảnh hưởng bền vững tới tính cách và các mối quan hệ khi trưởng thành."
+        }
+      ]
+    },
+    {
+      "heading_en": "3. Studying Freud Critically",
+      "heading_vi": "3. Cách tiếp cận khách quan trong khóa học Yale",
+      "paragraphs": [
+        {
+          "en": "Prof. Bloom invites learners to examine Freud with balanced rigor — separating historically influential ideas from empirically testable psychological science.",
+          "vi": "Xuyên suốt loạt 6 video này, GS. Paul Bloom khuyến khích người học giữ thái độ khoa học cân bằng: hiểu rõ sức hấp dẫn và tầm ảnh hưởng lịch sử của học thuyết Freud trước khi mổ xẻ xem phần nào thực sự được bằng chứng thực nghiệm hiện đại ủng hộ hay bác bỏ."
+        }
+      ]
+    }
+  ],
+  "study_guide": null,
+  "glossary_ids": [
+    "psychodynamic-theory",
+    "unconscious",
+    "consciousness",
+    "case-study",
+    "defense-mechanisms"
+  ],
+  "updated_at": "2026-12-28T03:35:00Z"
+}

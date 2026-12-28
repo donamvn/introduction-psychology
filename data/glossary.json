@@ -1,6 +1,6 @@
 {
   "course": "Introduction to Psychology (Yale)",
-  "count": 175,
+  "count": 181,
   "terms": [
     {
       "id": "dualism",
@@ -1751,6 +1751,66 @@
       "definition_vi": "Hai kỹ thuật can thiệp không xâm lấn lên bề mặt vỏ não: TMS dùng xung từ ngắn tạo dòng điện yếu làm gián đoạn tạm thời hoạt động ('tổn thương ảo'); tDCS dùng điện cực dòng điện nhỏ (tương đương pin AA) kích thích kéo dài hơn.",
       "example_vi": "tDCS kết hợp rèn luyện nhận thức cho thấy tiềm năng hỗ trợ trí nhớ, chú ý và toán học.",
       "order": 175
+    },
+    {
+      "id": "psychodynamic-theory",
+      "term_en": "Psychodynamic Theory",
+      "term_vi": "Lý thuyết Tâm động học",
+      "module": "m2",
+      "category": "Phân tâm học (Freud)",
+      "definition_vi": "Cách tiếp cận do Sigmund Freud khởi xướng xem đời sống tâm lý là sự tương tác năng động và thường xung đột giữa các động cơ vô thức, bản năng, thực tế và chuẩn mực đạo đức.",
+      "example_vi": "Mô hình Id – Ego – Superego là trụ cột trung tâm của cách tiếp cận tâm động học.",
+      "order": 176
+    },
+    {
+      "id": "psychosexual-stages",
+      "term_en": "Psychosexual Stages",
+      "term_vi": "Các giai đoạn phát triển tâm tính dục",
+      "module": "m2",
+      "category": "Phân tâm học (Freud)",
+      "definition_vi": "5 giai đoạn phát triển nhân cách từ sơ sinh đến trưởng thành theo Freud, gắn với vùng khoái cảm thay đổi theo lứa tuổi: Miệng, Hậu môn, Dương vật (Phallic), Tiềm ẩn và Sinh dục.",
+      "example_vi": "Trẻ 1–3 tuổi bước vào giai đoạn hậu môn gắn với việc tập đi vệ sinh và kiểm soát.",
+      "order": 177
+    },
+    {
+      "id": "fixation",
+      "term_en": "Fixation",
+      "term_vi": "Cố định (Mắc kẹt giai đoạn)",
+      "module": "m2",
+      "category": "Phân tâm học (Freud)",
+      "definition_vi": "Khái niệm của Freud mô tả việc một phần năng lượng tâm lý bị 'mắc kẹt' tại một giai đoạn tâm tính dục do xung đột không được giải quyết thỏa đáng, từ đó định hình nét tính cách khi trưởng thành.",
+      "example_vi": "Theo Freud, cố định ở giai đoạn miệng có thể dẫn tới thói quen cắn móng tay hoặc ăn uống quá độ.",
+      "order": 178
+    },
+    {
+      "id": "repression",
+      "term_en": "Repression",
+      "term_vi": "Dồn nén",
+      "module": "m2",
+      "category": "Phân tâm học (Freud)",
+      "definition_vi": "Cơ chế phòng vệ nền tảng trong đó tâm trí vô thức đẩy những ký ức, suy nghĩ hoặc xung động gây đau buồn và lo âu ra khỏi vùng ý thức.",
+      "example_vi": "Quên bẵng một sự kiện xấu hổ hoặc tổn thương nhưng vẫn biểu lộ lo âu qua giấc mơ hay nói lỡ lời.",
+      "order": 179
+    },
+    {
+      "id": "falsifiability",
+      "term_en": "Falsifiability",
+      "term_vi": "Khả năng có thể kiểm chứng sai (Bác bỏ)",
+      "module": "m2",
+      "category": "Triết học khoa học",
+      "definition_vi": "Tiêu chuẩn của triết gia Karl Popper khẳng định một lý thuyết chỉ mang tính khoa học khi nó đưa ra dự đoán rõ ràng tới mức có thể thiết kế quan sát/thí nghiệm để chứng minh nó SAI nếu nó thực sự sai.",
+      "example_vi": "Thuyết tương đối Einstein đưa dự đoán bẻ cong ánh sáng cụ thể để kiểm chứng, còn phân tâm học khó bị bác bỏ.",
+      "order": 180
+    },
+    {
+      "id": "oedipus-complex",
+      "term_en": "Oedipus Complex",
+      "term_vi": "Mặc cảm Oedipus",
+      "module": "m2",
+      "category": "Phân tâm học (Freud)",
+      "definition_vi": "Giả thuyết gây tranh cãi của Freud cho rằng trong giai đoạn dương vật (3–6 tuổi), trẻ nảy sinh gắn bó cảm xúc mãnh liệt với phụ huynh khác giới và cảm giác ganh đua với phụ huynh cùng giới trước khi đồng nhất hóa.",
+      "example_vi": "Khoa học phát triển hiện đại không tìm thấy bằng chứng chứng minh mặc cảm Oedipus là quy luật phổ quát.",
+      "order": 181
     }
   ]
 }

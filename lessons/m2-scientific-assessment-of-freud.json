@@ -1,0 +1,67 @@
+{
+  "id": "m2-scientific-assessment-of-freud",
+  "slug": "m2-scientific-assessment-of-freud",
+  "module_id": "m2",
+  "kind": "video",
+  "title_en": "Scientific assessment of Freud",
+  "title_vi": "Đánh giá khoa học về học thuyết Freud (Freud)",
+  "summary_vi": "Bài giảng phân tích những phê phán khoa học sắc bén nhất đối với phân tâm học cổ điển — đặc biệt là tiêu chuẩn 'có thể kiểm chứng sai' (Falsifiability) của triết gia Karl Popper, vấn đề mẫu nghiên cứu hẹp và thiếu bằng chứng thực nghiệm độc lập.",
+  "key_takeaways_vi": [
+    "Triết gia khoa học Karl Popper chỉ ra tiêu chuẩn cốt lõi của khoa học là Khả năng có thể kiểm chứng sai (Falsifiability): lý thuyết phải nêu rõ bằng chứng nào sẽ bác bỏ nó.",
+    "Khác với thuyết tương đối của Einstein đưa dự đoán táo bạo dễ bị bác bỏ nếu sai, phân tâm học cổ điển quá linh hoạt nên mọi kết quả trái ngược đều có thể giải thích ngược lại bằng dồn nén hay cơ chế phòng vệ.",
+    "Ngoài ra, phương pháp của Freud phụ thuộc nặng vào nghiên cứu ca bệnh (case study) không đại diện và lời giải thích chủ quan của nhà trị liệu, khó tái lập độc lập."
+  ],
+  "drive_file_id": "1uyv5ImGrued7tnSTFKvMCMIIj5HpCyzQ",
+  "drive_video_url": "https://drive.google.com/file/d/1uyv5ImGrued7tnSTFKvMCMIIj5HpCyzQ/view",
+  "audio_vi_path": "media/m2-scientific-assessment-of-freud.vi.mp3",
+  "subtitle_en_vtt": null,
+  "subtitle_vi_vtt": null,
+  "illustrations": [
+    {
+      "src": "assets/m2-freud-popper-science-vi.png",
+      "caption_vi": "So sánh lý thuyết khoa học có thể kiểm chứng sai (Einstein) và phân tâm học cổ điển theo tiêu chuẩn Karl Popper.",
+      "alt_vi": "Sơ đồ tiêu chuẩn falsifiability của Karl Popper đánh giá Freud bằng tiếng Việt"
+    }
+  ],
+  "sections": [
+    {
+      "heading_en": "1. Karl Popper & the Falsifiability Test",
+      "heading_vi": "1. Karl Popper & Tiêu chuẩn 'Có thể kiểm chứng sai'",
+      "paragraphs": [
+        {
+          "en": "Philosopher Karl Popper contrasted Einstein's risky, testable predictions with psychoanalysis, noting that a theory able to rationalize any outcome after the fact cannot genuinely be proven wrong — failing falsifiability.",
+          "vi": "Triết gia khoa học Karl Popper đặt ra một câu hỏi then chốt để phân biệt khoa học thực thụ với giả thuyết suy đoán: \"Kết quả quan sát nào có thể chứng minh lý thuyết này SAI?\" Thuyết tương đối của Einstein đưa ra dự đoán chính xác về độ lệch tia sáng khi nhật thực xảy ra — nếu quan sát lệch đi, thuyết sẽ bị bác bỏ ngay lập tức. Ngược lại, trong phân tâm học cổ điển: nếu bệnh nhân đồng ý với diễn giải của bác sĩ thì lý thuyết đúng; nếu bệnh nhân kịch liệt phản đối thì bác sĩ bảo họ đang \"dồn nén\" và \"kháng cự\" — tức lý thuyết vẫn... đúng!"
+        }
+      ]
+    },
+    {
+      "heading_en": "2. Methodological Weaknesses",
+      "heading_vi": "2. Các hạn chế phương pháp luận",
+      "paragraphs": [
+        {
+          "en": "Freud drew sweeping universal claims from a small, affluent Viennese clinical sample relying on retrospective self-reports rather than controlled experiments or objective measurement.",
+          "vi": "Bên cạnh vấn đề khó bác bỏ, học thuyết Freud dựa trên:\n• Mẫu nghiên cứu rất hẹp (chủ yếu là bệnh nhân tầng lớp trung/thượng lưu ở Vienna cuối thế kỷ XIX), khó suy rộng cho toàn nhân loại.\n• Phương pháp nghiên cứu ca bệnh (case study) mang nặng tính diễn giải chủ quan, thiếu nhóm đối chứng và thiếu quy trình mù đôi.\n• Phụ thuộc vào ký ức hồi tưởng về tuổi thơ vốn rất dễ bị gợi ý hoặc sai lệch."
+        }
+      ]
+    },
+    {
+      "heading_en": "3. Why Criticism Strengthens Psychology",
+      "heading_vi": "3. Vì sao phê phán làm cho khoa học mạnh hơn?",
+      "paragraphs": [
+        {
+          "en": "Recognizing where classical psychoanalysis falls short clarifies why modern psychology insists on operational definitions, reproducible experiments, and empirical scrutiny.",
+          "vi": "Chỉ ra giới hạn của phân tâm học giúp ta hiểu rõ hơn bài học từ Module 1 về phương pháp thực nghiệm: một lý thuyết giải thích được TẤT CẢ mọi chuyện sau khi chúng đã xảy ra đôi khi lại không dự đoán chính xác được điều gì trước khi xảy ra."
+        }
+      ]
+    }
+  ],
+  "study_guide": null,
+  "glossary_ids": [
+    "falsifiability",
+    "empirical-method",
+    "case-study",
+    "repression",
+    "psychodynamic-theory"
+  ],
+  "updated_at": "2026-12-28T03:35:00Z"
+}

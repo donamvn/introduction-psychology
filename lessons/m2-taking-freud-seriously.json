@@ -1,0 +1,68 @@
+{
+  "id": "m2-taking-freud-seriously",
+  "slug": "m2-taking-freud-seriously",
+  "module_id": "m2",
+  "kind": "video",
+  "title_en": "Taking Freud seriously",
+  "title_vi": "Nhìn nhận nghiêm túc di sản của Freud (Freud)",
+  "summary_vi": "Video khép lại phần Freud bằng cái nhìn công bằng và sâu sắc của GS. Paul Bloom: gạt bỏ những suy đoán cực đoan lỗi thời nhưng ghi nhận đúng những câu hỏi lớn và trực giác sắc bén của Freud mà khoa học nhận thức và lâm sàng hiện đại vẫn kế thừa.",
+  "key_takeaways_vi": [
+    "Dù sai ở nhiều chi tiết cụ thể (giai đoạn tâm tính dục cứng nhắc, mặc cảm Oedipus), Freud đã đặt đúng một câu hỏi trung tâm: đời sống ý thức không phải toàn bộ tâm trí con người.",
+    "Khoa học nhận thức hiện đại xác nhận mạnh mẽ sự tồn tại của các tiến trình xử lý vô thức (chú ý, trí nhớ ẩn, định kiến ngầm, cảm xúc tự động).",
+    "Liệu pháp trò chuyện, tầm quan trọng của trải nghiệm thời thơ ấu và khái niệm cơ chế tự bảo vệ cái tôi vẫn là những di sản sống động trong tâm lý học đương đại."
+  ],
+  "drive_file_id": "1GTudg_vxlmWuWP-AJz3kcO4TGx5GPWdI",
+  "drive_video_url": "https://drive.google.com/file/d/1GTudg_vxlmWuWP-AJz3kcO4TGx5GPWdI/view",
+  "audio_vi_path": "media/m2-taking-freud-seriously.vi.mp3",
+  "subtitle_en_vtt": null,
+  "subtitle_vi_vtt": null,
+  "illustrations": [
+    {
+      "src": "assets/m2-freud-legacy-vi.png",
+      "caption_vi": "Tổng kết cân bằng di sản Sigmund Freud: những giả thuyết bị bác bỏ và giá trị bền vững được khoa học hiện đại kế thừa.",
+      "alt_vi": "Sơ đồ so sánh hạn chế và giá trị kế thừa của Freud bằng tiếng Việt"
+    }
+  ],
+  "sections": [
+    {
+      "heading_en": "1. What Modern Science Rejects",
+      "heading_vi": "1. Những phần đã bị khoa học hiện đại bác bỏ",
+      "paragraphs": [
+        {
+          "en": "Contemporary psychology largely sets aside rigid psychosexual stages, universal Oedipal conflict, dream symbols with fixed universal meanings, and unfalsifiable psychoanalytic assertions.",
+          "vi": "Tâm lý học khoa học hiện đại phần lớn đã gác lại các giai đoạn tâm tính dục cứng nhắc, giả thuyết mặc cảm Oedipus phổ quát, cách giải mã biểu tượng giấc mơ cố định và những nhận định khó thể kiểm chứng sai trong phân tâm học cổ điển."
+        }
+      ]
+    },
+    {
+      "heading_en": "2. What Modern Science Endorses",
+      "heading_vi": "2. Những giá trị bền vững được khoa học hiện đại kế thừa",
+      "paragraphs": [
+        {
+          "en": "Yet Freud's overarching insight endures: vast unconscious processing shapes perception, judgment, and emotion; early attachments matter deeply; and structured talk therapy genuinely helps many patients.",
+          "vi": "Dẫu vậy, tầm vóc thực sự của Freud nằm ở những ý tưởng lớn đã được chứng minh theo cách mới:\n• Vô thức nhận thức & cảm xúc: Rất nhiều tiến trình xử lý thông tin, phản xạ cảm xúc và thiên kiến ẩn diễn ra hoàn toàn ngoài tầm nhận biết của ý thức.\n• Tầm ảnh hưởng của thời thơ ấu: Chất lượng chăm sóc và sự gắn bó đầu đời tác động bền vững tới phát triển cảm xúc và quan hệ xã hội.\n• Liệu pháp trò chuyện & Cơ chế tự vệ: Việc lắng nghe, đối thoại có cấu trúc thực sự giúp cải thiện sức khỏe tinh thần."
+        }
+      ]
+    },
+    {
+      "heading_en": "3. Bridge to Behaviorism (Skinner & Pavlov)",
+      "heading_vi": "3. Bước chuyển tiếp sang Chủ nghĩa hành vi",
+      "paragraphs": [
+        {
+          "en": "In sharp reaction to Freud's invisible unconscious world, early 20th-century behaviorists swung to the opposite extreme — demanding psychology study only observable behavior and measurable learning.",
+          "vi": "Chính sự phản ứng mạnh mẽ trước thế giới vô thức khó kiểm chứng của Freud đã thúc đẩy con lắc lịch sử văng sang cực đối lập ở phần tiếp theo của Module 2: Chủ nghĩa hành vi (Ivan Pavlov & B. F. Skinner) — chỉ nghiên cứu những hành vi bên ngoài có thể quan sát và đo lường trực tiếp."
+        }
+      ]
+    }
+  ],
+  "study_guide": null,
+  "glossary_ids": [
+    "psychodynamic-theory",
+    "unconscious",
+    "cognitive-psychology",
+    "defense-mechanisms",
+    "falsifiability",
+    "materialism"
+  ],
+  "updated_at": "2026-12-28T03:35:00Z"
+}

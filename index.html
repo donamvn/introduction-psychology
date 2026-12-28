@@ -25,7 +25,8 @@
 
     <nav class="topbar-nav" aria-label="Điều hướng chính">
       <button class="nav-tab active" data-view="lessons">📚 Bài học</button>
-      <button class="nav-tab" data-view="glossary">📖 Thuật ngữ <span id="glossaryCountBadge" class="pill-count">118</span></button>
+      <button class="nav-tab" data-view="toc">📑 Mục lục</button>
+      <button class="nav-tab" data-view="glossary">📖 Thuật ngữ <span id="glossaryCountBadge" class="pill-count">197</span></button>
       <button class="nav-tab" data-view="workflow">☁️ Drive &amp; Quy trình</button>
     </nav>
 
@@ -50,6 +51,10 @@
         <div class="search-box">
           <input id="sidebarSearch" type="search" placeholder="Tìm nhanh tên bài học..." />
         </div>
+        <div class="sidebar-tools">
+          <span id="sidebarReadyText" class="sidebar-ready-label">7 module</span>
+          <button id="sidebarToggleAll" class="sidebar-mini-btn" type="button">Thu gọn tất cả</button>
+        </div>
       </div>
 
       <div id="moduleList" class="module-list">
@@ -65,6 +70,13 @@
         <article id="lessonContainer" class="lesson-container">
           <div class="loading-box">Đang tải nội dung bài học...</div>
         </article>
+      </section>
+
+      <!-- View 1b: Course Table of Contents -->
+      <section id="view-toc" class="view">
+        <div id="tocViewContent" class="toc-view-wrap">
+          <div class="loading-box">Đang lập mục lục khóa học...</div>
+        </div>
       </section>
 
       <!-- View 2: Glossary -->

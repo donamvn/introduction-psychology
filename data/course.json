@@ -9,7 +9,7 @@
   "drive_folder_url": "https://drive.google.com/drive/folders/1xj1rTOFhr6S7RqlgFEDJ4yfSQ8lsvSy6",
   "default_voice_id": "SdmGnkViMeeyj8437zXa",
   "default_voice_name": "Nam - Deep, Calm & Versatile Vietnamese",
-  "updated_at": "2026-12-28T03:35:00Z",
+  "updated_at": "2026-12-28T09:15:00Z",
   "modules": [
     {
       "id": "m1",
@@ -28,7 +28,8 @@
           "duration": "10 phút",
           "status": "ready",
           "lesson_file": "lessons/m1-welcome-guide.json",
-          "drive_file_id": null
+          "drive_file_id": null,
+          "group_vi": "Định hướng mở đầu"
         },
         {
           "id": "m1-how-to-take-this-course",
@@ -39,7 +40,8 @@
           "duration": "2 phút",
           "status": "planned",
           "lesson_file": null,
-          "drive_file_id": null
+          "drive_file_id": null,
+          "group_vi": "Định hướng mở đầu"
         },
         {
           "id": "m1-about-this-course",
@@ -50,7 +52,8 @@
           "duration": "10 phút",
           "status": "planned",
           "lesson_file": null,
-          "drive_file_id": null
+          "drive_file_id": null,
+          "group_vi": "Định hướng mở đầu"
         },
         {
           "id": "m1-the-astonishing-hypothesis",
@@ -61,7 +64,8 @@
           "duration": "5 phút",
           "status": "ready",
           "lesson_file": "lessons/m1-the-astonishing-hypothesis.json",
-          "drive_file_id": "1itMxuEAhzh7PzWEqQFwdnTLSjTeXzuyV"
+          "drive_file_id": "1itMxuEAhzh7PzWEqQFwdnTLSjTeXzuyV",
+          "group_vi": "Bài giảng & Bài đọc Nhập môn"
         },
         {
           "id": "m1-intro-reading-history-of-psychology",
@@ -72,7 +76,8 @@
           "duration": "15 phút",
           "status": "ready",
           "lesson_file": "lessons/m1-intro-reading-history-of-psychology.json",
-          "drive_file_id": null
+          "drive_file_id": null,
+          "group_vi": "Bài giảng & Bài đọc Nhập môn"
         },
         {
           "id": "m1-intro-reading-research-designs",
@@ -83,7 +88,8 @@
           "duration": "15 phút",
           "status": "ready",
           "lesson_file": "lessons/m1-intro-reading-research-designs.json",
-          "drive_file_id": null
+          "drive_file_id": null,
+          "group_vi": "Bài giảng & Bài đọc Nhập môn"
         },
         {
           "id": "m1-optional-happiness-survey",
@@ -94,7 +100,8 @@
           "duration": "10 phút",
           "status": "planned",
           "lesson_file": null,
-          "drive_file_id": null
+          "drive_file_id": null,
+          "group_vi": "Hoạt động cuối Module 1"
         },
         {
           "id": "m1-your-interest-in-this-course",
@@ -105,7 +112,8 @@
           "duration": "10 phút",
           "status": "planned",
           "lesson_file": null,
-          "drive_file_id": null
+          "drive_file_id": null,
+          "group_vi": "Hoạt động cuối Module 1"
         }
       ]
     },
@@ -126,7 +134,8 @@
           "duration": "15 phút",
           "status": "ready",
           "lesson_file": "lessons/m2-dualism.json",
-          "drive_file_id": "1btEBf3jkr5Lw5bYChKTfpLjDfhlgdxBW"
+          "drive_file_id": "1btEBf3jkr5Lw5bYChKTfpLjDfhlgdxBW",
+          "group_vi": "Phần 1: Não bộ (The Brain)"
         },
         {
           "id": "m2-neurons",
@@ -137,7 +146,8 @@
           "duration": "14 phút",
           "status": "ready",
           "lesson_file": "lessons/m2-neurons.json",
-          "drive_file_id": "1ZRKTg-7SdrYPdyR4fT3RmxGri2ich-Aa"
+          "drive_file_id": "1ZRKTg-7SdrYPdyR4fT3RmxGri2ich-Aa",
+          "group_vi": "Phần 1: Não bộ (The Brain)"
         },
         {
           "id": "m2-parts-of-the-brain",
@@ -148,7 +158,8 @@
           "duration": "9 phút",
           "status": "ready",
           "lesson_file": "lessons/m2-parts-of-the-brain.json",
-          "drive_file_id": "1K9Pan_k-wcVf7Kyfxmf9s5XfyE2YlhSZ"
+          "drive_file_id": "1K9Pan_k-wcVf7Kyfxmf9s5XfyE2YlhSZ",
+          "group_vi": "Phần 1: Não bộ (The Brain)"
         },
         {
           "id": "m2-our-two-brains",
@@ -159,7 +170,8 @@
           "duration": "6 phút",
           "status": "ready",
           "lesson_file": "lessons/m2-our-two-brains.json",
-          "drive_file_id": "1m-nrpYDuduIuIuQJRwv9bc6494OBmgTF"
+          "drive_file_id": "1m-nrpYDuduIuIuQJRwv9bc6494OBmgTF",
+          "group_vi": "Phần 1: Não bộ (The Brain)"
         },
         {
           "id": "m2-a-bit-of-humility",
@@ -170,7 +182,8 @@
           "duration": "6 phút",
           "status": "ready",
           "lesson_file": "lessons/m2-a-bit-of-humility.json",
-          "drive_file_id": "1zR2ulAPMYXrIpIYrRGsZIQD8VJBudjMz"
+          "drive_file_id": "1zR2ulAPMYXrIpIYrRGsZIQD8VJBudjMz",
+          "group_vi": "Phần 1: Não bộ (The Brain)"
         },
         {
           "id": "m2-reading-the-brain",
@@ -181,7 +194,8 @@
           "duration": "20 phút",
           "status": "ready",
           "lesson_file": "lessons/m2-reading-the-brain.json",
-          "drive_file_id": null
+          "drive_file_id": null,
+          "group_vi": "Phần 1: Não bộ (The Brain)"
         },
         {
           "id": "m2-sigmund-freud",
@@ -192,7 +206,8 @@
           "duration": "3 phút",
           "status": "ready",
           "lesson_file": "lessons/m2-sigmund-freud.json",
-          "drive_file_id": "1hk9_GdS9xptW7SKgXb18wC92y2Qotvvv"
+          "drive_file_id": "1hk9_GdS9xptW7SKgXb18wC92y2Qotvvv",
+          "group_vi": "Phần 2: Phân tâm học Freud & Tư duy Khoa học"
         },
         {
           "id": "m2-psychodynamic-approach",
@@ -203,7 +218,8 @@
           "duration": "10 phút",
           "status": "ready",
           "lesson_file": "lessons/m2-psychodynamic-approach.json",
-          "drive_file_id": "1rffgy3u7P-Ya5wluX6KYdQ0X2_j_AtVm"
+          "drive_file_id": "1rffgy3u7P-Ya5wluX6KYdQ0X2_j_AtVm",
+          "group_vi": "Phần 2: Phân tâm học Freud & Tư duy Khoa học"
         },
         {
           "id": "m2-freud-stages-of-development",
@@ -214,7 +230,8 @@
           "duration": "6 phút",
           "status": "ready",
           "lesson_file": "lessons/m2-freud-stages-of-development.json",
-          "drive_file_id": "1I4ul2ZAbWUk3_NAlI9oy4WVLpenUrWUf"
+          "drive_file_id": "1I4ul2ZAbWUk3_NAlI9oy4WVLpenUrWUf",
+          "group_vi": "Phần 2: Phân tâm học Freud & Tư duy Khoa học"
         },
         {
           "id": "m2-defense-mechanisms",
@@ -225,7 +242,8 @@
           "duration": "7 phút",
           "status": "ready",
           "lesson_file": "lessons/m2-defense-mechanisms.json",
-          "drive_file_id": "17osLwuTdU6BFXy0JIdUOwiFwtUEadMpi"
+          "drive_file_id": "17osLwuTdU6BFXy0JIdUOwiFwtUEadMpi",
+          "group_vi": "Phần 2: Phân tâm học Freud & Tư duy Khoa học"
         },
         {
           "id": "m2-scientific-assessment-of-freud",
@@ -236,7 +254,8 @@
           "duration": "8 phút",
           "status": "ready",
           "lesson_file": "lessons/m2-scientific-assessment-of-freud.json",
-          "drive_file_id": "1uyv5ImGrued7tnSTFKvMCMIIj5HpCyzQ"
+          "drive_file_id": "1uyv5ImGrued7tnSTFKvMCMIIj5HpCyzQ",
+          "group_vi": "Phần 2: Phân tâm học Freud & Tư duy Khoa học"
         },
         {
           "id": "m2-taking-freud-seriously",
@@ -247,7 +266,20 @@
           "duration": "4 phút",
           "status": "ready",
           "lesson_file": "lessons/m2-taking-freud-seriously.json",
-          "drive_file_id": "1GTudg_vxlmWuWP-AJz3kcO4TGx5GPWdI"
+          "drive_file_id": "1GTudg_vxlmWuWP-AJz3kcO4TGx5GPWdI",
+          "group_vi": "Phần 2: Phân tâm học Freud & Tư duy Khoa học"
+        },
+        {
+          "id": "m2-reading-thinking-like-a-psychological-scientist",
+          "slug": "m2-reading-thinking-like-a-psychological-scientist",
+          "kind": "reading",
+          "title_en": "Reading: Thinking like a Psychological Scientist (Noba)",
+          "title_vi": "Bài đọc bổ trợ: Tư duy như một Nhà khoa học Tâm lý",
+          "duration": "20 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m2-reading-thinking-like-a-psychological-scientist.json",
+          "drive_file_id": null,
+          "group_vi": "Phần 2: Phân tâm học Freud & Tư duy Khoa học"
         },
         {
           "id": "m2-skinner",
@@ -258,7 +290,8 @@
           "duration": "21 phút",
           "status": "planned",
           "lesson_file": null,
-          "drive_file_id": null
+          "drive_file_id": null,
+          "group_vi": "Phần 3: Chủ nghĩa hành vi & Ôn tập"
         },
         {
           "id": "m2-foundations-quiz",
@@ -269,7 +302,8 @@
           "duration": "15 phút",
           "status": "planned",
           "lesson_file": null,
-          "drive_file_id": null
+          "drive_file_id": null,
+          "group_vi": "Phần 3: Chủ nghĩa hành vi & Ôn tập"
         }
       ]
     },

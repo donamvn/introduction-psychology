@@ -1,6 +1,6 @@
 {
   "course": "Introduction to Psychology (Yale)",
-  "count": 181,
+  "count": 197,
   "terms": [
     {
       "id": "dualism",
@@ -1811,6 +1811,166 @@
       "definition_vi": "Giả thuyết gây tranh cãi của Freud cho rằng trong giai đoạn dương vật (3–6 tuổi), trẻ nảy sinh gắn bó cảm xúc mãnh liệt với phụ huynh khác giới và cảm giác ganh đua với phụ huynh cùng giới trước khi đồng nhất hóa.",
       "example_vi": "Khoa học phát triển hiện đại không tìm thấy bằng chứng chứng minh mặc cảm Oedipus là quy luật phổ quát.",
       "order": 181
+    },
+    {
+      "id": "anecdotal-evidence",
+      "term_en": "Anecdotal Evidence",
+      "term_vi": "Bằng chứng giai thoại (kinh nghiệm cá nhân)",
+      "module": "m2",
+      "category": "Tư duy khoa học",
+      "definition_vi": "Bằng chứng thiên lệch rút ra từ trải nghiệm cá nhân hoặc quan sát không hệ thống (thường gọi là 'lẽ thường'), dễ sai do mẫu nhỏ không đại diện và trí nhớ thiếu chính xác.",
+      "example_vi": "Nghĩ rằng 'học nhồi nhét hiệu quả' chỉ vì mình từng thức trắng đêm mà vẫn qua môn.",
+      "order": 182
+    },
+    {
+      "id": "inductive-reasoning",
+      "term_en": "Inductive Reasoning",
+      "term_vi": "Suy luận quy nạp",
+      "module": "m2",
+      "category": "Tư duy khoa học",
+      "definition_vi": "Hình thức suy luận rút ra kết luận tổng quát từ một tập hợp các quan sát cụ thể; kết luận luôn mang tính xác suất chứ không chứng minh tuyệt đối.",
+      "example_vi": "Từ các đợt mây dày trong quá khứ đi kèm mưa, chuyên gia khí tượng dự báo 80% hôm nay sẽ mưa.",
+      "order": 183
+    },
+    {
+      "id": "deductive-reasoning",
+      "term_en": "Deductive Reasoning",
+      "term_vi": "Suy luận diễn dịch",
+      "module": "m2",
+      "category": "Tư duy khoa học",
+      "definition_vi": "Hình thức suy luận đi từ nguyên lý chung (tiền đề) để áp dụng cho trường hợp cụ thể; nếu tiền đề đúng và lập luận hợp lệ thì kết luận chắc chắn đúng.",
+      "example_vi": "Mọi tế bào sống đều chứa DNA → tế bào cụ thể của con người hay con voi chắc chắn chứa DNA.",
+      "order": 184
+    },
+    {
+      "id": "pseudoscience",
+      "term_en": "Pseudoscience",
+      "term_vi": "Ngụy khoa học",
+      "module": "m2",
+      "category": "Tư duy khoa học",
+      "definition_vi": "Những niềm tin hoặc thực hành được trình bày (hoặc bị nhầm) như khoa học nhưng không tuân thủ kiểm chứng thực nghiệm và không thể kiểm chứng sai (unfalsifiable).",
+      "example_vi": "Chiêm tinh học / tử vi cung hoàng đạo là ngụy khoa học, khác với thiên văn học là khoa học thực thụ.",
+      "order": 185
+    },
+    {
+      "id": "hypothesis",
+      "term_en": "Hypothesis",
+      "term_vi": "Giả thuyết",
+      "module": "m2",
+      "category": "Tư duy khoa học",
+      "definition_vi": "Một dự đoán hoặc lời giải thích tạm thời cụ thể, dựa trên nghiên cứu trước hoặc lý thuyết khoa học, có thể đem ra kiểm chứng bằng dữ liệu.",
+      "example_vi": "Giả thuyết: uống trà có caffeine sẽ giúp nhớ danh sách từ tốt hơn so với trà thảo mộc không caffeine.",
+      "order": 186
+    },
+    {
+      "id": "scientific-theory",
+      "term_en": "Scientific Theory",
+      "term_vi": "Lý thuyết khoa học",
+      "module": "m2",
+      "category": "Tư duy khoa học",
+      "definition_vi": "Khung giải thích toàn diện cho các hiện tượng quan sát được, được nâng đỡ bởi nhiều nghiên cứu thực nghiệm hội tụ, nhất quán, có khả năng dự đoán và sẵn sàng sửa đổi khi có bằng chứng mới tốt hơn.",
+      "example_vi": "Thuyết nhật tâm thay thế thuyết địa tâm sau hàng thập kỷ quan sát thiên văn có hệ thống.",
+      "order": 187
+    },
+    {
+      "id": "sample-population",
+      "term_en": "Sample & Population",
+      "term_vi": "Mẫu nghiên cứu & Tổng thể (Quần thể)",
+      "module": "m2",
+      "category": "Phương pháp nghiên cứu",
+      "definition_vi": "Tổng thể (population) là toàn bộ các cá nhân thuộc nhóm đối tượng quan tâm; mẫu (sample) là tập con được chọn ra từ tổng thể để trực tiếp đo lường và nghiên cứu.",
+      "example_vi": "Nếu nghiên cứu sinh viên đại học (tổng thể), nhà nghiên cứu khảo sát một mẫu gồm 200 sinh viên.",
+      "order": 188
+    },
+    {
+      "id": "representativeness-generalizability",
+      "term_en": "Representativeness & Generalizability",
+      "term_vi": "Tính đại diện & Khả năng khái quát hóa",
+      "module": "m2",
+      "category": "Phương pháp nghiên cứu",
+      "definition_vi": "Tính đại diện chỉ mức độ mẫu phản ánh sát đặc điểm tổng thể; khả năng khái quát hóa là mức độ kết quả từ mẫu có thể mở rộng áp dụng cho các nhóm hoặc bối cảnh khác.",
+      "example_vi": "Một thí nghiệm chỉ có 4 người tham gia đều trên 90 tuổi sẽ thiếu tính đại diện cho dân số chung.",
+      "order": 189
+    },
+    {
+      "id": "distribution",
+      "term_en": "Distribution",
+      "term_vi": "Phân phối dữ liệu",
+      "module": "m2",
+      "category": "Thống kê nghiên cứu",
+      "definition_vi": "Tần suất tương đối của mỗi giá trị có thể xảy ra đối với một biến số trong dữ liệu thu thập (ví dụ phân phối chuẩn: đa số ở mức trung bình, ít ở hai cực).",
+      "example_vi": "So sánh phân phối điểm số (A–F) của nhóm sinh viên 18–20 tuổi so với nhóm trên 22 tuổi.",
+      "order": 190
+    },
+    {
+      "id": "nhst",
+      "term_en": "Null-Hypothesis Significance Testing (NHST)",
+      "term_vi": "Kiểm định ý nghĩa giả thuyết không (NHST)",
+      "module": "m2",
+      "category": "Thống kê nghiên cứu",
+      "definition_vi": "Quy trình thống kê đánh giá xác suất thu được dữ liệu quan sát hiện tại (hoặc cực đoan hơn) nếu trên thực tế giả thuyết không (không có mối liên hệ) là đúng.",
+      "example_vi": "NHST giúp nhà nghiên cứu đánh giá liệu chênh lệch điểm giữa hai nhóm tuổi có phải do tình cờ hay không.",
+      "order": 191
+    },
+    {
+      "id": "null-alternative-hypothesis",
+      "term_en": "Null (H₀) & Alternative (H₁) Hypothesis",
+      "term_vi": "Giả thuyết không (H₀) & Giả thuyết đối (H₁)",
+      "module": "m2",
+      "category": "Thống kê nghiên cứu",
+      "definition_vi": "Giả thuyết không (H₀) phát biểu hai biến KHÔNG có mối liên hệ đáng kể; giả thuyết đối (H₁) phát biểu hai biến CÓ mối liên hệ hoặc khác biệt thực sự.",
+      "example_vi": "H₀: Tuổi tác không liên hệ với điểm số; H₁: Sinh viên trưởng thành hơn có điểm số khác biệt.",
+      "order": 192
+    },
+    {
+      "id": "type-i-error",
+      "term_en": "Type I Error",
+      "term_vi": "Sai lầm Loại I (Dương tính giả)",
+      "module": "m2",
+      "category": "Thống kê nghiên cứu",
+      "definition_vi": "Sai lầm thống kê khi nhà nghiên cứu bác bỏ giả thuyết không (kết luận CÓ mối liên hệ) trong khi thực tế khách quan KHÔNG hề có mối liên hệ nào.",
+      "example_vi": "Do mẫu tình cờ, tưởng rằng tuổi tác nâng điểm số nhưng thực chất chỉ do vài sinh viên lớn tuổi vốn học chăm hơn.",
+      "order": 193
+    },
+    {
+      "id": "type-ii-error",
+      "term_en": "Type II Error",
+      "term_vi": "Sai lầm Loại II (Âm tính giả)",
+      "module": "m2",
+      "category": "Thống kê nghiên cứu",
+      "definition_vi": "Sai lầm thống kê khi dữ liệu không phát hiện ra mối liên hệ (không bác bỏ H₀) mặc dù trong thực tế mối liên hệ đó THỰC SỰ tồn tại.",
+      "example_vi": "Mối liên hệ giữa sự trưởng thành và điểm số có thật, nhưng không lộ ra vì hôm thi nhóm sinh viên lớn tuổi tình cờ bị lo âu.",
+      "order": 194
+    },
+    {
+      "id": "p-value",
+      "term_en": "Probability Value (p-value)",
+      "term_vi": "Giá trị xác suất (p-value)",
+      "module": "m2",
+      "category": "Thống kê nghiên cứu",
+      "definition_vi": "Ngưỡng xác suất (thường là 0,05; 0,01 hoặc 0,001 trong tâm lý học) dùng để kiểm soát rủi ro sai lầm Loại I khi đánh giá dữ liệu có ý nghĩa thống kê hay chỉ do ngẫu nhiên.",
+      "example_vi": "p < 0,05 nghĩa là nếu lặp lại nghiên cứu 100 lần thì kết quả kiểu này xuất hiện do may rủi ít hơn 5 lần.",
+      "order": 195
+    },
+    {
+      "id": "facts-vs-values",
+      "term_en": "Facts vs. Values",
+      "term_vi": "Sự kiện (Facts) & Giá trị (Values)",
+      "module": "m2",
+      "category": "Triết học khoa học",
+      "definition_vi": "Sự kiện là thông tin khách quan về thế giới thực tế; giá trị là niềm tin về việc thế giới nên như thế nào — theo Thomas Kuhn, khoa học là hoạt động xã hội luôn chịu tác động của cả hai.",
+      "example_vi": "Dữ liệu khí nhà kính là sự kiện, còn ưu tiên bảo vệ môi trường bằng xe điện là hệ giá trị định hướng hành động.",
+      "order": 196
+    },
+    {
+      "id": "levels-of-analysis",
+      "term_en": "Levels of Analysis",
+      "term_vi": "Các cấp độ phân tích",
+      "module": "m2",
+      "category": "Tư duy khoa học",
+      "definition_vi": "Quan điểm cho rằng một hiện tượng tâm lý có thể được giải thích đồng thời và bổ trợ nhau ở nhiều cấp độ: Sinh học, Nhận thức, Hành vi và Xã hội / Văn hóa.",
+      "example_vi": "Hiện tượng học nhồi nhét có thể xét ở hoạt động não (sinh học), trí nhớ (nhận thức), giờ học (hành vi) và ảnh hưởng bạn bè (xã hội).",
+      "order": 197
     }
   ]
 }

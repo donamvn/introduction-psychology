@@ -1,0 +1,226 @@
+{
+  "id": "m2-reading-the-brain",
+  "slug": "m2-reading-the-brain",
+  "module_id": "m2",
+  "kind": "reading",
+  "title_en": "The Brain (Noba Textbook Reading)",
+  "title_vi": "Bài đọc bổ trợ: Não bộ — Giải phẫu & Phương pháp nghiên cứu",
+  "authors": "Diane Beck & Evelina Tapia (University of Illinois at Urbana-Champaign)",
+  "source_url": "https://nobaproject.com/modules/the-brain",
+  "citation_apa": "Beck, D. & Tapia, E. (2026). The brain. In R. Biswas-Diener & E. Diener (Eds.), Noba textbook series: Psychology. Champaign, IL: DEF publishers. Retrieved from http://noba.to/jx7268sd",
+  "license": "CC BY-NC-SA 4.0",
+  "summary_vi": "Bài đọc nhập môn giải phẫu thần kinh và các phương pháp nghiên cứu não bộ hiện đại: từ cuống não, tiểu não và hai bán cầu đại não (4 thùy vỏ não, hệ viền, hạch nền) đến thí nghiệm não chia tách (Split-Brain), phân biệt chất xám – chất trắng, 3 mặt phẳng lát cắt MRI và so sánh PET, fMRI, EEG, DOI, TMS/tDCS theo độ phân giải không gian và thời gian.",
+  "key_takeaways_vi": [
+    "Nêu tên và mô tả chức năng cơ bản của ba phần lớn: Cuống não (duy trì sự sống), Tiểu não ('bộ não nhỏ', phối hợp vận động và nhận thức) và Hai bán cầu đại não (nhận thức bậc cao và ý thức).",
+    "Mô tả chức năng chính của 4 thùy vỏ đại não: Thùy chẩm (thị giác), Thùy thái dương (thính giác, thị giác, trí nhớ), Thùy đỉnh (cảm giác thân thể, chú ý thị giác) và Thùy trán (vận động, lập kế hoạch, ngôn ngữ, ra quyết định).",
+    "Giải thích hiện tượng ở bệnh nhân não chia tách (split-brain) và ít nhất hai bài học lớn về chuyên biệt hóa ngôn ngữ cũng như giảm cạnh tranh giữa hai bán cầu.",
+    "Phân biệt rõ Chất xám (thân tế bào nơ-ron — chuyển hóa, tổng hợp protein) và Chất trắng (sợi trục bọc myelin — dẫn truyền xung điện liên vùng).",
+    "Nêu và mô tả các hướng nghiên cứu não bộ phổ biến: giải phẫu/mô học & CAT/MRI, tổn thương/cắt bỏ, kích thích TMS/tDCS và chụp ảnh não chức năng.",
+    "Phân biệt 4 kỹ thuật chụp ảnh não chức năng: PET (chất phóng xạ/dòng máu), fMRI (oxy máu không tiêm chất), EEG (điện não cực nhanh mức ms) và DOI (tia hồng ngoại).",
+    "Hiểu rõ sự khác biệt giữa độ phân giải không gian (xác định 'ở đâu?') và độ phân giải thời gian (xác định 'khi nào?'), cũng như giá trị của Bằng chứng hội tụ."
+  ],
+  "drive_file_id": null,
+  "drive_video_url": null,
+  "audio_vi_path": null,
+  "subtitle_en_vtt": null,
+  "subtitle_vi_vtt": null,
+  "illustrations": [
+    {
+      "src": "assets/m2-parts-of-the-brain-vi.png",
+      "caption_vi": "Hình 1 (tham chiếu): Bản đồ 4 thùy vỏ đại não và các cấu trúc dưới vỏ chính của não người.",
+      "alt_vi": "Bản đồ giải phẫu các vùng não bộ bằng tiếng Việt"
+    },
+    {
+      "src": "assets/m2-brain-slices-matter-vi.png",
+      "caption_vi": "Hình 2: Phân biệt Chất xám vs. Chất trắng và 3 mặt phẳng lát cắt MRI 2D (đứng dọc, ngang/axial, trán/coronal).",
+      "alt_vi": "Sơ đồ chất xám, chất trắng và 3 mặt phẳng lát cắt MRI bằng tiếng Việt"
+    },
+    {
+      "src": "assets/m2-neuroimaging-methods-vi.png",
+      "caption_vi": "Hình 3: So sánh các phương pháp chụp ảnh và can thiệp não bộ (PET, fMRI, EEG, DOI, TMS/tDCS) theo độ phân giải không gian và thời gian.",
+      "alt_vi": "Sơ đồ so sánh PET, fMRI, EEG, DOI, TMS và tDCS bằng tiếng Việt"
+    }
+  ],
+  "sections": [
+    {
+      "heading_en": "Abstract & Learning Objectives",
+      "heading_vi": "Tóm tắt & Mục tiêu học tập",
+      "paragraphs": [
+        {
+          "en": "Key note: This Noba module introduces basic neuroanatomy and core neuroscience methods used to investigate the human brain. Open the Noba Project source link above for the verbatim English original.",
+          "vi": "Tóm tắt: Bộ não con người chịu trách nhiệm cho mọi hành vi, suy nghĩ và trải nghiệm được nghiên cứu trong tâm lý học. Học phần này mang đến bức tranh tổng quan nhập môn về giải phẫu thần kinh cơ bản cùng những phương pháp khoa học thần kinh hiện đại dùng để khám phá cách não bộ vận hành. (Lưu ý: Cột tiếng Anh bên trái tóm lược ý chính để đối chiếu nhanh; toàn bộ nguyên văn tiếng Anh có thể mở xem trực tiếp tại liên kết Noba Project ở đầu bài.)"
+        },
+        {
+          "en": "Core objectives: Brain stem/cerebellum/hemispheres, four lobes, split-brain lessons, gray vs. white matter, study methods, PET/fMRI/EEG/DOI distinctions, and spatial vs. temporal resolution.",
+          "vi": "7 Mục tiêu học tập:\n• Nêu tên và mô tả chức năng cơ bản của cuống não, tiểu não và hai bán cầu đại não.\n• Nêu tên và mô tả chức năng cơ bản của 4 thùy não: chẩm, thái dương, đỉnh và trán.\n• Mô tả bệnh nhân não chia tách (split-brain) và ít nhất 2 khía cạnh chức năng não mà họ giúp hé lộ.\n• Phân biệt chất xám và chất trắng của hai bán cầu đại não.\n• Nêu tên và mô tả các hướng tiếp cận phổ biến nhất khi nghiên cứu não người.\n• Phân biệt 4 phương pháp chụp ảnh não: PET, fMRI, EEG và DOI.\n• Giải thích sự khác biệt giữa độ phân giải không gian và độ phân giải thời gian."
+        }
+      ]
+    },
+    {
+      "heading_en": "Introduction: Why Cognition Is Limited",
+      "heading_vi": "1. Mở đầu: Vì sao năng lực nhận thức có giới hạn?",
+      "paragraphs": [
+        {
+          "en": "Key note: Human multitasking fails not because of scarce fuel (the brain burns ~20% of body oxygen/calories at only ~2% body weight) or too few neurons (86 billion; the '10% brain myth' is false), but because of competitive inhibitory wiring.",
+          "vi": "Mọi sách giáo khoa tâm lý học đều thiếu sót nếu bỏ qua não bộ, bởi mọi suy nghĩ và hành vi đều được hiện thực hóa tại đó. Một sự thật đã được kiểm chứng rõ ràng là nhận thức con người rất hữu hạn: ta không thể làm tốt cùng lúc hai việc phức tạp (như vừa đọc sách vừa trò chuyện, vừa nhắn tin vừa lái xe, vừa lướt web vừa nghe giảng, hay thậm chí vừa vỗ đầu vừa xoa bụng — trừ một vài ngoại lệ ở bệnh nhân não chia tách). Nhiều người giải thích rằng các tác vụ này cùng tranh giành một \"nguồn lực giới hạn\"."
+        },
+        {
+          "en": "Key note: Visual cortex studies (Beck & Kastner, 2009) show nearby neurons mutually inhibit each other; firing together suppresses each neuron's vigor, explaining attentional bottlenecks.",
+          "vi": "Nguồn lực giới hạn đó có phải là nhiên liệu sinh học hay số lượng tế bào thần kinh? Não bộ chỉ chiếm khoảng 2% khối lượng cơ thể nhưng tiêu thụ tới 20% lượng oxy và năng lượng (glucose/calo) đưa vào qua máu; tuy vậy, trừ khi thiếu oxy hay suy dinh dưỡng, chúng ta luôn dư thừa năng lượng cho não. Trung bình não người cũng sở hữu tới khoảng 86 tỷ nơ-ron. Quan niệm dân gian \"con người chỉ dùng 10% bộ não\" hoàn toàn là huyền thoại sai sự thật — chụp ảnh não hiện đại khẳng định ta sử dụng MỌI vùng của não (vào những thời điểm khác nhau) và chắc chắn vượt xa 10% tại bất kỳ lúc nào.\n\nNguyên nhân thuyết phục nhất cho giới hạn nhận thức nằm ở cách nối dây cạnh tranh giữa các nơ-ron. Chẳng hạn trong vỏ não thị giác (Beck & Kastner, 2009), nhiều nơ-ron nối dây theo kiểu ức chế lẫn nhau: khi một nơ-ron phát xung, nó kìm hãm các nơ-ron lân cận; nếu hai nơ-ron đối địch cùng phát xung, cả hai đều không thể hoạt động mạnh mẽ tối đa. Cơ chế cạnh tranh tương tự giải thích sâu sắc vì sao ta khó xử lý nhiều dòng thông tin phức tạp song song."
+        }
+      ]
+    },
+    {
+      "heading_en": "The Anatomy of the Brain: Brain Stem",
+      "heading_vi": "2. Giải phẫu Não bộ — Cuống não (Brain Stem)",
+      "paragraphs": [
+        {
+          "en": "Key note: Alongside classic 6-region developmental groupings (hindbrain/midbrain/forebrain; Swanson, 2000; Kandel et al., 2000), this reading divides the brain into brain stem, cerebellum, and cerebral hemispheres. The brain stem sustains life.",
+          "vi": "Trong lịch sử giải phẫu thần kinh, có nhiều cách phân chia não động vật có vú dẫn tới hệ thống thuật ngữ (nomenclature) đôi khi khác nhau (Swanson, 2000). Để dễ nắm bắt, học phần này chia não thành 3 phần cơ bản: Cuống não (brain stem), Tiểu não (cerebellum) và Hai bán cầu đại não (cerebral hemispheres). Ở góc độ phát triển phôi thai (Kandel, Schwartz & Jessell, 2000), não còn chia theo 3 vùng sớm (não sau/hindbrain, não giữa/midbrain, não trước/forebrain) rồi biệt hóa tiếp thành 5–6 tiểu vùng: não tận cùng (telencephalon), não trung gian (diencephalon), não giữa (mesencephalon), não sau bên (metencephalon) và hành não (myelencephalon)."
+        },
+        {
+          "en": "Key note: Comprising medulla, pons, midbrain, and diencephalon (thalamus & hypothalamus), the brain stem regulates breathing, heart rate, digestion, sleep–wake cycles, and hormones.",
+          "vi": "Cuống não (brain stem) thường được ví như \"thân cây\" nâng đỡ toàn bộ não bộ, phụ trách các chức năng thần kinh thiết yếu để duy trì sự sống: hô hấp, nhịp tim và tiêu hóa. Nếu cuống não bị tổn thương nghiêm trọng, bệnh nhân cần máy hỗ trợ sự sống. Tại nhiều quốc gia, mất hoàn toàn chức năng cuống não được xác định là \"chết não\" (dù một số nơi khác đòi hỏi thêm tổn thất lớn ở vỏ não tạo ý thức). Theo cách gộp của học phần này, cuống não bao gồm hành não (medulla), cầu não (pons), não giữa (midbrain) và não trung gian (diencephalon — gồm đồi thị/thalamus và vùng dưới đồi/hypothalamus), cùng tham gia điều hòa chu kỳ ngủ – thức, một số chức năng cảm giác/vận động, tăng trưởng và hoạt động nội tiết (hormone)."
+        }
+      ]
+    },
+    {
+      "heading_en": "Cerebellum",
+      "heading_vi": "3. Tiểu não (Cerebellum)",
+      "paragraphs": [
+        {
+          "en": "Key note: Aristotle named the cerebellum 'small brain' to contrast it with the cerebrum. It coordinates movement and posture, contributes to language/cognition, and holds the brain's largest neuron count.",
+          "vi": "Tiểu não là cấu trúc nổi bật nằm ở phía sau não. Triết gia kiêm nhà khoa học Hy Lạp Aristotle gọi nó là \"bộ não nhỏ\" (parencephalon trong tiếng Hy Lạp, cerebellum trong tiếng Latinh) để phân biệt với \"bộ não lớn\" (cerebrum — đại não). Tiểu não giữ vai trò tối quan trọng trong phối hợp vận động mượt mà và giữ tư thế thăng bằng. Gần đây, nhiều nghiên cứu chụp ảnh não còn chỉ ra tiểu não liên quan đến hàng loạt năng lực nhận thức bậc cao như ngôn ngữ — điều không mấy bất ngờ khi xét đến việc tiểu não thực chất chứa số lượng nơ-ron LỚN NHẤT trong tất cả các cấu trúc của não bộ. Tuy nhiên, vai trò chính xác của nó trong nhận thức vẫn đang tiếp tục được nghiên cứu."
+        }
+      ]
+    },
+    {
+      "heading_en": "Cerebral Hemispheres",
+      "heading_vi": "4. Hai bán cầu đại não (Cerebral Hemispheres)",
+      "paragraphs": [
+        {
+          "en": "Key note: The cerebral hemispheres drive cognition and consciousness; they include the folded cerebral cortex (gyri and sulci), white matter, and subcortical structures (basal ganglia, amygdala, hippocampus).",
+          "vi": "Hai bán cầu đại não đảm nhiệm năng lực nhận thức và trải nghiệm có ý thức, bao gồm vỏ đại não (cerebral cortex), phần chất trắng đi kèm và các cấu trúc dưới vỏ (subcortical structures) gồm hạch nền (basal ganglia), hạch hạnh nhân (amygdala) và phức hợp hồi hải mã (hippocampal formation). Vỏ đại não là phần lớn nhất và dễ nhận thấy nhất với màu xám cùng các nếp gấp đặc trưng: phần lồi gọi là hồi não (gyrus / số nhiều gyri) và rãnh lõm gọi là rãnh não (sulcus / số nhiều sulci)."
+        },
+        {
+          "en": "Key note: Four lobes specialize across vision (occipital), hearing/memory/vision (temporal), somatosensation/visual attention (parietal), and motor planning/language/decision-making (frontal — largest proportionally in humans).",
+          "vi": "Mỗi bán cầu được chia thành 4 thùy chính:\n• Thùy chẩm (Occipital lobe): Nằm sau cùng, phụ trách xử lý thị giác.\n• Thùy thái dương (Temporal lobe): Tham gia xử lý thị giác, thính giác, trí nhớ và tích hợp đa giác quan (vd. kết hợp hình ảnh với âm thanh).\n• Thùy đỉnh (Parietal lobe): Chứa vỏ não cảm giác thân thể (somatosensory cortex), vùng chú ý thị giác và các vùng hội tụ đa giác quan.\n• Thùy trán (Frontal lobe): Chứa vỏ não vận động cùng các vùng lập kế hoạch vận động, ngôn ngữ, phán xét và ra quyết định — đây là thùy có tỷ lệ kích thước lớn nhất ở người so với bất kỳ loài động vật nào khác.\n\nNằm sâu bên dưới vỏ não là các cấu trúc dưới vỏ: Hạch nền (basal ganglia) thiết yếu cho vận động chủ ý (liên kết vỏ não, đồi thị và cuống não); Hạch hạnh nhân và Hồi hải mã thuộc Hệ viền (limbic system — cùng một số vùng vỏ não khác), giữ vai trò then chốt trong cảm xúc, đặc biệt là né tránh (aversion) và thỏa mãn (gratification)."
+        }
+      ]
+    },
+    {
+      "heading_en": "A Brain Divided (Split-Brain)",
+      "heading_vi": "5. Bộ não chia đôi & Bệnh nhân Não chia tách",
+      "paragraphs": [
+        {
+          "en": "Key note: The corpus callosum links the hemispheres. Sensory/motor wiring is contralateral, while certain functions like language are lateralized (usually left hemisphere).",
+          "vi": "Hai bán cầu đại não kết nối bằng bó sợi chất trắng dày đặc mang tên thể chai (corpus callosum). Nhiều chức năng tồn tại ở cả hai bên nhưng theo nguyên lý đối bên (contralateral): bán cầu trái xử lý cảm giác và vận động cho nửa phải cơ thể, còn bán cầu phải phụ trách nửa trái cơ thể. Ngược lại, một số năng lực mang tính chuyên biệt hóa một bên (lateralized): chẳng hạn ở đa số người thuận tay phải và phần lớn người thuận tay trái, ngôn ngữ cư trú chủ yếu ở bán cầu trái."
+        },
+        {
+          "en": "Key note: Callosotomy patients cannot report objects seen only by the right hemisphere verbally, yet their left hand responds accurately. Disconnection also reduces inter-hemispheric competition in dual tasks (Luck et al., 1989; Franz et al., 1996).",
+          "vi": "Ở bệnh nhân bị cắt thể chai (callosotomy) để kiểm soát động kinh nặng — hoặc hiếm gặp do bẩm sinh — hai bán cầu không còn giao tiếp trực tiếp, tạo ra trường hợp não chia tách (split-brain). Khi chiếu một vật chỉ vào thị trường bên trái (tới bán cầu phải) rồi hỏi bệnh nhân thấy gì, họ trả lời \"không thấy gì cả\" vì chỉ bán cầu trái mới nói được mà nó không hề nhìn thấy vật. Tuy nhiên, nếu bảo bệnh nhân nhấn nút hoặc dùng tay TRÁI (do bán cầu phải điều khiển) chọn vật, họ vẫn phản hồi chính xác! Thậm chí, việc ngắt kết nối thể chai còn đem lại lợi thế bất ngờ: bệnh nhân split-brain có thể tìm kiếm đồng thời ở cả hai thị trường trái – phải (Luck et al., 1989) và thực hiện dễ dàng kiểu động tác tương đương \"vừa xoa bụng vừa vỗ đầu\" (Franz et al., 1996) nhờ ít sự cạnh tranh giữa hai bán cầu hơn."
+        }
+      ]
+    },
+    {
+      "heading_en": "Gray Versus White Matter & MRI Planes",
+      "heading_vi": "6. Chất xám vs. Chất trắng & 3 Mặt phẳng lát cắt MRI",
+      "paragraphs": [
+        {
+          "en": "Key note: Gray matter comprises neuronal cell bodies (metabolism/protein synthesis), while white matter comprises myelinated axons (electrical signaling). Both are vital; images slice the 3D brain along sagittal, horizontal (axial), and coronal planes.",
+          "vi": "Trên ảnh giải phẫu và ảnh chụp cộng hưởng từ (MRI), hai bán cầu lộ rõ hai loại mô (xem Hình 2 ở trên):\n• Chất xám (Gray matter): Gồm các thân tế bào nơ-ron (soma) nằm chủ yếu ở lớp vỏ ngoài gấp nếp, chứa hệ gen và phụ trách chuyển hóa, tổng hợp protein duy trì sự sống tế bào.\n• Chất trắng (White matter): Nằm bên trong, cấu tạo từ các sợi trục (axon) được bọc bởi lớp bao myelin béo màu trắng, giữ vai trò truyền tải tín hiệu điện liên kết các vùng não.\n\nDù đời thường hay nói \"hãy dùng chất xám đi\", thực tế CẢ chất xám lẫn chất trắng đều không thể thiếu: tổn thất ở bất kỳ loại mô nào cũng dẫn tới suy giảm ngôn ngữ, trí nhớ và suy luận. Do não bộ là cấu trúc 3D nhưng ảnh MRI là 2D, các nhà khoa học cắt lớp theo 3 mặt phẳng chuẩn:\n1. Mặt phẳng đứng dọc (Sagittal): Cắt dọc từ trước ra sau, chia não thành bên trái và bên phải.\n2. Mặt phẳng ngang (Horizontal / Axial / Transverse): Cắt ngang song song mặt sàn, chia não thành phần trên và phần dưới.\n3. Mặt phẳng trán (Coronal): Cắt thẳng đứng từ đầu xuống chân (như cắt ổ bánh mì), chia não thành phần trước và phần sau."
+        }
+      ]
+    },
+    {
+      "heading_en": "Studying the Human Brain & Phrenology",
+      "heading_vi": "7. Nghiên cứu Não người: Bằng chứng hội tụ & Tướng sọ học",
+      "paragraphs": [
+        {
+          "en": "Key note: Converging evidence across multiple methods offers the strongest proof of brain function. Early 19th-century phrenology wrongly linked skull bumps to traits, yet correctly popularized functional localization.",
+          "vi": "Không có một công cụ đơn lẻ nào giải đáp hết mọi câu hỏi về não bộ. Bằng chứng mạnh nhất về chức năng một vùng não chính là bằng chứng hội tụ (converging evidence) — khi nhiều nghiên cứu dùng các phương pháp khác nhau đều đi tới kết luận tương đồng.\n\nMột trong những nỗ lực có tổ chức đầu tiên nhằm nghiên cứu chức năng não là Tướng sọ học (phrenology), rất thịnh hành nửa đầu thế kỷ XIX. Các nhà tướng sọ học giả định bề mặt não lồi lõm được in hằn lên hộp sọ nên họ sờ các u lồi, hõm trên đầu để suy đoán năng khiếu nghệ thuật hay tư duy không gian. Dù giả định này hoàn toàn sai lầm và đã bị khoa học bác bỏ, tướng sọ học vẫn để lại di sản quan trọng cho khoa học thần kinh hiện đại: ý tưởng rằng từng vùng não khác nhau đảm nhiệm những chức năng chuyên biệt có thể khám phá bằng khoa học."
+        }
+      ]
+    },
+    {
+      "heading_en": "Neuroanatomy: Dissection & Structural Imaging",
+      "heading_vi": "8. Giải phẫu thần kinh (Thực tế & Giải phẫu ảo)",
+      "paragraphs": [
+        {
+          "en": "Key note: Microscopic staining of dissected brain tissue achieves extreme spatial resolution (since Aristotle, 340 BCE), while CAT and MRI provide non-invasive virtual dissections of living brains.",
+          "vi": "Giải phẫu não bộ (trên động vật hoặc thi thể) là công cụ nền tảng từ khi Aristotle công bố ghi chép đầu tiên vào năm 340 TCN. Ngày nay, nhờ các kỹ thuật nhuộm tế bào đặc hiệu và lát cắt siêu mỏng dưới kính hiển vi, phương pháp này đạt độ phân giải không gian cực cao để soi rõ từng nhóm nơ-ron và biến đổi do bệnh tật hay chấn thương.\n\nVới người đang sống, các nhà khoa học dùng phương pháp \"giải phẫu ảo\" qua chụp cắt lớp vi tính (CAT/CT) hoặc cộng hưởng từ (MRI) nhằm quan sát chính xác cấu trúc chất xám, chất trắng rồi đối chiếu với kết quả kiểm tra hành vi (như trí nhớ) để khoanh vùng chức năng."
+        }
+      ]
+    },
+    {
+      "heading_en": "Changing the Brain: Lesions, TMS & tDCS",
+      "heading_vi": "9. Can thiệp thay đổi hoạt động não: Tổn thương, TMS & tDCS",
+      "paragraphs": [
+        {
+          "en": "Key note: Studying lesions (animal ablation or human stroke/callosotomy patients) reveals causal necessity. TMS uses magnetic pulses for brief cortex disruption (good temporal resolution), while tDCS applies mild AA-battery-level current paired with training.",
+          "vi": "Một cách kiểm chứng nhân – quả mạnh mẽ là quan sát hành vi thay đổi ra sao khi một vùng não bị vô hiệu hóa:\n• Tổn thương & Cắt bỏ (Lesions & Ablation): Ở động vật, một số nghiên cứu cắt bỏ có chủ đích vùng não; ở người, giới khoa học chỉ nghiên cứu các ca tổn thương tự nhiên (đột quỵ, tai nạn) hoặc phẫu thuật điều trị bệnh (như cắt thể chai) để so sánh hành vi trước và sau tổn thương.\n• Kích thích từ xuyên sọ (TMS): Đưa một xung từ ngắn vào vùng đầu để tạo dòng điện yếu tạm thời làm gián đoạn giao tiếp bình thường của nơ-ron ngay bên dưới (đôi khi ví như \"tổn thương ảo tạm thời\"). TMS có độ phân giải thời gian tốt để biết chính xác lúc nào vùng não tham gia xử lý, nhưng chỉ chạm được bề mặt vỏ não.\n• Kích thích dòng điện một chiều xuyên sọ (tDCS): Đặt các điện cực nhỏ lên da đầu để truyền trực tiếp dòng điện rất nhẹ (tương đương một viên pin AA) trong thời gian dài hơn TMS. Khi kết hợp với bài tập nhận thức, tDCS đã cho thấy tiềm năng cải thiện kỹ năng toán học, trí nhớ, sự chú ý và phối hợp vận động (Brasil-Neto, 2012; Feng et al., 2013; Kuo & Nitsche, 2012)."
+        }
+      ]
+    },
+    {
+      "heading_en": "Neuroimaging: PET, fMRI, EEG & DOI",
+      "heading_vi": "10. Chụp ảnh Não bộ chức năng: PET, fMRI, EEG & DOI",
+      "paragraphs": [
+        {
+          "en": "Key note: PET (radioactive tracer) and fMRI (blood oxygen) offer good spatial but slow temporal resolution (seconds). EEG excels in temporal precision (ms) with coarse spatial accuracy. DOI uses infrared light and can achieve both high spatial and temporal resolution depending on mode.",
+          "vi": "Các công cụ chụp ảnh não chức năng theo dõi bộ não \"đang làm việc\" trực tiếp khi thực hiện nhiệm vụ (xem Hình 3 ở trên):\n• PET (Chụp cắt lớp phát xạ positron): Ghi nhận lưu lượng máu đổ về vùng nơ-ron hoạt động thông qua chất đánh dấu phóng xạ tiêm vào máu trước/trong khi làm nhiệm vụ (vd. cộng nhẩm). Độ phân giải không gian tốt nhưng thời gian chậm vì dòng máu cần vài giây để di chuyển.\n• fMRI (Cộng hưởng từ chức năng): Tương tự PET nhưng đo sự thay đổi nồng độ oxy trong máu mà KHÔNG cần tiêm bất kỳ chất phóng xạ nào. Vẫn cho độ phân giải không gian tốt nhưng độ phân giải thời gian chậm (theo đơn vị giây).\n• EEG (Điện não đồ): Gắn nhiều điện cực lên da đầu để ĐO (không phát) tín hiệu điện tự nhiên của não. Vì đo trực tiếp dòng điện, EEG đạt độ phân giải thời gian vượt trội (mức mili-giây), nhưng độ phân giải không gian kém vì khó xác định chính xác nguồn điện sâu bên trong phát tới điện cực.\n• DOI (Chụp ảnh quang học khuếch tán): Chiếu tia hồng ngoại xuyên qua hộp sọ và đo ánh sáng phản xạ bị biến đổi bởi máu giàu oxy hoặc trực tiếp bởi nơ-ron đang hoạt động. Khi đo oxy máu, DOI có thời gian chậm như fMRI/PET; nhưng khi cấu hình bắt trực tiếp nơ-ron hoạt động, DOI có thể kết hợp độ phân giải cao ở CẢ không gian lẫn thời gian.\n\nNhờ kết hợp nhiều công cụ bổ trợ nhau để đạt bằng chứng hội tụ (converging evidence), khoa học thần kinh từng bước tiến gần hơn tới lời giải cho hệ thống phức tạp nhất vũ trụ này."
+        }
+      ]
+    },
+    {
+      "heading_en": "Discussion Questions, Outside Resources & References",
+      "heading_vi": "11. Câu hỏi thảo luận, Tài liệu mở rộng & Tham khảo",
+      "paragraphs": [
+        {
+          "en": "6 study questions covering brain divisions, split-brain insights, the 'gray matter' saying, converging evidence, and choosing methods for location vs. timing questions.",
+          "vi": "Câu hỏi thảo luận ôn tập:\n1. Việc chia não thành cuống não, tiểu não và hai bán cầu đại não tạo thành sự phân chia tự nhiên theo những cách nào?\n2. Nghiên cứu trên bệnh nhân não chia tách (split-brain) đã cung cấp những hiểu biết quý giá gì?\n3. Câu nói \"hãy dùng chất xám đi\" xuất phát từ đâu và vì sao nó chưa hoàn toàn chính xác?\n4. Vì sao bằng chứng hội tụ (converging evidence) là dạng bằng chứng tốt nhất trong nghiên cứu chức năng não bộ?\n5. Nếu bạn muốn biết một vùng não cụ thể có tham gia vào một hành vi hay không, bạn nên dùng những phương pháp nào?\n6. Nếu bạn muốn biết chính xác THỜI ĐIỂM một tiến trình não diễn ra, bạn nên chọn những phương pháp nào?"
+        },
+        {
+          "en": "External Noba brain atlases and key cited papers (Beck & Kastner 2009; Swanson 2000; Kandel et al. 2000; Luck et al. 1989; Franz et al. 1996; Brasil-Neto 2012; Feng et al. 2013; Kuo & Nitsche 2012).",
+          "vi": "Tài liệu mở rộng (từ Noba Project):\n• Atlas of the Human Brain — http://www.thehumanbrain.info/\n• Harvard University Human Brain Atlas — http://www.med.harvard.edu/aanlib/home.html\n\nCông trình trích dẫn tiêu biểu:\n• Beck, D. M., & Kastner, S. (2009). Vision Research, 49, 1154–1165.\n• Franz, E. A., Eliassen, J. C., Ivry, R. B., & Gazzaniga, M. S. (1996). Psychological Science, 7, 306–310.\n• Kandel, E. R., Schwartz, J. H., & Jessell, T. M. (Eds.) (2000). Principles of neural science (Vol. 4). McGraw-Hill.\n• Luck, S. J., Hillyard, S. A., Mangun, G. R., & Gazzaniga, M. S. (1989). Nature, 342, 543–545.\n• Swanson, L. (2000). Trends in Neurosciences, 23, 519–527.\n• Brasil-Neto (2012); Feng, Bowden, & Kautz (2013); Kuo & Nitsche (2012) về tDCS.\n\nTác giả gốc: Diane Beck & Evelina Tapia (University of Illinois at Urbana-Champaign). Bản dịch học tập tuân thủ giấy phép CC BY-NC-SA 4.0."
+        }
+      ]
+    }
+  ],
+  "study_guide": null,
+  "glossary_ids": [
+    "brain-stem",
+    "cerebellum",
+    "basal-ganglia",
+    "limbic-system",
+    "subcortical",
+    "corpus-callosum",
+    "callosotomy",
+    "contralateral",
+    "lateralized",
+    "gray-matter",
+    "white-matter",
+    "myelin",
+    "gyrus-sulcus",
+    "occipital-lobe",
+    "temporal-lobe",
+    "parietal-lobe",
+    "frontal-lobe",
+    "phrenology",
+    "converging-evidence",
+    "spatial-temporal-resolution",
+    "fmri",
+    "pet-scan",
+    "eeg",
+    "doi-imaging",
+    "tms-tdcs",
+    "cerebral-cortex",
+    "prefrontal-cortex",
+    "amygdala",
+    "hippocampus",
+    "split-brain",
+    "neuron",
+    "axon"
+  ],
+  "updated_at": "2026-12-28T03:20:00Z"
+}

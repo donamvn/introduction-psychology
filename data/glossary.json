@@ -1,6 +1,6 @@
 {
   "course": "Introduction to Psychology (Yale)",
-  "count": 150,
+  "count": 175,
   "terms": [
     {
       "id": "dualism",
@@ -1501,6 +1501,256 @@
       "definition_vi": "Thiết kế theo dõi cùng một nhóm người xuyên suốt nhiều tuần, nhiều tháng hoặc nhiều thập kỷ để ghi nhận sự thay đổi theo thời gian.",
       "example_vi": "Nghiên cứu của Rich Lucas (2003) theo dõi hơn 20.000 người Đức suốt hai thập kỷ về hôn nhân và hạnh phúc.",
       "order": 150
+    },
+    {
+      "id": "brain-stem",
+      "term_en": "Brain Stem",
+      "term_vi": "Cuống não (Thân não)",
+      "module": "m2",
+      "category": "Giải phẫu não",
+      "definition_vi": "Phần 'thân' nối não với tủy sống (gồm hành não, cầu não, não giữa và não trung gian với đồi thị, vùng dưới đồi), điều phối các chức năng duy trì sự sống như hô hấp, nhịp tim, tiêu hóa và chu kỳ ngủ – thức.",
+      "example_vi": "Tổn thương nặng ở cuống não khiến bệnh nhân phải dùng thiết bị duy trì sự sống.",
+      "order": 151
+    },
+    {
+      "id": "cerebellum",
+      "term_en": "Cerebellum",
+      "term_vi": "Tiểu não",
+      "module": "m2",
+      "category": "Giải phẫu não",
+      "definition_vi": "Cấu trúc nổi bật nằm phía sau não ('bộ não nhỏ'), thiết yếu cho sự phối hợp vận động, giữ thăng bằng và tư thế; các nghiên cứu gần đây còn cho thấy tiểu não tham gia vào ngôn ngữ và nhận thức.",
+      "example_vi": "Tiểu não chứa số lượng nơ-ron lớn nhất trong toàn bộ các cấu trúc của não bộ.",
+      "order": 152
+    },
+    {
+      "id": "basal-ganglia",
+      "term_en": "Basal Ganglia",
+      "term_vi": "Hạch nền",
+      "module": "m2",
+      "category": "Giải phẫu não",
+      "definition_vi": "Nhóm cấu trúc dưới vỏ thuộc bán cầu đại não, kết nối chặt với vỏ não, đồi thị và cuống não, đóng vai trò quan trọng trong điều khiển vận động chủ ý.",
+      "example_vi": "Tổn thương hạch nền gây ra các rối loạn vận động như run tay hoặc khó khởi phát chuyển động.",
+      "order": 153
+    },
+    {
+      "id": "limbic-system",
+      "term_en": "Limbic System",
+      "term_vi": "Hệ viền",
+      "module": "m2",
+      "category": "Giải phẫu não",
+      "definition_vi": "Hệ thống gồm hạch hạnh nhân (amygdala), phức hợp hồi hải mã (hippocampal formation) cùng một số vùng vỏ não liên quan; giữ vai trò chủ chốt trong cảm xúc, phản ứng né tránh (aversion) và thỏa mãn (gratification).",
+      "example_vi": "Hệ viền giúp bạn phản ứng nhanh trước nguy hiểm và ghi nhớ những sự kiện giàu cảm xúc.",
+      "order": 154
+    },
+    {
+      "id": "subcortical",
+      "term_en": "Subcortical",
+      "term_vi": "Vùng dưới vỏ",
+      "module": "m2",
+      "category": "Giải phẫu não",
+      "definition_vi": "Các cấu trúc giải phẫu nằm sâu bên dưới vỏ đại não nhưng phía trên cuống não, bao gồm hạch nền, hạch hạnh nhân và hồi hải mã.",
+      "example_vi": "Các vùng dưới vỏ điều phối nhiều phản ứng cảm xúc và vận động nền tảng.",
+      "order": 155
+    },
+    {
+      "id": "corpus-callosum",
+      "term_en": "Corpus Callosum",
+      "term_vi": "Thể chai",
+      "module": "m2",
+      "category": "Giải phẫu não",
+      "definition_vi": "Bó sợi chất trắng dày đặc kết nối hai bán cầu đại não trái và phải, cho phép hai bán cầu liên tục trao đổi thông tin với nhau.",
+      "example_vi": "Khi cắt thể chai để kiểm soát động kinh nặng, hai bán cầu không còn giao tiếp trực tiếp qua bó sợi này.",
+      "order": 156
+    },
+    {
+      "id": "callosotomy",
+      "term_en": "Callosotomy",
+      "term_vi": "Phẫu thuật cắt thể chai",
+      "module": "m2",
+      "category": "Phương pháp thần kinh",
+      "definition_vi": "Thủ thuật phẫu thuật cắt đứt thể chai nhằm ngăn cơn động kinh lan rộng giữa hai bán cầu ở những bệnh nhân động kinh nặng.",
+      "example_vi": "Những bệnh nhân sau phẫu thuật cắt thể chai được gọi là bệnh nhân não chia tách (split-brain).",
+      "order": 157
+    },
+    {
+      "id": "contralateral",
+      "term_en": "Contralateral",
+      "term_vi": "Điều khiển / Biểu diễn đối bên",
+      "module": "m2",
+      "category": "Giải phẫu não",
+      "definition_vi": "Nguyên lý tổ chức trong đó mỗi bán cầu đại não xử lý cảm giác và điều khiển vận động cho nửa cơ thể phía đối diện (bán cầu trái cho bên phải và ngược lại).",
+      "example_vi": "Ánh sáng từ thị trường bên trái được gửi về xử lý tại bán cầu não bên phải.",
+      "order": 158
+    },
+    {
+      "id": "lateralized",
+      "term_en": "Lateralized",
+      "term_vi": "Chuyên biệt hóa một bên (Bán cầu ưu thế)",
+      "module": "m2",
+      "category": "Giải phẫu não",
+      "definition_vi": "Hiện tượng một số chức năng tâm trí khu trú chủ yếu ở một trong hai bán cầu não thay vì phân bố đều ở cả hai bên.",
+      "example_vi": "Ở hầu hết người thuận tay phải và đa số người thuận tay trái, ngôn ngữ được chuyên biệt hóa ở bán cầu trái.",
+      "order": 159
+    },
+    {
+      "id": "gray-matter",
+      "term_en": "Gray Matter",
+      "term_vi": "Chất xám",
+      "module": "m2",
+      "category": "Giải phẫu não",
+      "definition_vi": "Vùng mô màu xám ở lớp vỏ ngoài của đại não (và một số nhân dưới vỏ), cấu tạo từ thân tế bào nơ-ron (soma) phụ trách chuyển hóa và tổng hợp protein.",
+      "example_vi": "Câu nói 'dùng chất xám đi' thường ám chỉ hoạt động tư duy của lớp vỏ đại não màu xám bên ngoài.",
+      "order": 160
+    },
+    {
+      "id": "white-matter",
+      "term_en": "White Matter",
+      "term_vi": "Chất trắng",
+      "module": "m2",
+      "category": "Giải phẫu não",
+      "definition_vi": "Vùng mô màu trắng nằm bên trong bán cầu đại não, cấu tạo từ các sợi trục (axon) được bọc bao myelin béo giúp dẫn truyền nhanh tín hiệu điện giữa các vùng não.",
+      "example_vi": "Mất mát chất xám hay chất trắng đều gây suy giảm ngôn ngữ, trí nhớ và suy luận.",
+      "order": 161
+    },
+    {
+      "id": "myelin",
+      "term_en": "Myelin",
+      "term_vi": "Bao Myelin",
+      "module": "m2",
+      "category": "Sinh học thần kinh",
+      "definition_vi": "Lớp mô mỡ do tế bào thần kinh đệm (glial cells) tạo ra để bọc cách điện quanh sợi trục nơ-ron, giúp xung điện dẫn truyền nhanh và chính xác.",
+      "example_vi": "Chính màu trắng của bao myelin làm cho các bó sợi trục trong não được gọi là chất trắng.",
+      "order": 162
+    },
+    {
+      "id": "gyrus-sulcus",
+      "term_en": "Gyrus & Sulcus (Gyri / Sulci)",
+      "term_vi": "Hồi não & Rãnh não",
+      "module": "m2",
+      "category": "Giải phẫu não",
+      "definition_vi": "Các nếp lồi (hồi não — gyrus, số nhiều gyri) và khe lõm (rãnh não — sulcus, số nhiều sulci) tạo nên bề mặt nhăn nheo đặc trưng của vỏ đại não động vật có vú.",
+      "example_vi": "Nhờ có hồi não và rãnh não gấp nếp, vỏ đại não mở rộng được diện tích lớn bên trong hộp sọ nhỏ.",
+      "order": 163
+    },
+    {
+      "id": "occipital-lobe",
+      "term_en": "Occipital Lobe",
+      "term_vi": "Thùy chẩm",
+      "module": "m2",
+      "category": "Giải phẫu não",
+      "definition_vi": "Thùy nằm phía sau cùng của vỏ đại não, đảm nhiệm chức năng xử lý thông tin thị giác.",
+      "example_vi": "Các nơ-ron trong vỏ não thị giác ở thùy chẩm cạnh tranh/ức chế lẫn nhau khi xử lý nhiều chi tiết cùng lúc.",
+      "order": 164
+    },
+    {
+      "id": "temporal-lobe",
+      "term_en": "Temporal Lobe",
+      "term_vi": "Thùy thái dương",
+      "module": "m2",
+      "category": "Giải phẫu não",
+      "definition_vi": "Thùy nằm phía trước thùy chẩm và bên dưới khe bên; tham gia xử lý thính giác, một phần thị giác, trí nhớ và tích hợp đa giác quan.",
+      "example_vi": "Thùy thái dương giúp kết nối thông tin nhìn thấy (khuôn miệng) với âm thanh nghe thấy (lời nói).",
+      "order": 165
+    },
+    {
+      "id": "parietal-lobe",
+      "term_en": "Parietal Lobe",
+      "term_vi": "Thùy đỉnh",
+      "module": "m2",
+      "category": "Giải phẫu não",
+      "definition_vi": "Thùy nằm giữa thùy trán và thùy chẩm, chứa vỏ não cảm giác thân thể (somatosensory cortex), vùng chú ý thị giác và các vùng hội tụ đa giác quan.",
+      "example_vi": "Cảm giác chạm, nhiệt độ hay đau trên cánh tay phải được xử lý ở vỏ não cảm giác thân thể tại thùy đỉnh trái.",
+      "order": 166
+    },
+    {
+      "id": "frontal-lobe",
+      "term_en": "Frontal Lobe",
+      "term_vi": "Thùy trán",
+      "module": "m2",
+      "category": "Giải phẫu não",
+      "definition_vi": "Thùy nằm phía trước cùng của đại não, chứa vỏ não vận động và các vùng lập kế hoạch vận động, ngôn ngữ, phán xét và ra quyết định; chiếm tỷ lệ lớn nhất ở người.",
+      "example_vi": "Tỷ lệ thùy trán của con người lớn hơn mọi loài động vật khác.",
+      "order": 167
+    },
+    {
+      "id": "phrenology",
+      "term_en": "Phrenology",
+      "term_vi": "Tướng sọ học (Não tướng học)",
+      "module": "m2",
+      "category": "Lịch sử khoa học thần kinh",
+      "definition_vi": "Học thuyết thế kỷ XIX nay đã bị bác bỏ, từng cho rằng các chỗ lồi lõm trên hộp sọ phản ánh trực tiếp hình dạng não và tính cách; tuy vậy nó góp phần khơi gợi ý tưởng chuyên biệt hóa vùng chức năng trong não.",
+      "example_vi": "Khoa học hiện đại bác bỏ việc sờ hộp sọ đoán tính cách nhưng giữ lại nguyên lý định khu chức năng não.",
+      "order": 168
+    },
+    {
+      "id": "converging-evidence",
+      "term_en": "Converging Evidence",
+      "term_vi": "Bằng chứng hội tụ",
+      "module": "m2",
+      "category": "Phương pháp thần kinh",
+      "definition_vi": "Kết quả tương đồng thu được từ nhiều nghiên cứu sử dụng các phương pháp đo lường khác nhau — đây là dạng bằng chứng mạnh nhất xác định chức năng một vùng não.",
+      "example_vi": "Khi cả tổn thương não, fMRI lẫn EEG đều chỉ ra hồi hải mã tham gia trí nhớ, ta có bằng chứng hội tụ vững chắc.",
+      "order": 169
+    },
+    {
+      "id": "spatial-temporal-resolution",
+      "term_en": "Spatial & Temporal Resolution",
+      "term_vi": "Độ phân giải không gian & thời gian",
+      "module": "m2",
+      "category": "Phương pháp thần kinh",
+      "definition_vi": "Độ phân giải không gian đo mức độ chi tiết vị trí cấu trúc não (ở đâu?); độ phân giải thời gian đo độ chính xác mốc thời gian diễn ra hoạt động não (khi nào?).",
+      "example_vi": "fMRI có độ phân giải không gian tốt nhưng thời gian chậm (vài giây), còn EEG ngược lại (chính xác mức mili-giây).",
+      "order": 170
+    },
+    {
+      "id": "fmri",
+      "term_en": "Functional Magnetic Resonance Imaging (fMRI)",
+      "term_vi": "Chụp cộng hưởng từ chức năng (fMRI)",
+      "module": "m2",
+      "category": "Phương pháp thần kinh",
+      "definition_vi": "Kỹ thuật chụp ảnh não suy luận vùng hoạt động qua sự thay đổi nồng độ oxy trong dòng máu mà không cần tiêm chất phóng xạ; không gian tốt nhưng thời gian chậm.",
+      "example_vi": "fMRI cho thấy vùng não nào tiêu thụ nhiều máu giàu oxy hơn khi người tham gia làm toán.",
+      "order": 171
+    },
+    {
+      "id": "pet-scan",
+      "term_en": "Positron Emission Tomography (PET)",
+      "term_vi": "Chụp cắt lớp phát xạ positron (PET)",
+      "module": "m2",
+      "category": "Phương pháp thần kinh",
+      "definition_vi": "Kỹ thuật chụp ảnh não đo lưu lượng máu bằng cách phát hiện chất đánh dấu phóng xạ tiêm vào máu và tập trung tại các quần thể nơ-ron đang hoạt động mạnh.",
+      "example_vi": "PET có độ phân giải không gian tốt nhưng độ phân giải thời gian chậm vì dòng máu cần vài giây để đổ về vùng hoạt động.",
+      "order": 172
+    },
+    {
+      "id": "eeg",
+      "term_en": "Electroencephalography (EEG)",
+      "term_vi": "Điện não đồ (EEG)",
+      "module": "m2",
+      "category": "Phương pháp thần kinh",
+      "definition_vi": "Kỹ thuật đo trực tiếp hoạt động điện của não qua nhiều điện cực gắn trên da đầu; độ phân giải thời gian cực cao (mili-giây) nhưng khó xác định chính xác vị trí nguồn phát.",
+      "example_vi": "EEG giúp theo dõi chính xác phản ứng điện của não chỉ vài chục mili-giây sau khi nghe một âm thanh.",
+      "order": 173
+    },
+    {
+      "id": "doi-imaging",
+      "term_en": "Diffuse Optical Imaging (DOI)",
+      "term_vi": "Chụp ảnh quang học khuếch tán (DOI)",
+      "module": "m2",
+      "category": "Phương pháp thần kinh",
+      "definition_vi": "Kỹ thuật chiếu ánh sáng hồng ngoại xuyên qua hộp sọ vào bề mặt não và đo ánh sáng phản xạ để suy luận thay đổi oxy máu hoặc trực tiếp hoạt động nơ-ron.",
+      "example_vi": "Khi cấu hình đo trực tiếp nơ-ron đang phát xung, DOI có thể đạt độ phân giải cao ở cả không gian lẫn thời gian.",
+      "order": 174
+    },
+    {
+      "id": "tms-tdcs",
+      "term_en": "TMS & tDCS",
+      "term_vi": "Kích thích từ xuyên sọ (TMS) & dòng điện một chiều (tDCS)",
+      "module": "m2",
+      "category": "Phương pháp thần kinh",
+      "definition_vi": "Hai kỹ thuật can thiệp không xâm lấn lên bề mặt vỏ não: TMS dùng xung từ ngắn tạo dòng điện yếu làm gián đoạn tạm thời hoạt động ('tổn thương ảo'); tDCS dùng điện cực dòng điện nhỏ (tương đương pin AA) kích thích kéo dài hơn.",
+      "example_vi": "tDCS kết hợp rèn luyện nhận thức cho thấy tiềm năng hỗ trợ trí nhớ, chú ý và toán học.",
+      "order": 175
     }
   ]
 }

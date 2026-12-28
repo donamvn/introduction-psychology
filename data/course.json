@@ -9,7 +9,7 @@
   "drive_folder_url": "https://drive.google.com/drive/folders/1xj1rTOFhr6S7RqlgFEDJ4yfSQ8lsvSy6",
   "default_voice_id": "SdmGnkViMeeyj8437zXa",
   "default_voice_name": "Nam - Deep, Calm & Versatile Vietnamese",
-  "updated_at": "2026-12-27T15:00:00Z",
+  "updated_at": "2026-12-28T03:20:00Z",
   "modules": [
     {
       "id": "m1",
@@ -171,6 +171,17 @@
           "status": "ready",
           "lesson_file": "lessons/m2-a-bit-of-humility.json",
           "drive_file_id": "1zR2ulAPMYXrIpIYrRGsZIQD8VJBudjMz"
+        },
+        {
+          "id": "m2-reading-the-brain",
+          "slug": "m2-reading-the-brain",
+          "kind": "reading",
+          "title_en": "Reading: The Brain (Noba)",
+          "title_vi": "Bài đọc bổ trợ: Não bộ — Giải phẫu & Phương pháp nghiên cứu",
+          "duration": "20 phút",
+          "status": "ready",
+          "lesson_file": "lessons/m2-reading-the-brain.json",
+          "drive_file_id": null
         },
         {
           "id": "m2-freud",
